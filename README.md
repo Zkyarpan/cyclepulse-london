@@ -8,7 +8,7 @@
 
 CyclePulse is a web app for people riding London's cycle hire scheme. Ask it for a bike, a free dock or a ride somewhere. **CyclePulse Agent** checks live Transport for London availability, ranks pickup and return stations transparently, keeps backups ready and shows every tool call it made. Historical context comes from an Apache Spark analysis of a limited May 2022 sample of station snapshots, always labelled as such.
 
-> **Status:** in active development on the `redesign/agent-os` branch, not deployed. See [PROJECT_PROGRESS.md](PROJECT_PROGRESS.md).
+> **Status:** V1 is live at **<https://cyclepulse-london.vercel.app>** (release `v1.0.0`, commit `eaf75d8`, deployed 3 December 2026). New feature work is paused. See [PROJECT_PROGRESS.md](PROJECT_PROGRESS.md).
 >
 > CyclePulse is an independent project. It is not affiliated with or endorsed by Transport for London.
 
@@ -113,20 +113,24 @@ The historical figures come from an Apache Spark (PySpark) job that aggregated 1
 
 ## Deployment
 
-The project is not deployed yet. When it is, Vercel is the intended target:
+**Production:** <https://cyclepulse-london.vercel.app>. It runs on Vercel's Hobby plan (personal, non-commercial), deployed through Vercel's GitHub integration.
 
-1. Import the GitHub repository into Vercel (framework preset: Next.js; build `npm run build`; install `npm ci`).
-2. Optionally set `TFL_APP_KEY` (server) and `NEXT_PUBLIC_SITE_URL` in the project's environment variables.
-3. Deploy a preview first and verify that live data loads, the freshness labels are correct, and the error states display.
+| | |
+|---|---|
+| Production branch | `main`. Every push to `main` deploys to production; other branches and pull requests get protected preview deployments. |
+| Release | `v1.0.0`, commit `eaf75d8`, released through pull request #1. CI (lint, typecheck, tests, build) and the Vercel preview build both passed before `main` was fast-forwarded. |
+| Build | Vercel's Next.js preset: `npm install`, then `npm run build` (`prebuild` copies the MapLibre worker into `public/vendor/`). |
+| Environment variables | None are required. `TFL_APP_KEY` is optional and raises TfL's rate limit. If you use it, add it only in the Vercel dashboard (Project → Settings → Environment Variables) and never commit it. `NEXT_PUBLIC_SITE_URL` is optional; when it's unset, Vercel's production URL is used. |
+| Paid services | None. |
 
-Any Node.js host that runs `next start` also works. The in-memory cache is per instance; that's acceptable here because the upstream is cheap and public.
+To release a change: open a pull request into `main`, wait for CI and the Vercel preview to pass, then merge. Any Node.js host that runs `next start` also works. The in-memory cache is per instance; that's acceptable because the upstream is cheap and public.
 
 ## Data attribution
 
 - Live data: **Powered by TfL Open Data.** Contains OS data © Crown copyright and database rights 2016 and Geomni UK Map data © and database rights [2019].
-- Historical data: [`feregrino/london-cycles`](https://huggingface.co/datasets/feregrino/london-cycles) on Hugging Face, declared CC BY-SA 3.0 on its dataset card, derived from the TfL BikePoint API.
+- Historical data: adapted from [`feregrino/london-cycles`](https://huggingface.co/datasets/feregrino/london-cycles) by feregrino on Hugging Face, licensed [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) and derived from the TfL BikePoint API. CyclePulse's aggregated summaries in `data/historical/` are shared under the same licence (see [data/historical/LICENSE.md](data/historical/LICENSE.md)).
 
-See [DATA_ATTRIBUTION.md](DATA_ATTRIBUTION.md) for details and open licensing questions.
+See [DATA_ATTRIBUTION.md](DATA_ATTRIBUTION.md) for details and the licensing decisions taken for V1.
 
 ## Documentation
 

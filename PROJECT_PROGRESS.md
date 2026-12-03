@@ -1,6 +1,39 @@
 # Project progress
 
-Last updated: 3 December 2026. Status: **local development on `redesign/agent-os`; not deployed.** Public deployment waits for full local verification and the owner's approval.
+Last updated: 3 December 2026. Status: **V1 deployed to production at <https://cyclepulse-london.vercel.app>** (release `v1.0.0`, commit `eaf75d8`). New feature development is frozen while the owner works on university coursework; phases 6, 7 and the rest of 9 are paused.
+
+## V1 production release (3 December 2026)
+
+| Item | Detail |
+|---|---|
+| URL | <https://cyclepulse-london.vercel.app> |
+| Host | Vercel Hobby plan (personal, non-commercial), project `cyclepulse-london`, GitHub integration, production branch `main` |
+| Commit | `eaf75d8` (tag `v1.0.0`), merged as pull request #1 by fast-forwarding `main` from `e3125c7`. No history rewritten. |
+| Vercel deployment | Built and ready at 15:42 UTC (`th8G58Wb…`); the preview of the same commit passed first |
+| Environment variables | None set. None are required; `TFL_APP_KEY` is optional. |
+
+**Pre-release checks (local, commit `eaf75d8`)**
+
+| Check | Result |
+|---|---|
+| Lint, typecheck, tests, build | Lint 0 problems. Typecheck 0 errors. 81 of 81 tests passed. Build produced 19 routes. GitHub CI also passed on the PR. |
+| Dependencies | `npm audit`: 0 vulnerabilities |
+| Secrets | No keys, tokens or private keys in any commit. No `.env` files tracked. No TfL key in the client bundle; the key is read only in `server-only` modules. |
+| Private material | No coursework briefs, reports, notebooks or student information in the repository. `data/historical/` holds only the five aggregated JSON exports, the same files as the owner's web-export archive. They contain no code, text or names. |
+| Licensing | TfL attribution, the OS and Geomni notices and the non-endorsement statement appear on every workspace page and the privacy page; the map shows "Powered by TfL Open Data". The historical summaries are marked CC BY-SA 3.0 (`data/historical/LICENSE.md`), and the credits link the licence. There is still no software licence. |
+| Security headers | `nosniff`, `DENY` framing, strict referrer, a Permissions-Policy limiting geolocation to this site, and HSTS (added by Vercel). No `x-powered-by` header. |
+
+**Checks on the deployed site (Playwright, Chromium)**
+
+| Area | Result |
+|---|---|
+| Routes | All 8 workspaces return 200. `/insights` redirects (307) to `/intelligence`; an unknown path returns 404. Manifest and Open Graph image return 200. |
+| Live TfL data | `/api/stations` returned 795 stations, 0 rejected and about 8,700 bikes. On repeat requests the server cache refreshed within about a minute, and responses still served from the cache are marked STALE. |
+| Agent workflows | Nearby bike, journey to London Bridge, why, alternatives, frequently empty, commute with none saved, and unrecognised input all returned honest answers. Journey form, save, Commutes and Check now recorded 2 runs and 10 tool calls in Activity. |
+| Failure states | Location denied, TfL 503 (simulated), place search 503 (falls back to station names), unknown place, and cancel mid-fetch were each handled honestly, with no page errors. |
+| Map | MapLibre canvas renders at 1440 and 390 px; OpenFreeMap tiles return 200; the attribution reads "Powered by TfL Open Data \| OpenFreeMap © OpenMapTiles Data from OpenStreetMap". |
+| Historical insights | Intelligence shows the live checks (all pass), the May 2022 sample (199,293 snapshots, 791 stations) labelled "not a forecast", and the missing weekdays labelled as missing. |
+| Mobile and themes | Light and dark at 1440 and 390 px: no horizontal overflow and no console errors. Dark, Light and System (follows the OS) all apply; the choice persists across reloads. Clear local data removes preferences and commutes and keeps the theme. |
 
 ## CyclePulse OS redesign (branch `redesign/agent-os`)
 
@@ -182,10 +215,10 @@ An original C + pulse + dock logomark with full and micro optical sizes. Every a
 ## Known issues and open items
 
 1. **Two RSC payloads (~100 KB each) on `/`.** This appears to be framework partial-prefetch behaviour; to investigate in Milestone 9.
-2. **TfL failure UI** is implemented but has not been visually tested against a real outage.
-3. **Cache revalidation over time** has not yet been observed on a deployed instance.
+2. **TfL failure UI** has been tested in production with simulated 503 responses, but not during a real TfL outage.
+3. **Rate limits.** The app has no request rate limiting of its own; it relies on Vercel's CDN caching and Hobby-plan limits. Without `TFL_APP_KEY`, TfL's anonymous rate limit applies, which the server's 60-second shared cache keeps well within.
 4. **Session state is per tab and in memory.** A full page reload (not client navigation) starts a new session; this is intended and stated on the Activity page.
-5. **Dataset ShareAlike question.** The owner must decide whether to label `data/historical/` as CC BY-SA 3.0 before any public release. See [DATA_ATTRIBUTION.md](DATA_ATTRIBUTION.md).
+5. **Dataset licensing.** The historical summaries were marked CC BY-SA 3.0 for V1 (see [DATA_ATTRIBUTION.md](DATA_ATTRIBUTION.md)). If they are ever used in assessed coursework, check the module's rules on publishing work first.
 6. **No software licence chosen.** This awaits the owner's decision.
 7. **The PySpark job is not in this repository.** The exports can't be regenerated from here.
 
