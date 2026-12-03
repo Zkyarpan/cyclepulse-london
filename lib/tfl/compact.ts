@@ -2,7 +2,7 @@ import type { LiveNetwork, Station } from "./types";
 
 /**
  * Compact client payload: the fields the map, search and previews need, without
- * TfL's verbose property arrays. Roughly 80 KB for ~800 stations before gzip.
+ * TfL's verbose property arrays. Roughly 100 KB for ~800 stations before gzip (about 20 KB gzipped).
  */
 export interface CompactStation {
   id: string;
@@ -16,6 +16,8 @@ export interface CompactStation {
   totalDocks: number;
   /** False when TfL marks the station locked or not installed. */
   operational: boolean;
+  /** When TfL last updated this station's counts (ISO 8601), if reported. */
+  reportedAt: string | null;
 }
 
 export interface CompactNetwork {
@@ -36,6 +38,7 @@ export function toCompactStation(s: Station): CompactStation {
     emptyDocks: s.emptyDocks,
     totalDocks: s.totalDocks,
     operational: s.installed && !s.locked,
+    reportedAt: s.reportedAt,
   };
 }
 

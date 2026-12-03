@@ -12,7 +12,7 @@ Last updated: 3 December 2026. Status: **local development; not deployed.** Publ
 | 3a | Brand identity and assets | ✅ Done ([BRAND_GUIDELINES.md](BRAND_GUIDELINES.md)) |
 | 3b | Icon library: Lucide → Hugeicons | ✅ Done |
 | 3c | Repository, documentation and CI | ✅ Done |
-| 4 | `/explore`: live map, clustering, filters, geolocation, station drawer, list view | ⏳ Next |
+| 4 | `/explore`: live map, clustering, filters, geolocation, station drawer, list view | ✅ Done |
 | 5 | Station detail | Planned |
 | 6 | `/insights`: historical analytics workspace | Planned |
 | 7 | PWA offline support (service worker; cached data labelled as cached) | Planned |
@@ -74,6 +74,38 @@ An original C + pulse + dock logomark with full and micro optical sizes. Every a
 - GitHub Actions CI: `npm ci`, then lint, typecheck, test and build on Node 24.
 - Security headers in `next.config.ts`.
 
+## 4. Explore (live map)
+
+**Implemented**
+
+- **Map:** MapLibre GL JS 6.20 with OpenFreeMap Positron tiles, which need no key and set no cookies.
+  - The base style is brand-tinted, and the road-shield layers that warn are removed before it is applied.
+  - Clustering applies only below zoom 12. The opening city view shows every station's availability colour.
+  - Station counts are printed on markers from zoom 14.3, and empty stations are drawn hollow, so a level never relies on colour alone.
+  - Hit targets are ±12 px around each marker.
+  - Zoom and "my location" controls are custom and labelled.
+- **Filters:**
+  - Bikes or docks.
+  - E-bikes only: unknown e-bike counts are excluded, never counted as zero.
+  - Minimum count: any, 1+ or 4+.
+  - Built from native radios and checkboxes.
+- **Near me:**
+  - A one-off `getCurrentPosition`, only on a user action.
+  - The list is sorted by straight-line distance, and the map frames you plus the three nearest matching stations.
+  - Clear messages for denied, unavailable, timed-out and unsupported location, and for being outside the hire area.
+- **Station details:**
+  - Desktop: in the side panel. Mobile: in a non-modal bottom drawer.
+  - Shows bikes (classic and e-bike), free docks, docks out of use, distance, freshness, TfL's per-station change time, and a "Copy link" action.
+- **List alternative:** every filtered station, searchable, in pages of 50.
+- **URL contract:** `?station`, `?mode`, `?ebikes`, `?min` and `?locate` are kept in sync with `replaceState`. Changes made by the command palette while the page is open are picked up.
+- **Live data:** from `/api/stations`, refreshed every 60 s while the tab is visible. A failed refresh keeps the last data, says so, and lets the freshness label escalate. A failed first load shows an explicit "unavailable" state, with no old or estimated counts.
+- **Map failure:** if WebGL or the style fails, a "map couldn't load" state points to the list.
+
+**Decisions**
+
+- **TfL's per-station `modified` time is shown as information, not a staleness warning.** At 04:50 the median station's counts had last changed 5 h earlier, and 723 of 795 stations were over an hour old. The timestamp marks the last change, not the last check, so a warning would have been false.
+- **`NbBikes` = `NbStandardBikes` + `NbEBikes`** was verified for all 795 stations before the drawer showed "N classic".
+
 ## Verification (3 December 2026, local, Node 24.15 / npm 12.2)
 
 | Check | Result |
@@ -100,19 +132,20 @@ An original C + pulse + dock logomark with full and micro optical sizes. Every a
 1. **Two RSC payloads (~100 KB each) on `/`.** This appears to be framework partial-prefetch behaviour; to investigate in Milestone 9.
 2. **TfL failure UI** is implemented but has not been visually tested against a real outage.
 3. **Cache revalidation over time** has not yet been observed on a deployed instance.
-4. **`/explore` and `/insights`** are placeholder pages that say so ("In development").
+4. **`/insights`** is a placeholder page that says so ("In development").
 5. **Dataset ShareAlike question.** The owner must decide whether to label `data/historical/` as CC BY-SA 3.0 before any public release. See [DATA_ATTRIBUTION.md](DATA_ATTRIBUTION.md).
 6. **No software licence chosen.** This awaits the owner's decision.
 7. **The PySpark job is not in this repository.** The exports can't be regenerated from here.
 
-## Next: Milestone 4, `/explore`
+### Milestone 4 browser checks (Playwright, Chromium with SwiftShader WebGL)
 
-These are planned:
-
-- Map rendering with clustering, a bikes/docks mode, filters (e-bikes, minimum count) and geolocation on user action.
-- Straight-line distance labels.
-- A station drawer on mobile and a side panel on desktop.
-- An accessible list alternative.
-- Deep links from the palette (`?station=`, `?mode=`, `?locate=1`).
-
-The map library and tile provider (licence, key requirements and attribution) will be chosen and documented first.
+| Scenario | Result |
+|---|---|
+| Desktop 1440: map, clusters, legend, list | ✅ 795 of 795 stations, no console errors |
+| Docks + 4+ filter | ✅ 694 of 795; URL `?mode=docks&min=4` |
+| Deep link `?station=BikePoints_377` | ✅ Panel "Waterloo Bridge"; Esc closes and clears the URL |
+| Near me (granted, Waterloo) | ✅ Nearest first: Waterloo Station 1 · 90 m, 2 · 100 m, 3 · 130 m |
+| Near me (denied) | ✅ Permission message shown |
+| `/api/stations` returning 503 | ✅ "Live availability is unavailable" plus Try again; no counts shown |
+| Mobile 390 and 320: map, list, drawer | ✅ No horizontal overflow, no console errors |
+| Reduced motion | ✅ No errors; camera moves jump instead of animating |

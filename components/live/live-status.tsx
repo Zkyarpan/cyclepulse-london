@@ -50,6 +50,8 @@ interface LiveStatusProps {
   className?: string;
   /** Show a refresh action when the data is no longer live. */
   refreshable?: boolean;
+  /** Custom refresh for client-fetched data. Defaults to re-rendering the route. */
+  onRefresh?: () => void;
 }
 
 /**
@@ -57,7 +59,7 @@ interface LiveStatusProps {
  * relative age once mounted. Escalates to Delayed (5 min) and Out of date
  * (15 min), and never calls cached data "live" while the device is offline.
  */
-export function LiveStatus({ fetchedAt, className, refreshable = true }: LiveStatusProps) {
+export function LiveStatus({ fetchedAt, className, refreshable = true, onRefresh }: LiveStatusProps) {
   const now = useNow();
   const online = useIsOnline();
   const router = useRouter();
@@ -86,7 +88,7 @@ export function LiveStatus({ fetchedAt, className, refreshable = true }: LiveSta
       {refreshable && state !== "live" && state !== "offline" && (
         <button
           type="button"
-          onClick={() => startTransition(() => router.refresh())}
+          onClick={() => (onRefresh ? onRefresh() : startTransition(() => router.refresh()))}
           className="inline-flex items-center gap-1 rounded-md px-1.5 py-0.5 font-medium text-ink hover:bg-n-100 disabled:opacity-60"
           disabled={pending}
         >

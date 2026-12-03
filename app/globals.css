@@ -55,6 +55,7 @@
   --cp-offline: var(--cp-n-400);
   --cp-historical: #5b6b8c; /* historical data, kept visually distinct from live */
   --cp-historical-wash: #eef1f7;
+  --cp-me: #2563eb; /* the rider's own location on maps (conventional blue; 5.17:1) */
 
   /* ── Typography ───────────────────────────────────────────────────────── */
   --cp-font-sans: var(--font-manrope), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -199,6 +200,7 @@
   --color-offline: var(--cp-offline);
   --color-historical: var(--cp-historical);
   --color-historical-wash: var(--cp-historical-wash);
+  --color-me: var(--cp-me);
 
   /* shadcn semantic */
   --color-background: var(--background);

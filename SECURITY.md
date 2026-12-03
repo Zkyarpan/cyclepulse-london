@@ -15,10 +15,11 @@ CyclePulse has no accounts, payments, user-generated content or database. Its ma
 | Overloading TfL through our API route | `/api/stations` is served from the shared 60 s server cache with `s-maxage=30`, so client traffic doesn't increase upstream calls. |
 | Clickjacking, MIME sniffing, referrer leakage | Response headers in `next.config.ts`: `X-Frame-Options: DENY`, `X-Content-Type-Options: nosniff`, `Referrer-Policy: strict-origin-when-cross-origin`. `X-Powered-By` is disabled. |
 | Over-broad browser permissions | `Permissions-Policy` allows geolocation for this origin only, and disables camera and microphone. |
-| Location privacy | Geolocation (planned) runs only after a user action, stays in the browser, and is never sent to the server. See `/privacy`. |
+| Location privacy | Geolocation runs only after a user action ("Near me", or a palette action that adds `?locate=1`). It is a one-off reading (no tracking), stays in the browser, is used only for straight-line distances, and is never sent to our server or the tile provider. See `/privacy`. |
+| Third-party requests | The Explore map loads tiles, fonts and sprites from `tiles.openfreemap.org` (no key, no cookies). No other third-party origins are contacted. |
 | Supply chain | Dependencies are pinned in `package-lock.json`, CI installs with `npm ci`, and the dependency set is kept small. |
 
-A Content Security Policy is planned for the deployment milestone. It will be tested against the map tiles and Next.js inline scripts before it is enabled.
+A Content Security Policy is planned for the deployment milestone. It must allow `https://tiles.openfreemap.org` (connect-src, img-src), module workers from our own origin (`worker-src 'self' blob:`, as MapLibre may wrap its worker in a blob URL) and Next.js inline scripts, and will be tested against all three before it is enabled.
 
 ## Secrets handling
 

@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Vendored third-party build output (scripts/copy-map-worker.mjs).
+    "public/vendor/**",
   ]),
 ]);
 

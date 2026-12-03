@@ -18,6 +18,7 @@ import {
 } from "@/components/ui/command";
 import { availabilityLevel, LEVEL_CLASS } from "@/lib/availability";
 import { formatLondonTime } from "@/lib/format";
+import { searchStations } from "@/lib/search";
 import type { CompactNetwork, CompactStation } from "@/lib/tfl/compact";
 import { loadStations } from "@/lib/tfl/station-store";
 import { cn } from "@/lib/utils";
@@ -35,32 +36,6 @@ export function useCommandPalette() {
 }
 
 type LoadState = { status: "idle" | "loading" } | { status: "ready"; data: CompactNetwork } | { status: "error" };
-
-const MAX_RESULTS = 40;
-
-function normalise(s: string) {
-  return s.normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase();
-}
-
-/** Prefix matches on name words rank above substring matches; area matches last. */
-export function searchStations(stations: CompactStation[], query: string): CompactStation[] {
-  const q = normalise(query.trim());
-  if (q.length < 2) return [];
-  const scored: { s: CompactStation; score: number }[] = [];
-  for (const s of stations) {
-    const name = normalise(s.name);
-    const area = normalise(s.area);
-    let score = -1;
-    if (name.startsWith(q)) score = 0;
-    else if (name.split(/[\s,'-]+/).some((w) => w.startsWith(q))) score = 1;
-    else if (name.includes(q)) score = 2;
-    else if (area.startsWith(q)) score = 3;
-    else if (area.includes(q)) score = 4;
-    if (score >= 0) scored.push({ s, score });
-  }
-  scored.sort((a, b) => a.score - b.score || a.s.name.localeCompare(b.s.name));
-  return scored.slice(0, MAX_RESULTS).map((x) => x.s);
-}
 
 export function CommandPaletteProvider({ children }: { children: ReactNode }) {
   const [isOpen, setOpen] = useState(false);

@@ -12,11 +12,15 @@ const SECTIONS = [
   },
   {
     title: "Your location",
-    body: "If you choose “Use my location”, your browser asks for permission. Your position is used only on your device to sort nearby stations and work out straight-line distances. It is never sent to our server or stored.",
+    body: "If you choose “Near me”, your browser asks for permission. Your position is read once (not tracked), used only on your device to sort nearby stations and work out straight-line distances, and never sent to our server, the map provider or anyone else, or stored.",
   },
   {
     title: "Live data requests",
     body: "Bike availability is requested from Transport for London by our server, not your browser, so TfL does not receive your IP address from CyclePulse.",
+  },
+  {
+    title: "Map tiles",
+    body: "The Explore map’s background tiles are loaded by your browser from OpenFreeMap, which uses OpenStreetMap data. Like any web request, this shares your IP address and the map area you are viewing with that service. It sets no cookies and needs no account.",
   },
   {
     title: "Hosting",
