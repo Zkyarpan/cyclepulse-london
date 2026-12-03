@@ -19,6 +19,10 @@ const nextConfig: NextConfig = {
     },
   },
   poweredByHeader: false,
+  async redirects() {
+    // /insights became the Intelligence workspace in the agent-first redesign.
+    return [{ source: "/insights", destination: "/intelligence", permanent: false }];
+  },
   async headers() {
     return [
       {

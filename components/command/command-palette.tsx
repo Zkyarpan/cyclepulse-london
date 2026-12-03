@@ -1,6 +1,6 @@
 "use client";
 
-import { Analytics01Icon, ArrowRight02Icon, Bicycle01Icon, Home01Icon, Location01Icon, MapsIcon, SearchRemoveIcon, SquareParkingIcon } from "@hugeicons/core-free-icons";
+import { Analytics01Icon, ArrowRight02Icon, Bicycle01Icon, Home01Icon, Location01Icon, MapsIcon, Route01Icon, SearchRemoveIcon, Settings02Icon, SquareParkingIcon } from "@hugeicons/core-free-icons";
 import { Icon } from "@/components/ui/icon";
 import { useRouter } from "next/navigation";
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
@@ -179,13 +179,21 @@ export function CommandPaletteProvider({ children }: { children: ReactNode }) {
                   <Icon icon={MapsIcon} />
                   Explore the live map
                 </CommandItem>
-                <CommandItem value="insights analytics" onSelect={() => go("/insights")}>
-                  <Icon icon={Analytics01Icon} />
-                  Insights
-                </CommandItem>
-                <CommandItem value="home" onSelect={() => go("/")}>
+                <CommandItem value="agent home ask" onSelect={() => go("/")}>
                   <Icon icon={Home01Icon} />
-                  Home
+                  CyclePulse Agent
+                </CommandItem>
+                <CommandItem value="journey planner route" onSelect={() => go("/journey")}>
+                  <Icon icon={Route01Icon} />
+                  Journey planner
+                </CommandItem>
+                <CommandItem value="intelligence data status methodology" onSelect={() => go("/intelligence")}>
+                  <Icon icon={Analytics01Icon} />
+                  Intelligence
+                </CommandItem>
+                <CommandItem value="settings preferences theme" onSelect={() => go("/settings")}>
+                  <Icon icon={Settings02Icon} />
+                  Settings
                 </CommandItem>
               </CommandGroup>
             </>

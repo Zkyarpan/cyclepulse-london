@@ -47,7 +47,7 @@ export function MapLegend({ filters, defaultOpen, className }: { filters: Explor
           Not in service
         </li>
         <li className="flex items-center gap-2">
-          <span aria-hidden className="grid size-4 place-items-center rounded-full bg-forest text-[8px] font-bold text-canvas">
+          <span aria-hidden className="grid size-4 place-items-center rounded-full bg-forest text-[8px] font-bold text-on-accent">
             9
           </span>
           Group of stations, select to zoom

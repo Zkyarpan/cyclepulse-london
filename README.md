@@ -2,13 +2,13 @@
   <img src="public/brand/cyclepulse-logo.svg" alt="CyclePulse" height="44" />
 </p>
 
-<p align="center"><strong>Find your next ride.</strong><br/>Live bicycle availability and data-driven cycling insights across London.</p>
+<p align="center"><strong>Find your next ride.</strong><br/>An agent-first workspace for London's cycle hire: live bikes, docks and journeys, explained.</p>
 
 ---
 
-CyclePulse is a web app for people riding London's cycle hire scheme. It answers the kerbside question, *"is there a bike (or a free dock) near me right now?"*, with live data from Transport for London. It adds historical context from an Apache Spark analysis of station availability snapshots.
+CyclePulse is a web app for people riding London's cycle hire scheme. Ask it for a bike, a free dock or a ride somewhere. **CyclePulse Agent** checks live Transport for London availability, ranks pickup and return stations transparently, keeps backups ready and shows every tool call it made. Historical context comes from an Apache Spark analysis of a limited May 2022 sample of station snapshots, always labelled as such.
 
-> **Status:** in active development, not yet deployed. See [PROJECT_PROGRESS.md](PROJECT_PROGRESS.md) for what's built and what's next.
+> **Status:** in active development on the `redesign/agent-os` branch, not deployed. See [PROJECT_PROGRESS.md](PROJECT_PROGRESS.md).
 >
 > CyclePulse is an independent project. It is not affiliated with or endorsed by Transport for London.
 
@@ -16,15 +16,17 @@ CyclePulse is a web app for people riding London's cycle hire scheme. It answers
 
 **Built**
 
-- **Live network preview.** All ~795 docking stations plotted from the TfL BikePoint API and coloured by bikes or free docks. Hover, tap or use the arrow keys to inspect a station.
-- **Live network statistics.** Bikes, e-bikes, free docks, open stations and stations without bikes, computed per request from a shared 60-second cache.
-- **Honest freshness.** Every live figure shows when it was fetched. Data is labelled *Delayed* after 5 minutes and *Out of date* after 15, and offline is labelled explicitly.
-- **Universal search.** <kbd>⌘K</kbd> / <kbd>Ctrl K</kbd> (or <kbd>/</kbd>) opens a command palette that searches every station by name or area, with live counts.
-- **Historical insights preview.** Hourly availability from 199,293 Spark-aggregated snapshots, with the limited May 2022 sample labelled prominently.
-- **Original brand system.** A C + pulse logomark generated from a single geometry source into SVG, ICO and PNG assets, plus the PWA manifest and Open Graph image.
-- **Accessible, responsive shell.** Light-first design tokens, a desktop navigation rail, a mobile tab bar with safe-area support, reduced-motion support, and keyboard access throughout.
+- **CyclePulse Agent** (`/`). A rules-based agent (**no language model connected**) that turns requests such as "find me a bicycle nearby", "where can I return my bicycle?" or "I want to cycle to London Bridge" into real tool calls: live fetch, place resolution, ranking, backups, journey assembly. Answers are cards with ranked stations, a journey timeline, score breakdowns and follow-ups. Runs can be cancelled and retried. See [AGENT_ARCHITECTURE.md](AGENT_ARCHITECTURE.md).
+- **Context panel.** A live map with the answer's pins and straight-line legs over every station's current availability, plus the run's real activity log. Resizable and collapsible on desktop; a full-screen sheet on mobile.
+- **Journey Confidence Engine.** A transparent weighted score (availability, proximity, backups, freshness) with adjustable weights. It is a ranking heuristic, not a probability. See [RECOMMENDATION_ENGINE.md](RECOMMENDATION_ENGINE.md).
+- **Journey planner** (`/journey`), **Saved commutes** (`/commutes`, stored only in this browser) and **System activity** (`/activity`, every tool call this session).
+- **Explore** (`/explore`). A live map of ~795 stations with clustering, bike, dock and e-bike filters, near-me, a station drawer and a list view.
+- **Intelligence** (`/intelligence`). Live feed checks (validation rejects, capacity consistency, freshness), the historical sample's coverage including missing weekdays, the two data pipelines, and the ranking method.
+- **Light, Dark and System appearance**, persisted without a flash, with themed maps and charts.
+- **Honest data.** Every live figure shows its fetch time; no counts are shown when TfL is unavailable; distances are labelled straight-line; there are no journey durations (no verified routing service) and no forecasts.
+- **Universal search.** <kbd>⌘K</kbd> / <kbd>Ctrl K</kbd> searches every station and jumps between workspaces.
 
-**Planned** (see [PROJECT_PROGRESS.md](PROJECT_PROGRESS.md)): the map-first Explore page with clustering and geolocation, station detail, the full Insights workspace, offline support with a service worker, and a 3D city scene.
+**Planned** (see [PROJECT_PROGRESS.md](PROJECT_PROGRESS.md)): an illustrative 3D intelligence core reflecting real run states, in-app monitoring sessions while the tab is open, offline support, a CSP, and verified journey durations if a routing service is integrated.
 
 ## Technology
 
@@ -34,6 +36,8 @@ CyclePulse is a web app for people riding London's cycle hire scheme. It answers
 | Language | TypeScript (strict) |
 | Styling | Tailwind CSS 4.3, CSS-variable design tokens |
 | Components | shadcn/ui (Radix), Magic UI (Number Ticker, Animated Beam), Motion |
+| Maps | MapLibre GL JS with OpenFreeMap tiles |
+| Validation | zod (agent tool inputs, stored preferences, intents) |
 | Icons | Hugeicons (free set) |
 | Type | Manrope + Geist Mono via `next/font` |
 | Testing | Vitest |
@@ -43,24 +47,26 @@ CyclePulse is a web app for people riding London's cycle hire scheme. It answers
 
 ```mermaid
 flowchart LR
-  subgraph Live["Live (per request)"]
-    TfL["TfL Unified API<br/>/BikePoint"] -->|"fetch · 10 s timeout"| Cache["Server cache<br/>'use cache' · cacheLife('live')<br/>60 s fresh · 4 min max"]
-    Cache --> Parse["Validate & normalise<br/>lib/tfl/parse.ts"]
+  subgraph Server["Next.js server"]
+    TfL["TfL Unified API<br/>/BikePoint · /StopPoint/Search"] -->|"fetch · timeout"| Cache["'use cache'<br/>stations 60 s · places 1 day"]
+    Cache --> Parse["Validate & normalise<br/>lib/tfl/*"]
+    Parse --> Stations["GET /api/stations"]
+    Parse --> Places["GET /api/places"]
+    JSON["data/historical/*.json<br/>(Spark exports, committed)"] --> Hist["GET /api/history<br/>static"]
   end
-  subgraph Historical["Historical (build time)"]
-    HF["london-cycles dataset<br/>Hugging Face"] --> Spark["Apache Spark<br/>PySpark aggregation"]
-    Spark --> JSON["data/historical/*.json"]
-    JSON --> Validate["Validated at import<br/>lib/historical/data.ts"]
+  subgraph Browser
+    Agent["CyclePulse Agent<br/>intent → plan → tools"] --> Engine["Journey Confidence<br/>ranking"]
+    Agent --> Blocks["Answer cards · context map · activity log"]
+    Explore["Explore map"]
+    Intel["Intelligence"]
   end
-  Parse --> RSC["Server Components<br/>(streamed in Suspense)"]
-  Parse --> API["GET /api/stations<br/>compact JSON"]
-  Validate --> RSC
-  RSC --> UI["CyclePulse UI"]
-  API --> Palette["⌘K search · map details"]
-  Palette --> UI
+  Stations --> Agent & Explore & Intel
+  Places --> Agent
+  Hist --> Agent
+  JSON -->|"read at build"| Intel
 ```
 
-- **Live data is never prerendered.** The `live` cache profile expires in under 5 minutes, so Next.js leaves it out of the static shell. The page shell is static, and live sections stream in behind skeletons.
+- **Live data is never prerendered.** Every workspace is a static shell; live counts are fetched from `/api/stations` after load and always shown with their fetch time.
 - **TfL is called by the server, not the browser.** One TfL request per minute serves every visitor. An optional `TFL_APP_KEY` stays server-side.
 - **Failures are explicit.** Network errors, timeouts, malformed payloads and empty responses produce a clear "unavailable" state, never estimates. Thrown errors are not cached, so a TfL outage clears as soon as TfL recovers.
 - **Historical exports fail the build if malformed.** Missing hours and weekdays are modelled as *not covered*, never zero.
@@ -81,7 +87,7 @@ npm run dev                  # http://localhost:3000
 | `npm run build` / `npm start` | Production build / server |
 | `npm run lint` | ESLint (Next.js core-web-vitals + TypeScript rules) |
 | `npm run typecheck` | Generates Next.js route types (`next typegen`), then runs `tsc --noEmit` |
-| `npm test` | Vitest unit tests (parsing, validation, encoding) |
+| `npm test` | Vitest unit tests (TfL parsing, historical validation, agent workflows, ranking, place search) |
 | `npm run brand:generate` | Regenerate every logo, icon and OG asset from `lib/brand/geometry.ts` |
 
 ### Environment variables
@@ -126,7 +132,10 @@ See [DATA_ATTRIBUTION.md](DATA_ATTRIBUTION.md) for details and open licensing qu
 
 | Document | Contents |
 |---|---|
-| [DESIGN_SYSTEM.md](DESIGN_SYSTEM.md) | Tokens, type scale, colour and contrast rules, components, motion |
+| [AGENT_ARCHITECTURE.md](AGENT_ARCHITECTURE.md) | Intent → plan → tools → validation → recommendation → response; run states, memory |
+| [TOOL_REGISTRY.md](TOOL_REGISTRY.md) | Every agent tool, its inputs, outputs and failure modes; intents and their plans |
+| [RECOMMENDATION_ENGINE.md](RECOMMENDATION_ENGINE.md) | Journey Confidence scoring, candidate rules, guarantees |
+| [DESIGN_SYSTEM.md](DESIGN_SYSTEM.md) | Tokens (light and dark), type scale, colour and contrast rules, components, motion |
 | [BRAND_GUIDELINES.md](BRAND_GUIDELINES.md) | Logo construction, variants, clear space, misuse |
 | [DATA_PIPELINE.md](DATA_PIPELINE.md) | Live and historical pipelines, schemas, validation |
 | [DATA_ATTRIBUTION.md](DATA_ATTRIBUTION.md) | Sources, licences, required notices |

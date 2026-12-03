@@ -13,7 +13,7 @@ import { markerLevel, matchesFilters, relevantCount, type ExploreFilters, type M
  */
 export const MARKER_TOKENS: Record<MarkerLevel, { fill: string; stroke: string; text: string }> = {
   ok: { fill: "--cp-green-ink", stroke: "--cp-n-0", text: "--cp-n-0" },
-  low: { fill: "--cp-low", stroke: "--cp-low-ink", text: "--cp-ink" },
+  low: { fill: "--cp-low", stroke: "--cp-low-ink", text: "--cp-on-low" },
   none: { fill: "--cp-n-0", stroke: "--cp-out", text: "--cp-out-ink" },
   closed: { fill: "--cp-n-300", stroke: "--cp-n-500", text: "--cp-n-700" },
   unknown: { fill: "--cp-n-300", stroke: "--cp-n-500", text: "--cp-n-700" },

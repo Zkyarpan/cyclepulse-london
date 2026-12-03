@@ -95,7 +95,7 @@ export function ExploreControls({ filters, onChange, onLocate, locating, located
               onChange={() => set({ min })}
               className="peer sr-only"
             />
-            <span className="num flex h-8 min-w-9 cursor-pointer items-center justify-center rounded-[9px] px-2 text-caption font-semibold text-n-600 transition-colors peer-checked:bg-forest peer-checked:text-canvas peer-focus-visible:outline-2 peer-focus-visible:outline-green hover:bg-n-100 peer-checked:hover:bg-forest">
+            <span className="num flex h-8 min-w-9 cursor-pointer items-center justify-center rounded-[9px] px-2 text-caption font-semibold text-n-600 transition-colors peer-checked:bg-forest peer-checked:text-on-accent peer-focus-visible:outline-2 peer-focus-visible:outline-green hover:bg-n-100 peer-checked:hover:bg-forest">
               <span className="sr-only">{min === 0 ? "Any number" : `${min} or more`}</span>
               <span aria-hidden>{minLabel(min)}</span>
             </span>
@@ -109,7 +109,7 @@ export function ExploreControls({ filters, onChange, onLocate, locating, located
 function chipClass(active: boolean) {
   return cn(
     "flex h-9 shrink-0 cursor-pointer items-center gap-1.5 rounded-xl border px-3 text-ui font-semibold whitespace-nowrap transition-colors peer-focus-visible:outline-2 peer-focus-visible:outline-green",
-    active ? "border-forest bg-forest text-canvas" : "border-n-200 bg-n-0 text-n-700 hover:border-n-300 hover:text-ink",
+    active ? "border-forest bg-forest text-on-accent" : "border-n-200 bg-n-0 text-n-700 hover:border-n-300 hover:text-ink",
   );
 }
 

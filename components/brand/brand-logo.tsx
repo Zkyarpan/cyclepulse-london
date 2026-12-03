@@ -44,7 +44,7 @@ function MarkPaths({ m, tone, animated }: { m: MarkGeometry; tone: MarkTone; ani
 /** The standalone CyclePulse symbol. */
 export function BrandMark({
   size = 28,
-  tone = "brand",
+  tone = "auto",
   optical,
   title = "CyclePulse",
   decorative = false,
@@ -102,7 +102,7 @@ interface LogoProps {
  * Reusable brand lockup. The wordmark is live Manrope text (crisp, accessible,
  * selectable); static SVG files with outlined text live in /public/brand.
  */
-export function BrandLogo({ variant = "full", tone = "brand", size = 28, className }: LogoProps) {
+export function BrandLogo({ variant = "full", tone = "auto", size = 28, className }: LogoProps) {
   if (variant === "compact") {
     return <BrandMark size={size} tone={tone} className={className} />;
   }

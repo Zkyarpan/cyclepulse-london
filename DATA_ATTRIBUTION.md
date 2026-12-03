@@ -6,9 +6,9 @@ CyclePulse uses two open data sources. **Software licensing and dataset licensin
 
 ## 1. Transport for London: BikePoint (live)
 
-- **Endpoint:** `https://api.tfl.gov.uk/BikePoint` (TfL Unified API)
+- **Endpoints:** `https://api.tfl.gov.uk/BikePoint` (live availability) and `https://api.tfl.gov.uk/StopPoint/Search/{query}` (resolving place names the agent is asked about, such as "London Bridge"). Both are TfL Unified API, called only by the CyclePulse server.
 - **Terms:** TfL's transport data service licence, which is based on the Open Government Licence v2.0 with TfL-specific amendments: <https://tfl.gov.uk/corporate/terms-and-conditions/transport-data-service>. Checked 3 December 2026.
-- **Required attribution** (shown in the site footer and on the landing page Data section):
+- **Required attribution** (shown in full by `components/os/data-credits.tsx` at the foot of every workspace page and the privacy page; the Agent and Explore views carry "Powered by TfL Open Data", linked to the full notice, and the map attribution control repeats it):
 
   > Powered by TfL Open Data
   >

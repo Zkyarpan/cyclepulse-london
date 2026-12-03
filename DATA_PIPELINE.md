@@ -80,7 +80,14 @@ Normalised `Station` fields:
 ### Client payloads
 
 - `GET /api/stations` returns a compact JSON array (`lib/tfl/compact.ts`), with `Cache-Control: s-maxage=30, stale-while-revalidate=30`, and `503` plus `Retry-After` on failure.
-- The landing-page map receives a **packed string** (`lib/tfl/packed.ts`, about 24 bytes per station: id, projected x/y, counts) instead of JSON objects. Names load lazily from `/api/stations` on first interaction. This cut the home page from 684 KB to 362 KB raw (106 KB to 66 KB gzipped).
+- The compact payload includes `rejectedCount` (TfL entries dropped by validation), which the Intelligence workspace reports as a data-quality check.
+- `lib/tfl/packed.ts` (a packed string encoding, about 24 bytes per station) served the former landing-page map. No page uses it since the agent redesign; it is kept, with its tests, for a possible 3D network view.
+
+### Place search (agent)
+
+- `GET /api/places?q=` resolves a place name with TfL `StopPoint/Search` (modes: tube, national rail, overground, DLR, Elizabeth line, bus). The query must be 2–60 letters, digits, spaces or basic punctuation; anything else is `400`.
+- `lib/tfl/places-parse.ts` keeps matches inside Greater London bounds (lat 51.2–51.8, lon −0.75–0.5), because TfL search also returns stops elsewhere (for example in Merseyside), puts hubs first, then rail, then bus, merges same-name matches within 400 m, and returns at most five.
+- Results are cached on the server for a day (`'use cache'`, `cacheLife("days")`) and sent with `Cache-Control: public, max-age=3600, s-maxage=86400`. Failures return `503`; the agent then falls back to docking-station names and says so.
 
 ---
 
@@ -134,6 +141,10 @@ Metric fields:
 - Hour keys are integers 0–23, weekday keys are Mon–Sun, and station ids match `BikePoints_\d+`.
 - The station count must equal `metadata.unique_stations_tracked`.
 - Missing hours or weekdays become `{ covered: false }`, **never zero**. Weekdays with under half the samples of the best-covered day are flagged `partial`.
+
+### Serving
+
+`GET /api/history` returns `buildHistorySummary()` (`lib/historical/summary.ts`): coverage, network means, hourly and weekday patterns (uncovered entries stay `covered: false`), the 12 stations most often empty in the sample (only stations with at least half the median sample count are ranked), and a compact per-station table. It is built statically. The agent fetches it once per tab for history questions and station cards; the Intelligence page reads the same summary at build time.
 
 ### Interpretation rules (enforced in the UI)
 

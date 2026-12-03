@@ -60,7 +60,7 @@ export const BRAND_COLORS = {
   white: "#FFFFFF",
 } as const;
 
-export type MarkTone = "brand" | "mono" | "inverted";
+export type MarkTone = "brand" | "mono" | "inverted" | "auto";
 
 /** Colours for C, pulse and dot in each tone. */
 export const MARK_TONES = {
@@ -70,6 +70,8 @@ export const MARK_TONES = {
   mono: { c: "currentColor", pulse: "currentColor", dot: "currentColor" },
   /** On forest or other dark surfaces. */
   inverted: { c: BRAND_COLORS.canvas, pulse: BRAND_COLORS.lime, dot: BRAND_COLORS.lime },
+  /** Follows the active theme via CSS variables (brand on light, inverted on dark). React only. */
+  auto: { c: "var(--cp-mark-c)", pulse: "var(--cp-mark-pulse)", dot: "var(--cp-mark-pulse)" },
 } as const;
 
 /** App tile: forest square with the inverted mark at 78% scale. */

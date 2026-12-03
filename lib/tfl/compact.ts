@@ -23,6 +23,8 @@ export interface CompactStation {
 export interface CompactNetwork {
   fetchedAt: string;
   latestReportAt: string | null;
+  /** TfL entries dropped by validation (missing ids, coordinates or counts). */
+  rejectedCount: number;
   stations: CompactStation[];
 }
 
@@ -43,5 +45,5 @@ export function toCompactStation(s: Station): CompactStation {
 }
 
 export function toCompactNetwork(n: LiveNetwork): CompactNetwork {
-  return { fetchedAt: n.fetchedAt, latestReportAt: n.latestReportAt, stations: n.stations.map(toCompactStation) };
+  return { fetchedAt: n.fetchedAt, latestReportAt: n.latestReportAt, rejectedCount: n.rejectedCount, stations: n.stations.map(toCompactStation) };
 }

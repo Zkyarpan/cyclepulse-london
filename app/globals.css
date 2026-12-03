@@ -15,7 +15,9 @@
 
 @custom-variant dark (&:is(.dark *));
 
+
 :root {
+  color-scheme: light;
   /* ── Brand palette ─────────────────────────────────────────────────────── */
   --cp-forest: #123d30; /* 11.35:1, primary surface + text */
   --cp-forest-deep: #0b2a21;
@@ -55,7 +57,12 @@
   --cp-offline: var(--cp-n-400);
   --cp-historical: #5b6b8c; /* historical data, kept visually distinct from live */
   --cp-historical-wash: #eef1f7;
-  --cp-me: #2563eb; /* the rider's own location on maps (conventional blue; 5.17:1) */
+  --cp-me: #2563eb; /* the rider's own location on maps (conventional blue; 4.85:1 on canvas) */
+  --cp-on-low: #111827; /* text on amber fills, in both themes */
+  --cp-on-accent: #f7f8f5; /* text on the primary (forest) surface */
+  --cp-mark-c: var(--cp-forest);
+  --cp-mark-pulse: var(--cp-green);
+  --cp-walk: #5b6b8c; /* walking legs on journey maps */
 
   /* ── Typography ───────────────────────────────────────────────────────── */
   --cp-font-sans: var(--font-manrope), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -124,6 +131,62 @@
   --sidebar-accent-foreground: var(--cp-ink);
   --sidebar-border: var(--cp-n-200);
   --sidebar-ring: var(--cp-green);
+}
+
+/*
+ * Dark appearance: a calm, low-glare operating-system palette. Roles swap
+ * rather than invert: lime becomes the primary surface (with deep-forest text)
+ * and forest becomes its ink, so every `bg-forest text-canvas` control keeps
+ * its meaning and contrast. Ratios are against --cp-canvas (#0d1210).
+ */
+.dark {
+  color-scheme: dark;
+  --cp-forest: #c6f36b; /* primary surface + accent text (14.8:1 on canvas) */
+  --cp-forest-deep: #e2fbb0;
+  --cp-forest-soft: #a9dc4e;
+  --cp-lime: #123d30; /* ink on the lime primary */
+  --cp-lime-soft: #1b2a1d;
+  --cp-canvas: #0d1210;
+  --cp-ink: #edf2ee; /* 16.7:1 */
+  --cp-green: #22c55e;
+  --cp-green-ink: #4ade80; /* 10.9:1 */
+  --cp-green-wash: #11261a;
+
+  --cp-n-0: #141b18;
+  --cp-n-25: #111714;
+  --cp-n-50: #161e1a;
+  --cp-n-100: #1c2520;
+  --cp-n-150: #222c27;
+  --cp-n-200: #2a3530; /* hairlines */
+  --cp-n-300: #3a4741;
+  --cp-n-400: #66756d; /* icons / non-text */
+  --cp-n-500: #8d9a93; /* minimum for text (6.5:1; 6.0:1 on cards) */
+  --cp-n-600: #a8b4ad; /* secondary text (8.8:1) */
+  --cp-n-700: #c5cfc9;
+  --cp-n-800: #dde4df;
+
+  --cp-low: #f59e0b;
+  --cp-low-ink: #fbbf24; /* 11.3:1 */
+  --cp-low-wash: #2a2110;
+  --cp-out: #ef4444;
+  --cp-out-ink: #f87171; /* 6.8:1 */
+  --cp-out-wash: #2c1616;
+  --cp-historical: #91a3c7;
+  --cp-historical-wash: #19202d;
+  --cp-me: #60a5fa;
+  --cp-on-accent: #0d1210;
+  --cp-mark-c: #edf2ee;
+  --cp-mark-pulse: #c6f36b;
+  --cp-walk: #91a3c7;
+
+  --cp-shadow-xs: 0 1px 0 rgb(0 0 0 / 0.3);
+  --cp-shadow-sm: 0 1px 2px rgb(0 0 0 / 0.4), 0 0 0 1px rgb(255 255 255 / 0.05);
+  --cp-shadow-md: 0 6px 16px -6px rgb(0 0 0 / 0.5), 0 0 0 1px rgb(255 255 255 / 0.06);
+  --cp-shadow-lg: 0 24px 48px -20px rgb(0 0 0 / 0.6), 0 0 0 1px rgb(255 255 255 / 0.06);
+  --cp-shadow-float: 0 10px 30px -10px rgb(0 0 0 / 0.65), 0 0 0 1px rgb(255 255 255 / 0.07);
+
+  --primary-foreground: var(--cp-on-accent);
+  --ring: var(--cp-green-ink);
 }
 
 @theme inline {
@@ -201,6 +264,9 @@
   --color-historical: var(--cp-historical);
   --color-historical-wash: var(--cp-historical-wash);
   --color-me: var(--cp-me);
+  --color-on-accent: var(--cp-on-accent);
+  --color-on-low: var(--cp-on-low);
+  --color-walk: var(--cp-walk);
 
   /* shadcn semantic */
   --color-background: var(--background);
@@ -300,7 +366,6 @@
   }
   html {
     @apply font-sans;
-    color-scheme: light;
     -webkit-text-size-adjust: 100%;
     text-rendering: optimizeLegibility;
     scroll-padding-top: calc(var(--cp-nav-h) + 1rem);
@@ -393,4 +458,22 @@
 .cp-net[data-mode="bikes"] circle[data-b="n"],
 .cp-net[data-mode="docks"] circle[data-d="n"] {
   fill: var(--cp-out);
+}
+
+/* MapLibre controls follow the theme (the library ships light-only chrome). */
+.dark .maplibregl-ctrl.maplibregl-ctrl-attrib,
+.dark .maplibregl-ctrl-attrib.maplibregl-compact-show,
+.dark .maplibregl-ctrl-group {
+  background-color: color-mix(in oklab, var(--cp-n-0) 92%, transparent);
+  color: var(--cp-n-600);
+}
+.dark .maplibregl-ctrl-attrib a {
+  color: var(--cp-n-700);
+}
+.dark .maplibregl-ctrl-attrib-button,
+.dark .maplibregl-ctrl-group .maplibregl-ctrl-icon {
+  filter: invert(1);
+}
+.dark .maplibregl-ctrl-group button + button {
+  border-top-color: var(--cp-n-200);
 }

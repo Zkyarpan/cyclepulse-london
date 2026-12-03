@@ -16,6 +16,7 @@ import { exploreQuery, parseExploreParams } from "@/lib/explore/params";
 import { matchScore, normalise } from "@/lib/search";
 import type { CompactNetwork, CompactStation } from "@/lib/tfl/compact";
 import { loadStations } from "@/lib/tfl/station-store";
+import { useResolvedTheme } from "@/lib/theme/theme";
 import { cn } from "@/lib/utils";
 
 import { ExploreControls } from "./explore-controls";
@@ -75,6 +76,7 @@ export function Explorer() {
   const searchParams = useSearchParams();
   const query = searchParams.toString();
   const isDesktop = useIsDesktop();
+  const theme = useResolvedTheme();
 
   // ── State, seeded from the URL ──────────────────────────────────────────
   const [initial] = useState(() => parseExploreParams(searchParams));
@@ -348,7 +350,7 @@ export function Explorer() {
               <button
                 type="button"
                 onClick={() => setView("list")}
-                className="mt-4 h-10 rounded-xl bg-forest px-4 text-ui font-semibold text-canvas md:hidden"
+                className="mt-4 h-10 rounded-xl bg-forest px-4 text-ui font-semibold text-on-accent md:hidden"
               >
                 Show station list
               </button>
@@ -357,6 +359,7 @@ export function Explorer() {
         ) : (
           <StationMap
             ref={mapRef}
+            theme={theme}
             stations={features}
             selected={selected}
             user={userPos}
@@ -416,7 +419,7 @@ export function Explorer() {
           <button
             type="button"
             onClick={() => setView("list")}
-            className="absolute bottom-20 left-1/2 inline-flex h-11 -translate-x-1/2 items-center gap-2 rounded-full bg-forest px-5 text-ui font-semibold text-canvas shadow-float md:hidden"
+            className="absolute bottom-20 left-1/2 inline-flex h-11 -translate-x-1/2 items-center gap-2 rounded-full bg-forest px-5 text-ui font-semibold text-on-accent shadow-float md:hidden"
           >
             <Icon icon={LeftToRightListBulletIcon} className="size-4 text-lime" />
             List
@@ -450,7 +453,7 @@ export function Explorer() {
         <button
           type="button"
           onClick={() => setView("map")}
-          className="fixed bottom-[calc(var(--cp-tabbar-h)+var(--cp-safe-bottom)+1rem)] left-1/2 z-30 inline-flex h-11 -translate-x-1/2 items-center gap-2 rounded-full bg-forest px-5 text-ui font-semibold text-canvas shadow-float md:hidden"
+          className="fixed bottom-[calc(var(--cp-tabbar-h)+var(--cp-safe-bottom)+1rem)] left-1/2 z-30 inline-flex h-11 -translate-x-1/2 items-center gap-2 rounded-full bg-forest px-5 text-ui font-semibold text-on-accent shadow-float md:hidden"
         >
           <Icon icon={MapsIcon} className="size-4 text-lime" />
           Map
@@ -474,7 +477,7 @@ function DataState({ status, onRetry }: { status: "loading" | "error"; onRetry: 
     <div role="alert" className="px-4 py-10 text-center">
       <p className="text-ui font-semibold text-ink">Live availability is unavailable</p>
       <p className="mt-1 text-caption text-n-600">TfL’s feed couldn’t be reached. We don’t show old or estimated counts in its place.</p>
-      <button type="button" onClick={onRetry} className="mt-4 h-10 rounded-xl bg-forest px-4 text-ui font-semibold text-canvas">
+      <button type="button" onClick={onRetry} className="mt-4 h-10 rounded-xl bg-forest px-4 text-ui font-semibold text-on-accent">
         Try again
       </button>
     </div>

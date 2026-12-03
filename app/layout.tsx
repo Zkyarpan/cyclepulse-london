@@ -3,6 +3,7 @@ import { Geist_Mono, Manrope } from "next/font/google";
 
 import { Providers } from "@/components/providers";
 import { SITE, siteUrl } from "@/lib/site";
+import { THEME_SCRIPT } from "@/lib/theme/script";
 
 import "./globals.css";
 
@@ -39,8 +40,11 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#F7F8F5",
-  colorScheme: "light",
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#F7F8F5" },
+    { media: "(prefers-color-scheme: dark)", color: "#0D1210" },
+  ],
+  colorScheme: "light dark",
   width: "device-width",
   initialScale: 1,
   // Lets the layout extend under the iPhone notch / home indicator; safe areas are padded in CSS.
@@ -49,11 +53,15 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en-GB" className={`${manrope.variable} ${geistMono.variable} h-full antialiased`}>
+    // The theme script sets class/style on <html> before hydration, hence suppressHydrationWarning.
+    <html lang="en-GB" className={`${manrope.variable} ${geistMono.variable} h-full antialiased`} suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
+      </head>
       <body className="flex min-h-full flex-col">
         <a
           href="#main"
-          className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-100 focus:rounded-md focus:bg-forest focus:px-3 focus:py-2 focus:text-canvas"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-100 focus:rounded-md focus:bg-forest focus:px-3 focus:py-2 focus:text-on-accent"
         >
           Skip to content
         </a>

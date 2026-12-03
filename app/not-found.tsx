@@ -22,7 +22,7 @@ export default function NotFound() {
                 <Link href="/explore">Open the map</Link>
               </Button>
               <Button asChild variant="outline" size="lg" className="h-11 rounded-xl px-4">
-                <Link href="/">Home</Link>
+                <Link href="/">Ask the agent</Link>
               </Button>
             </>
           }

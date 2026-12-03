@@ -8,14 +8,18 @@ import { useEffect, useImperativeHandle, useRef, type Ref } from "react";
 import type { LatLon } from "@/lib/explore/distance";
 import { EMPTY_COLLECTION, MARKER_TOKENS, type StationFeatureCollection } from "@/lib/explore/map-features";
 import type { MarkerLevel } from "@/lib/explore/filters";
+import type { ResolvedTheme } from "@/lib/theme/theme";
 import { cn } from "@/lib/utils";
 
 /**
- * Base map: OpenFreeMap's Positron style (OpenStreetMap data, no API key, no
- * cookies). Attribution is shown by the map's attribution control and listed in
- * DATA_ATTRIBUTION.md.
+ * Base maps: OpenFreeMap's Positron (light) and Dark styles (OpenStreetMap data,
+ * no API key, no cookies). Attribution is shown by the map's attribution control
+ * and listed in DATA_ATTRIBUTION.md.
  */
-const STYLE_URL = "https://tiles.openfreemap.org/styles/positron";
+const STYLE_URL: Record<ResolvedTheme, string> = {
+  light: "https://tiles.openfreemap.org/styles/positron",
+  dark: "https://tiles.openfreemap.org/styles/dark",
+};
 const LONDON: [number, number] = [-0.1276, 51.5072];
 /** Greater London with a margin; keeps panning near the network. */
 const MAX_BOUNDS: [[number, number], [number, number]] = [
@@ -24,7 +28,29 @@ const MAX_BOUNDS: [[number, number], [number, number]] = [
 ];
 const FONT = ["Noto Sans Bold"];
 const SOURCE = "stations";
-const LAYERS = { clusters: "station-clusters", clusterCount: "station-cluster-count", stations: "stations", labels: "station-labels", selected: "station-selected", me: "me-dot", meAccuracy: "me-accuracy" } as const;
+const LAYERS = {
+  clusters: "station-clusters",
+  clusterCount: "station-cluster-count",
+  stations: "stations",
+  labels: "station-labels",
+  selected: "station-selected",
+  me: "me-dot",
+  meAccuracy: "me-accuracy",
+  lineWalk: "overlay-walk",
+  lineCycle: "overlay-cycle",
+  pins: "overlay-pins",
+  pinLabels: "overlay-pin-labels",
+} as const;
+
+/**
+ * Annotations drawn over the stations (used by the agent): numbered picks,
+ * origin/destination pins, and straight-line journey legs. Legs are drawn as
+ * straight segments on purpose: they are not routes.
+ */
+export interface MapOverlay {
+  pins: { lat: number; lon: number; kind: "origin" | "destination" | "pick" | "alt"; label: string }[];
+  legs: { from: LatLon; to: LatLon; mode: "walk" | "cycle" }[];
+}
 
 export type MapStatus = "loading" | "ready" | "unavailable";
 
@@ -44,7 +70,9 @@ export interface StationMapHandle {
 
 interface StationMapProps {
   ref?: Ref<StationMapHandle>;
+  theme: ResolvedTheme;
   stations: StationFeatureCollection;
+  overlay?: MapOverlay | null;
   selected: LatLon | null;
   user: UserPosition | null;
   onSelect: (id: string | null) => void;
@@ -99,14 +127,14 @@ function metresToPixelsExpr(metres: number, lat: number): ExpressionSpecificatio
  * Station identity is never colour-alone: counts are printed on markers, empty
  * stations are hollow, and the list view carries everything in text.
  */
-export function StationMap({ ref, stations, selected, user, onSelect, onStatusChange, className }: StationMapProps) {
+export function StationMap({ ref, theme, stations, overlay = null, selected, user, onSelect, onStatusChange, className }: StationMapProps) {
   const containerRef = useRef<HTMLDivElement>(null);
   const mapRef = useRef<MapLibreMap | null>(null);
   const readyRef = useRef(false);
   // Latest props, read by the map's load handler and event listeners.
-  const latest = useRef({ stations, selected, user, onSelect, onStatusChange });
+  const latest = useRef({ stations, overlay, selected, user, onSelect, onStatusChange });
   useEffect(() => {
-    latest.current = { stations, selected, user, onSelect, onStatusChange };
+    latest.current = { stations, overlay, selected, user, onSelect, onStatusChange };
   });
 
   useImperativeHandle(
@@ -168,8 +196,8 @@ export function StationMap({ ref, stations, selected, user, onSelect, onStatusCh
       try {
         map = new maplibre.Map({
           container: containerRef.current,
-          style: STYLE_URL,
-          transformStyle: (_previous, next) => tuneBaseStyle(next),
+          style: STYLE_URL[theme],
+          transformStyle: (_previous, next) => tuneBaseStyle(next, theme),
           center: LONDON,
           zoom: 12.6,
           minZoom: 9,
@@ -203,8 +231,9 @@ export function StationMap({ ref, stations, selected, user, onSelect, onStatusCh
         if (!map) return;
         addStationLayers(map);
         readyRef.current = true;
-        const { stations, selected, user } = latest.current;
+        const { stations, overlay, selected, user } = latest.current;
         (map.getSource(SOURCE) as GeoJSONSource).setData(stations);
+        setOverlay(map, overlay);
         setSelected(map, selected);
         setUser(map, user);
         latest.current.onStatusChange("ready");
@@ -262,7 +291,13 @@ export function StationMap({ ref, stations, selected, user, onSelect, onStatusCh
       map?.remove();
       mapRef.current = null;
     };
-  }, []);
+    // Recreated when the theme changes: the base style and token colours differ.
+  }, [theme]);
+
+  useEffect(() => {
+    const map = mapRef.current;
+    if (map && readyRef.current) setOverlay(map, overlay);
+  }, [overlay]);
 
   useEffect(() => {
     const map = mapRef.current;
@@ -294,19 +329,36 @@ export function StationMap({ ref, stations, selected, user, onSelect, onStatusCh
  * and water, and no road-shield layers (US/motorway shields are irrelevant here
  * and their filters log spec warnings).
  */
-function tuneBaseStyle(style: StyleSpecification): StyleSpecification {
-  const paint: Record<string, Record<string, string>> = {
-    background: { "background-color": "#f3f4f0" },
-    park: { "fill-color": "#e2ebdd" },
-    landcover_wood: { "fill-color": "#dfe8da" },
-    water: { "fill-color": "#cbd8db" },
-    building: { "fill-color": "#ebece7" },
-  };
+function tuneBaseStyle(style: StyleSpecification, theme: ResolvedTheme): StyleSpecification {
+  const paint: Record<string, Record<string, string>> =
+    theme === "light"
+      ? {
+          background: { "background-color": "#f3f4f0" },
+          park: { "fill-color": "#e2ebdd" },
+          landcover_wood: { "fill-color": "#dfe8da" },
+          water: { "fill-color": "#cbd8db" },
+          building: { "fill-color": "#ebece7" },
+        }
+      : {
+          background: { "background-color": "#0f1513" },
+          landuse_park: { "fill-color": "#16211b" },
+          landcover_wood: { "fill-color": "#16211b" },
+          water: { "fill-color": "#0b1a1f" },
+          waterway: { "line-color": "#0b1a1f" },
+          building: { "fill-color": "#141a17" },
+        };
   return {
     ...style,
     layers: style.layers
       .filter((layer) => !layer.id.includes("shield"))
-      .map((layer) => (paint[layer.id] && "paint" in layer ? ({ ...layer, paint: { ...layer.paint, ...paint[layer.id] } } as typeof layer) : layer)),
+      .map((layer) => {
+        if (!("paint" in layer) || !layer.paint) return layer;
+        // Decorative fill patterns (e.g. "wood-pattern") are missing from some
+        // OpenFreeMap sprites; flat tinted fills read better on a data map anyway.
+        const rest: Record<string, unknown> = { ...layer.paint };
+        delete rest["fill-pattern"];
+        return { ...layer, paint: { ...rest, ...(paint[layer.id] ?? {}) } } as typeof layer;
+      }),
   };
 }
 
@@ -315,6 +367,8 @@ function addStationLayers(map: MapLibreMap) {
   const canvas = token("--cp-canvas", "#f7f8f5");
   const white = token("--cp-n-0", "#ffffff");
   const me = token("--cp-me", "#2563eb");
+  const walk = token("--cp-walk", "#5b6b8c");
+  const ink = token("--cp-ink", "#111827");
 
   map.addSource(SOURCE, {
     type: "geojson",
@@ -386,11 +440,66 @@ function addStationLayers(map: MapLibreMap) {
       "circle-stroke-width": 3,
     },
   });
+  map.addSource("overlay-lines", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
+  map.addSource("overlay-pins", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
+  map.addLayer({
+    id: LAYERS.lineWalk,
+    type: "line",
+    source: "overlay-lines",
+    filter: ["==", ["get", "mode"], "walk"],
+    layout: { "line-cap": "round" },
+    paint: { "line-color": walk, "line-width": 2.5, "line-dasharray": [1, 2] },
+  });
+  map.addLayer({
+    id: LAYERS.lineCycle,
+    type: "line",
+    source: "overlay-lines",
+    filter: ["==", ["get", "mode"], "cycle"],
+    layout: { "line-cap": "round" },
+    paint: { "line-color": forest, "line-width": 3.5, "line-opacity": 0.9 },
+  });
+  map.addLayer({
+    id: LAYERS.pins,
+    type: "circle",
+    source: "overlay-pins",
+    paint: {
+      "circle-color": ["match", ["get", "kind"], "pick", forest, "alt", white, "origin", me, ink],
+      "circle-radius": ["match", ["get", "kind"], "pick", 13, "alt", 11, 8],
+      "circle-stroke-color": ["match", ["get", "kind"], "alt", forest, white],
+      "circle-stroke-width": ["match", ["get", "kind"], "alt", 2, 2.5],
+    },
+  });
+  map.addLayer({
+    id: LAYERS.pinLabels,
+    type: "symbol",
+    source: "overlay-pins",
+    filter: ["in", ["get", "kind"], ["literal", ["pick", "alt"]]],
+    layout: { "text-field": ["get", "label"], "text-font": FONT, "text-size": 12, "text-allow-overlap": true, "text-ignore-placement": true },
+    paint: { "text-color": ["match", ["get", "kind"], "pick", canvas, forest] },
+  });
   map.addLayer({
     id: LAYERS.me,
     type: "circle",
     source: "me",
     paint: { "circle-color": me, "circle-radius": 7, "circle-stroke-color": white, "circle-stroke-width": 2.5 },
+  });
+}
+
+function setOverlay(map: MapLibreMap, overlay: MapOverlay | null) {
+  const lines = {
+    type: "FeatureCollection" as const,
+    features: (overlay?.legs ?? []).map((l) => ({
+      type: "Feature" as const,
+      geometry: { type: "LineString" as const, coordinates: [[l.from.lon, l.from.lat], [l.to.lon, l.to.lat]] },
+      properties: { mode: l.mode },
+    })),
+  };
+  // Draw alternatives first so the main pick sits on top.
+  const pins = [...(overlay?.pins ?? [])].sort((a, b) => Number(a.kind === "pick") - Number(b.kind === "pick"));
+  void (map.getSource("overlay-lines") as GeoJSONSource | undefined)?.setData(lines);
+  void (map.getSource("overlay-pins") as GeoJSONSource | undefined)?.setData({
+    type: "FeatureCollection",
+    features: pins.map((p) => ({ type: "Feature", geometry: { type: "Point", coordinates: [p.lon, p.lat] }, properties: { kind: p.kind, label: p.label } })),
   });
 }
 

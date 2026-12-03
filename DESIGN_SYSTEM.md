@@ -30,6 +30,27 @@ Light-first, calm and spatial. Tokens live in [`app/globals.css`](app/globals.cs
 | `canvas` | `#F7F8F5` | Page background | n/a |
 | `ink` | `#111827` | Body text | 16.64:1 |
 
+### Dark theme
+
+Dark mode is **selected, not inverted**: `.dark` on `<html>` redefines the same tokens (`app/globals.css`), so components never branch on theme. The brand roles swap. Lime becomes the primary surface and accent text, and forest becomes the ink on it, so a `bg-forest text-on-accent` control reads lime-on-charcoal in dark and white-on-forest in light.
+
+| Token | Light | Dark | Dark contrast on canvas `#0D1210` |
+|---|---|---|---|
+| `canvas` | `#F7F8F5` | `#0D1210` (charcoal) | n/a |
+| `ink` | `#111827` | `#EDF2EE` | 16.7:1 |
+| `forest` (primary surface, accent text) | `#123D30` | `#C6F36B` | 14.8:1 |
+| `on-accent` (text on primary) | `#F7F8F5` | `#0D1210` | 14.8:1 on lime |
+| `green-ink` | `#15803D` | `#4ADE80` | 10.9:1 |
+| `n-500` (minimum text) | `#646C63` | `#8D9A93` | 6.5:1 (6.0:1 on cards) |
+| `n-600` (secondary text) | `#4F574E` | `#A8B4AD` | 8.8:1 |
+| `low-ink` | `#B45309` | `#FBBF24` | 11.3:1 |
+| `out-ink` | `#B91C1C` | `#F87171` | 6.8:1 |
+| `historical` | `#5B6B8C` | `#91A3C7` | 7.4:1 |
+
+Map-specific tokens: `me` (the rider's location; `#2563EB` light, 4.85:1 on canvas; `#60A5FA` dark), `walk` (straight-line walking legs; historical blue-grey) and `mark-c` / `mark-pulse` (logo colours that follow the theme, used by `BrandMark tone="auto"`).
+
+**Theme switching.** Light, Dark or System is stored in `localStorage` (`cp-theme`). An inline script in the root layout's `<head>` applies the class before first paint, so there is no flash, and `useResolvedTheme()` follows the system setting live. The map swaps base styles (OpenFreeMap Positron or Dark, re-tinted in `tuneBaseStyle`), and MapLibre's controls are restyled in CSS.
+
 ### Neutrals (green-tinted)
 
 `n-0` `#FFFFFF` · `n-25` · `n-50` (= canvas) · `n-100` `#EFF1EC` · `n-150` · `n-200` `#DDE1D8` (hairlines) · `n-300` · `n-400` `#8A9188` (**icons only**, 3.04:1) · `n-500` `#646C63` (**minimum for text**, 5.09:1) · `n-600` `#4F574E` (secondary text, 7.02:1) · `n-700` · `n-800`.
@@ -101,7 +122,14 @@ Headings use `text-wrap: balance`; paragraphs use `text-wrap: pretty`.
 | `LiveStatus` | `components/live/live-status.tsx` | Live, Delayed, Out of date or Offline, plus fetch time |
 | `CommandPaletteProvider` / `useCommandPalette` | `components/command/command-palette.tsx` | ⌘K, Ctrl K or `/`; ranked station search |
 | `SearchTrigger` | `components/command/search-trigger.tsx` | Field (desktop) or icon (mobile) |
-| `AppShell` | `components/app-shell/app-shell.tsx` | Rail at ≥ md, tab bar below |
+| `OsShell` | `components/os/os-shell.tsx` | Expandable desktop rail (workspaces, search, theme); mobile tab bar with "More" sheet; safe areas |
+| `ThemeControl` | `components/os/theme-control.tsx` | Light, Dark, System radio group; compact variant |
+| `AgentWorkspace` | `components/agent/workspace.tsx` | Conversation, floating composer, resizable or collapsible context panel; full-screen map sheet on mobile |
+| `Block` | `components/agent/blocks.tsx` | One renderer per agent response type (recommendations, journey, station, explanation, history, clarify, error) |
+| `StepList`, `StatusPill` | `components/agent/activity-log.tsx` | Real tool calls with timings and attempts; run states |
+| `ContextMap` | `components/agent/context-map.tsx` | Live stations under the answer's pins and straight-line legs |
+| `PageFrame` | `components/agent/page-frame.tsx` | Header plus content plus `DataCredits` for non-conversational workspaces |
+| `DataCredits` | `components/os/data-credits.tsx` | Required TfL notice, dataset credit, non-endorsement |
 | `EmptyState` | `components/empty-state.tsx` | Branded empty, error and not-yet-built states |
 | `HourlyLineChart` | `components/charts/hourly-line-chart.tsx` | Single series: crosshair, keyboard reading, table view |
 | shadcn primitives | `components/ui/*` | Button, Command, Dialog, Sheet, Tooltip, Skeleton, Sonner, Input group |

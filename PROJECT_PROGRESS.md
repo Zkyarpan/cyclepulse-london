@@ -1,23 +1,75 @@
 # Project progress
 
-Last updated: 3 December 2026. Status: **local development; not deployed.** Public deployment waits for full local verification and the owner's approval.
+Last updated: 3 December 2026. Status: **local development on `redesign/agent-os`; not deployed.** Public deployment waits for full local verification and the owner's approval.
 
-## Milestones
+## CyclePulse OS redesign (branch `redesign/agent-os`)
+
+The product was reimagined as an agent-first workspace. The earlier milestones (below) are kept as history; the TfL integration, historical exports and validation, the Explore map, tests and GitHub configuration were preserved.
+
+| Phase | Scope | Status |
+|---|---|---|
+| 1 | Audit and agent-first architecture | ✅ Done |
+| 2 | Shell: desktop rail, conversation, resizable context panel; mobile tab bar, More sheet, floating composer, map sheet | ✅ Done |
+| 3 | Agent: deterministic intents, plans, 9 validated tools, run states, cancel and retry, session memory | ✅ Done ([AGENT_ARCHITECTURE.md](AGENT_ARCHITECTURE.md), [TOOL_REGISTRY.md](TOOL_REGISTRY.md)) |
+| 4 | Journey Confidence Engine; Journey planner, Saved commutes, System activity, Settings | ✅ Done ([RECOMMENDATION_ENGINE.md](RECOMMENDATION_ENGINE.md)) |
+| 5 | Light, Dark and System themes (no flash; themed maps and controls) | ✅ Done |
+| 6 | 3D intelligence core and procedural characters (lazy-loaded, static fallback, reflects real run states) | Not started |
+| 7 | Monitoring sessions (while the tab is open only; no background claims) | Not started |
+| 8 | Intelligence workspace | ✅ First version: live checks, coverage, pipeline, method |
+| 9 | Mobile, accessibility and performance audit; CSP | Partly: mobile layouts checked; full audit pending |
+| 10 | Test and verification pass | ✅ For phases 1–5 and 8 (below) |
+
+### Audit findings that shaped the redesign
+
+- There was **no recommendation engine** to preserve. Ranking existed only as "nearest first" in Explore, so the Journey Confidence Engine is new.
+- The landing page, marketing sections, site header and footer and the app shell were replaced by the OS shell. Each was checked as unused before deletion. `/insights` (a placeholder) now redirects to `/intelligence` (temporary redirect).
+- **The TfL attribution lived in the deleted site footer.** It was restored as `DataCredits` at the foot of every workspace and the privacy page.
+- `lib/tfl/packed.ts` and `components/ui/number-ticker.tsx` are no longer used by any page. They're kept for the planned 3D view; remove them if that changes.
+
+### Decisions to confirm with the owner
+
+- **Icons:** the brief lists Lucide React, but Hugeicons replaced Lucide earlier at the owner's request, so Hugeicons was kept.
+- **Logo:** the existing original C + pulse mark was kept and given a theme-aware `auto` tone, rather than replaced. A new mark can be designed if wanted.
+- **next-themes** was tried and removed in favour of a ~15-line first-party script (React 19 warns about scripts rendered by client components). Behaviour is the same: persisted choice, System follows the OS, no flash.
+- **Recharts** was not added; the existing accessible SVG chart covers current needs. Not adding it follows the brief's "no unnecessary dependencies".
+- **No routing service** is integrated, so no journey or walking times are shown anywhere. TfL Journey Planner is the candidate if durations are wanted.
+
+### Redesign verification (3 December 2026, local, against the running dev server)
+
+| Check | Result |
+|---|---|
+| `npm run lint` | ✅ 0 problems |
+| `npm run typecheck` | ✅ 0 errors |
+| `npm test` | ✅ 6 files, 81 tests (agent workflows, ranking, intents, place parsing, storage, TfL, historical) |
+| `npm run build` | ✅ 19 routes; every workspace static; `/api/stations` and `/api/places` dynamic; `/api/history` static |
+| 8 routes × light/dark × 1440/390 | ✅ All 200, no horizontal overflow, theme class applied, no app console errors (only headless SwiftShader GPU notices) |
+| Agent: "Find me a bicycle nearby" (granted, Waterloo) | ✅ 4 tool calls; Waterloo Station 1 first (90 m, 28 bikes, 96) |
+| Agent: "I want to cycle to London Bridge" | ✅ 6 tool calls; place via TfL search; walk 90 m · cycle 1.9 km · walk 60 m, labelled straight-line, no times |
+| Agent: why / alternatives / frequently empty / commute with none saved / nonsense | ✅ Explanation table; previous pick excluded after a fresh fetch; historical table with live "bikes now"; clarifications instead of guesses |
+| Location denied | ✅ Run stops with "Your location isn't available. Try naming a place…" |
+| `/api/stations` returning 503 | ✅ "Live availability couldn't be loaded from TfL. Nothing has been estimated…" with retry |
+| `/api/places` returning 503 | ✅ Falls back to docking-station names, labelled in the activity log |
+| Unknown place | ✅ "I couldn't find "xyzzyqq" in London…" |
+| Cancel during a slow fetch | ✅ Run marked Cancelled; no later steps ran |
+| Journey form → Save as commute → Check now → Activity | ✅ Commute ran with stored coordinates (4 tool calls, no geocoding); Activity listed 2 runs and 10 tool calls |
+| Settings | ✅ Weights normalise; all-zero refused; Clear local data removes preferences and commutes and keeps the theme |
+
+## Earlier milestones (before the redesign)
 
 | # | Milestone | Status |
 |---|---|---|
 | 1 | Repository audit | ✅ Done |
 | 2 | Design system | ✅ Done ([DESIGN_SYSTEM.md](DESIGN_SYSTEM.md)) |
-| 3 | Landing page and application shell | ✅ Done |
+| 3 | Landing page and application shell | ✅ Done, then replaced by the OS shell |
 | 3a | Brand identity and assets | ✅ Done ([BRAND_GUIDELINES.md](BRAND_GUIDELINES.md)) |
 | 3b | Icon library: Lucide → Hugeicons | ✅ Done |
 | 3c | Repository, documentation and CI | ✅ Done |
-| 4 | `/explore`: live map, clustering, filters, geolocation, station drawer, list view | ✅ Done |
-| 5 | Station detail | Planned |
-| 6 | `/insights`: historical analytics workspace | Planned |
+| 4 | `/explore`: live map, clustering, filters, geolocation, station drawer, list view | ✅ Done (kept in the redesign) |
+| 5 | Station detail | Superseded by the agent's station card and Explore drawer |
+| 6 | `/insights`: historical analytics workspace | Superseded by `/intelligence` |
 | 7 | PWA offline support (service worker; cached data labelled as cached) | Planned |
-| 8 | Optional 3D scene (dynamic import + static fallback) | Planned |
-| 9 | Performance and accessibility audit, CSP, deployment preview | Planned |
+| 8 | Optional 3D scene (dynamic import + static fallback) | Folded into redesign phase 6 |
+| 9 | Performance and accessibility audit, CSP, deployment preview | Folded into redesign phase 9 |
 
 ## 1. Audit (starting point)
 
@@ -132,7 +184,7 @@ An original C + pulse + dock logomark with full and micro optical sizes. Every a
 1. **Two RSC payloads (~100 KB each) on `/`.** This appears to be framework partial-prefetch behaviour; to investigate in Milestone 9.
 2. **TfL failure UI** is implemented but has not been visually tested against a real outage.
 3. **Cache revalidation over time** has not yet been observed on a deployed instance.
-4. **`/insights`** is a placeholder page that says so ("In development").
+4. **Session state is per tab and in memory.** A full page reload (not client navigation) starts a new session; this is intended and stated on the Activity page.
 5. **Dataset ShareAlike question.** The owner must decide whether to label `data/historical/` as CC BY-SA 3.0 before any public release. See [DATA_ATTRIBUTION.md](DATA_ATTRIBUTION.md).
 6. **No software licence chosen.** This awaits the owner's decision.
 7. **The PySpark job is not in this repository.** The exports can't be regenerated from here.
