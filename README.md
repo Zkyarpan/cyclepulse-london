@@ -80,7 +80,7 @@ npm run dev                  # http://localhost:3000
 | `npm run dev` | Development server |
 | `npm run build` / `npm start` | Production build / server |
 | `npm run lint` | ESLint (Next.js core-web-vitals + TypeScript rules) |
-| `npm run typecheck` | `tsc --noEmit` |
+| `npm run typecheck` | Generates Next.js route types (`next typegen`), then runs `tsc --noEmit` |
 | `npm test` | Vitest unit tests (parsing, validation, encoding) |
 | `npm run brand:generate` | Regenerate every logo, icon and OG asset from `lib/brand/geometry.ts` |
 

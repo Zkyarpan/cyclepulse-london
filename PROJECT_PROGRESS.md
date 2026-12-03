@@ -79,7 +79,7 @@ An original C + pulse + dock logomark with full and micro optical sizes. Every a
 | Check | Result |
 |---|---|
 | `npm run lint` | ✅ 0 problems |
-| `npm run typecheck` | ✅ 0 errors |
+| `npm run typecheck` | ✅ 0 errors (from a clean checkout, after `next typegen`) |
 | `npm test` | ✅ 3 files, 33 tests passed |
 | `npm run build` | ✅ 13 routes; `/` partial prerender, `/api/stations` dynamic, the rest static |
 | Lockfile with npm 11 (the version CI's Node 24 ships) | ✅ `npm ci --dry-run` succeeds |
@@ -92,6 +92,7 @@ An original C + pulse + dock logomark with full and micro optical sizes. Every a
 - **`'use cache'` and try/catch.** Catching inside a cached call during prerendering swallowed Next.js's internal "dynamic use cache" signal and logged a false error. The fix is `unstable_rethrow(error)` at the top of the `catch`.
 - **Never import constants for server code from a `"use client"` module.** On the server they become client references, so every packed coordinate was `NaN`. Shared constants now live in `lib/geo/network-frame.ts`, and a test guards against this.
 - **Tailwind token names can collide with built-in utilities.** A colour named `none` broke `fill-none` and `bg-none`, so it was renamed to `out`.
+- **Type-check from a clean checkout.** Next.js generates the global `LayoutProps` and `PageProps` helpers in `.next/types` during `dev` and `build`. Locally they already existed, so `tsc --noEmit` passed, but the first CI run failed. The fix is `typecheck: next typegen && tsc --noEmit`, verified by deleting `.next` and `next-env.d.ts` and re-running.
 - **opentype.js 2.0's `toPathData`** flips Y by default and can emit `NaN`. The brand script has its own serialiser, which rejects non-finite values.
 
 ## Known issues and open items
