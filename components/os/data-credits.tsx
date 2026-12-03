@@ -15,11 +15,15 @@ export function DataCredits({ className }: { className?: string }) {
         Map data © and database rights [2019].
       </p>
       <p>
-        Historical analysis uses the{" "}
+        Historical analysis is adapted from the{" "}
         <a href="https://huggingface.co/datasets/feregrino/london-cycles" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-ink">
           feregrino/london-cycles<span className="sr-only"> (opens in a new tab)</span>
         </a>{" "}
-        dataset (CC BY-SA 3.0), derived from the TfL BikePoint API. Map data © OpenStreetMap contributors, tiles by OpenFreeMap.
+        dataset by feregrino, derived from the TfL BikePoint API and licensed under{" "}
+        <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer license" className="underline underline-offset-2 hover:text-ink">
+          CC BY-SA 3.0<span className="sr-only"> (opens in a new tab)</span>
+        </a>
+        . CyclePulse’s aggregated summaries of it are shared under the same licence. Map data © OpenStreetMap contributors, tiles by OpenFreeMap.
       </p>
       <p>
         CyclePulse is an independent project, not affiliated with or endorsed by Transport for London.{" "}

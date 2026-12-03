@@ -2,7 +2,7 @@
 
 CyclePulse uses two open data sources. **Software licensing and dataset licensing are separate.** This file covers data only; the software licence is still to be decided (see README).
 
-> This document records what each source's own terms say. It is not legal advice. Items marked **open question** need the project owner's decision before any public release.
+> This document records what each source's own terms say. It is not legal advice. Licensing decisions taken for the first public release are recorded under each source.
 
 ## 1. Transport for London: BikePoint (live)
 
@@ -23,12 +23,12 @@ CyclePulse uses two open data sources. **Software licensing and dataset licensin
 - **Licence declared on the dataset card:** `cc-by-sa-3.0` (Creative Commons Attribution-ShareAlike 3.0). Checked 3 December 2026.
 - **Upstream:** the dataset is itself derived from the TfL BikePoint API, so TfL's attribution applies to it as well.
 - **What CyclePulse redistributes:** only aggregated summaries in `data/historical/*.json` (network, hourly, weekday and per-station means and rates), produced by a PySpark job from revision `9c3fb2f6eea7db267780cbf2be51c81c44150c76`. No raw rows are committed.
-- **Attribution in the product:** the footer, the landing-page Data section, and the README.
+- **Attribution in the product:** the credits footer (`components/os/data-credits.tsx`) on every workspace page and the privacy page, and the README. It names the dataset and author, links the licence, notes that CyclePulse's summaries are adapted from it, and states that they are shared under the same licence.
 
-### Open questions for the project owner
+### Licensing decisions for the V1 release (3 December 2026)
 
-1. **ShareAlike.** CC BY-SA requires adaptations to be shared under the same or a compatible licence. The aggregated JSON summaries may count as an adaptation. Before a **public** release, decide whether to mark `data/historical/` as CC BY-SA 3.0 (for example, with a `data/historical/LICENSE` notice) or to confirm that it isn't required. This licence would apply to the data files only, not the source code.
-2. **TfL terms alignment.** Confirm that the dataset's CC BY-SA declaration is compatible with TfL's licence for the underlying data. The dataset publisher chose the licence; CyclePulse has not verified that choice independently.
+1. **ShareAlike: applied.** CC BY-SA 3.0 §4(b) requires adaptations to be shared under the same licence. Treating the aggregated summaries as an adaptation is the cautious reading, so `data/historical/LICENSE.md` marks the summaries as CC BY-SA 3.0, records what was changed and repeats the upstream attribution. This covers the data files only, not the source code.
+2. **TfL terms alignment: not a blocker.** The dataset publisher chose CC BY-SA; CyclePulse has not verified that choice independently. CyclePulse also carries TfL's own required attribution wherever the historical data appears, so it meets the TfL licence directly and does not rely on the dataset's licence for the TfL-derived content.
 
 ## 3. Base map (Explore)
 
