@@ -1,0 +1,12 @@
+{
+  "source_attribution": "Transport for London (TfL) Open Data / feregrino/london-cycles",
+  "dataset_revision": "9c3fb2f6eea7db267780cbf2be51c81c44150c76",
+  "generation_timestamp": "2026-12-03T03:40:13.909246",
+  "schema_version": "v2.0-cyclepulse",
+  "total_observations_analyzed": 199293,
+  "unique_stations_tracked": 791,
+  "date_range": {
+    "start": "2022-05-01 01:15:20",
+    "end": "2022-05-04 00:47:52"
+  }
+}

@@ -1,0 +1,394 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+/*
+ * CyclePulse design tokens
+ * ────────────────────────────────────────────────────────────────────────────
+ * Light-first. Documented in DESIGN_SYSTEM.md; brand rules in BRAND_GUIDELINES.md.
+ * Contrast figures are WCAG 2.x ratios against --canvas (#F7F8F5).
+ *
+ *  Layer 1  :root primitives (--cp-*)       raw palette, type, space, motion
+ *  Layer 2  :root semantic (shadcn names)   background, primary, muted, …
+ *  Layer 3  @theme inline                   exposes both to Tailwind utilities
+ */
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* ── Brand palette ─────────────────────────────────────────────────────── */
+  --cp-forest: #123d30; /* 11.35:1, primary surface + text */
+  --cp-forest-deep: #0b2a21;
+  --cp-forest-soft: #1e5442;
+  --cp-green: #16a34a; /* fills + graphics only (3.09:1) */
+  --cp-green-ink: #15803d; /* green text on light (4.71:1) */
+  --cp-green-wash: #e8f5ec;
+  --cp-lime: #c6f36b; /* accent: only on forest (9.47:1), never as text on light */
+  --cp-lime-soft: #eefbd0;
+  --cp-canvas: #f7f8f5;
+  --cp-ink: #111827; /* 16.64:1 */
+
+  /* ── Neutrals (green-tinted, sit with the canvas) ─────────────────────── */
+  --cp-n-0: #ffffff;
+  --cp-n-25: #fbfcfa;
+  --cp-n-50: #f7f8f5;
+  --cp-n-100: #eff1ec;
+  --cp-n-150: #e7eae3;
+  --cp-n-200: #dde1d8; /* hairline borders */
+  --cp-n-300: #c5cbc2;
+  --cp-n-400: #8a9188; /* icons / non-text only (3.04:1) */
+  --cp-n-500: #646c63; /* minimum for text (5.09:1) */
+  --cp-n-600: #4f574e; /* secondary text (7.02:1) */
+  --cp-n-700: #3a4139;
+  --cp-n-800: #252b26;
+
+  /* ── Availability semantics ───────────────────────────────────────────── */
+  --cp-ok: var(--cp-green); /* plenty available: fill */
+  --cp-ok-ink: var(--cp-green-ink);
+  --cp-ok-wash: var(--cp-green-wash);
+  --cp-low: #f59e0b; /* few available: fill (pair with ink text) */
+  --cp-low-ink: #b45309; /* 4.71:1 */
+  --cp-low-wash: #fef3c7;
+  --cp-out: #dc2626; /* none available: fill (white text 4.83:1) */
+  --cp-out-ink: #b91c1c; /* 6.07:1 */
+  --cp-out-wash: #fee2e2;
+  --cp-offline: var(--cp-n-400);
+  --cp-historical: #5b6b8c; /* historical data, kept visually distinct from live */
+  --cp-historical-wash: #eef1f7;
+
+  /* ── Typography ───────────────────────────────────────────────────────── */
+  --cp-font-sans: var(--font-manrope), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --cp-font-mono: var(--font-geist-mono), ui-monospace, "SF Mono", Menlo, monospace;
+
+  /* ── Spacing & layout ─────────────────────────────────────────────────── */
+  --cp-gutter: clamp(1rem, 0.6rem + 1.8vw, 2rem);
+  --cp-section: clamp(4.5rem, 3rem + 6vw, 8.5rem);
+  --cp-container: 76rem;
+  --cp-nav-h: 3.75rem;
+  --cp-rail-w: 4.5rem;
+  --cp-tabbar-h: 4rem;
+  --cp-safe-top: env(safe-area-inset-top, 0px);
+  --cp-safe-bottom: env(safe-area-inset-bottom, 0px);
+  --cp-safe-left: env(safe-area-inset-left, 0px);
+  --cp-safe-right: env(safe-area-inset-right, 0px);
+
+  /* ── Elevation ────────────────────────────────────────────────────────── */
+  --cp-shadow-xs: 0 1px 0 rgb(17 24 39 / 0.04);
+  --cp-shadow-sm: 0 1px 2px rgb(17 24 39 / 0.05), 0 0 0 1px rgb(17 24 39 / 0.05);
+  --cp-shadow-md: 0 6px 16px -6px rgb(18 61 48 / 0.12), 0 1px 3px rgb(17 24 39 / 0.06),
+    0 0 0 1px rgb(17 24 39 / 0.05);
+  --cp-shadow-lg: 0 24px 48px -20px rgb(18 61 48 / 0.22), 0 4px 10px -4px rgb(17 24 39 / 0.06),
+    0 0 0 1px rgb(17 24 39 / 0.05);
+  --cp-shadow-float: 0 10px 30px -10px rgb(17 24 39 / 0.24), 0 0 0 1px rgb(17 24 39 / 0.06);
+
+  /* ── Motion ───────────────────────────────────────────────────────────── */
+  --cp-ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --cp-ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --cp-ease-spring: cubic-bezier(0.34, 1.36, 0.64, 1);
+  --cp-dur-instant: 90ms;
+  --cp-dur-fast: 160ms;
+  --cp-dur-base: 240ms;
+  --cp-dur-slow: 420ms;
+
+  /* ── shadcn semantic layer ────────────────────────────────────────────── */
+  --background: var(--cp-canvas);
+  --foreground: var(--cp-ink);
+  --card: var(--cp-n-0);
+  --card-foreground: var(--cp-ink);
+  --popover: var(--cp-n-0);
+  --popover-foreground: var(--cp-ink);
+  --primary: var(--cp-forest);
+  --primary-foreground: var(--cp-canvas);
+  --secondary: var(--cp-n-100);
+  --secondary-foreground: var(--cp-ink);
+  --muted: var(--cp-n-100);
+  --muted-foreground: var(--cp-n-600);
+  --accent: var(--cp-n-100);
+  --accent-foreground: var(--cp-ink);
+  --destructive: var(--cp-out-ink);
+  --border: var(--cp-n-200);
+  --input: var(--cp-n-200);
+  --ring: var(--cp-green);
+  --chart-1: var(--cp-forest);
+  --chart-2: var(--cp-green);
+  --chart-3: var(--cp-historical);
+  --chart-4: var(--cp-low);
+  --chart-5: var(--cp-n-400);
+  --radius: 0.625rem;
+  --sidebar: var(--cp-n-0);
+  --sidebar-foreground: var(--cp-ink);
+  --sidebar-primary: var(--cp-forest);
+  --sidebar-primary-foreground: var(--cp-canvas);
+  --sidebar-accent: var(--cp-n-100);
+  --sidebar-accent-foreground: var(--cp-ink);
+  --sidebar-border: var(--cp-n-200);
+  --sidebar-ring: var(--cp-green);
+}
+
+@theme inline {
+  /* Fonts */
+  --font-sans: var(--cp-font-sans);
+  --font-heading: var(--cp-font-sans);
+  --font-mono: var(--cp-font-mono);
+
+  /* Type scale — size / line-height / tracking travel together */
+  --text-display: clamp(2.75rem, 1.55rem + 5.1vw, 5.25rem);
+  --text-display--line-height: 0.98;
+  --text-display--letter-spacing: -0.045em;
+  --text-h1: clamp(2.125rem, 1.5rem + 2.6vw, 3.5rem);
+  --text-h1--line-height: 1.04;
+  --text-h1--letter-spacing: -0.04em;
+  --text-h2: clamp(1.75rem, 1.3rem + 1.8vw, 2.625rem);
+  --text-h2--line-height: 1.08;
+  --text-h2--letter-spacing: -0.035em;
+  --text-h3: clamp(1.1875rem, 1.1rem + 0.35vw, 1.375rem);
+  --text-h3--line-height: 1.25;
+  --text-h3--letter-spacing: -0.02em;
+  --text-lead: clamp(1.0625rem, 1rem + 0.35vw, 1.25rem);
+  --text-lead--line-height: 1.55;
+  --text-lead--letter-spacing: -0.012em;
+  --text-body: 0.9375rem;
+  --text-body--line-height: 1.6;
+  --text-body--letter-spacing: -0.006em;
+  --text-ui: 0.875rem;
+  --text-ui--line-height: 1.35;
+  --text-ui--letter-spacing: -0.006em;
+  --text-caption: 0.8125rem;
+  --text-caption--line-height: 1.45;
+  --text-micro: 0.6875rem;
+  --text-micro--line-height: 1.3;
+  --text-micro--letter-spacing: 0.06em;
+  --text-stat: clamp(1.75rem, 1.4rem + 1.4vw, 2.5rem);
+  --text-stat--line-height: 1;
+  --text-stat--letter-spacing: -0.04em;
+
+  /* Brand colours */
+  --color-forest: var(--cp-forest);
+  --color-forest-deep: var(--cp-forest-deep);
+  --color-forest-soft: var(--cp-forest-soft);
+  --color-green: var(--cp-green);
+  --color-green-ink: var(--cp-green-ink);
+  --color-green-wash: var(--cp-green-wash);
+  --color-lime: var(--cp-lime);
+  --color-lime-soft: var(--cp-lime-soft);
+  --color-canvas: var(--cp-canvas);
+  --color-ink: var(--cp-ink);
+  --color-n-0: var(--cp-n-0);
+  --color-n-25: var(--cp-n-25);
+  --color-n-50: var(--cp-n-50);
+  --color-n-100: var(--cp-n-100);
+  --color-n-150: var(--cp-n-150);
+  --color-n-200: var(--cp-n-200);
+  --color-n-300: var(--cp-n-300);
+  --color-n-400: var(--cp-n-400);
+  --color-n-500: var(--cp-n-500);
+  --color-n-600: var(--cp-n-600);
+  --color-n-700: var(--cp-n-700);
+  --color-n-800: var(--cp-n-800);
+
+  /* Availability */
+  --color-ok: var(--cp-ok);
+  --color-ok-ink: var(--cp-ok-ink);
+  --color-ok-wash: var(--cp-ok-wash);
+  --color-low: var(--cp-low);
+  --color-low-ink: var(--cp-low-ink);
+  --color-low-wash: var(--cp-low-wash);
+  --color-out: var(--cp-out);
+  --color-out-ink: var(--cp-out-ink);
+  --color-out-wash: var(--cp-out-wash);
+  --color-offline: var(--cp-offline);
+  --color-historical: var(--cp-historical);
+  --color-historical-wash: var(--cp-historical-wash);
+
+  /* shadcn semantic */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  /* Radii — restrained: controls 8–10px, cards 14px, panels 18px */
+  --radius-xs: 0.25rem;
+  --radius-sm: 0.375rem;
+  --radius-md: 0.5rem;
+  --radius-lg: var(--radius);
+  --radius-xl: 0.875rem;
+  --radius-2xl: 1.125rem;
+  --radius-3xl: 1.5rem;
+  --radius-4xl: 2rem;
+
+  /* Elevation */
+  --shadow-xs: var(--cp-shadow-xs);
+  --shadow-sm: var(--cp-shadow-sm);
+  --shadow-md: var(--cp-shadow-md);
+  --shadow-lg: var(--cp-shadow-lg);
+  --shadow-float: var(--cp-shadow-float);
+
+  /* Motion */
+  --ease-out: var(--cp-ease-out);
+  --ease-in-out: var(--cp-ease-in-out);
+  --ease-spring: var(--cp-ease-spring);
+
+  --animate-live-ping: cp-live-ping 2.2s var(--cp-ease-out) infinite;
+  --animate-pulse-draw: cp-pulse-draw 1.6s var(--cp-ease-in-out) infinite;
+  --animate-skeleton: cp-skeleton 1.6s ease-in-out infinite;
+
+  @keyframes cp-live-ping {
+    0% {
+      transform: scale(1);
+      opacity: 0.55;
+    }
+    70%,
+    100% {
+      transform: scale(2.6);
+      opacity: 0;
+    }
+  }
+  @keyframes cp-pulse-draw {
+    0% {
+      stroke-dashoffset: var(--cp-pulse-length, 40);
+    }
+    55% {
+      stroke-dashoffset: 0;
+    }
+    100% {
+      stroke-dashoffset: calc(var(--cp-pulse-length, 40) * -1);
+    }
+  }
+  @keyframes cp-skeleton {
+    0%,
+    100% {
+      opacity: 1;
+    }
+    50% {
+      opacity: 0.55;
+    }
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    @apply font-sans;
+    color-scheme: light;
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+    scroll-padding-top: calc(var(--cp-nav-h) + 1rem);
+  }
+  body {
+    @apply bg-background text-foreground text-body;
+    font-feature-settings: "ss01" on, "cv11" on;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    text-wrap: balance;
+    font-weight: 650;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  ::selection {
+    background: var(--cp-lime);
+    color: var(--cp-forest);
+  }
+  :focus-visible {
+    outline: 2px solid var(--cp-green);
+    outline-offset: 2px;
+  }
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+}
+
+@layer utilities {
+  /* Numbers: Geist Mono with tabular figures so live values don't jitter. */
+  .num {
+    font-family: var(--cp-font-mono);
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: "tnum" on, "zero" off;
+  }
+  /* Technical eyebrow / metadata label. */
+  .eyebrow {
+    font-family: var(--cp-font-mono);
+    font-size: var(--text-micro);
+    line-height: 1.3;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+  .container-page {
+    width: 100%;
+    max-width: var(--cp-container);
+    margin-inline: auto;
+    padding-inline: max(var(--cp-gutter), var(--cp-safe-left)) max(var(--cp-gutter), var(--cp-safe-right));
+  }
+  .hairline {
+    box-shadow: inset 0 0 0 1px var(--cp-n-200);
+  }
+  .pb-safe {
+    padding-bottom: var(--cp-safe-bottom);
+  }
+  .pt-safe {
+    padding-top: var(--cp-safe-top);
+  }
+}
+
+/* Respect reduced motion globally: keep state changes, drop movement. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Landing network map: colour by mode via data attributes (no per-dot re-render). */
+.cp-net circle[data-b] {
+  fill: var(--cp-n-300);
+  transition: fill var(--cp-dur-base) var(--cp-ease-out);
+}
+.cp-net[data-mode="bikes"] circle[data-b="o"],
+.cp-net[data-mode="docks"] circle[data-d="o"] {
+  fill: var(--cp-ok);
+}
+.cp-net[data-mode="bikes"] circle[data-b="l"],
+.cp-net[data-mode="docks"] circle[data-d="l"] {
+  fill: var(--cp-low);
+}
+.cp-net[data-mode="bikes"] circle[data-b="n"],
+.cp-net[data-mode="docks"] circle[data-d="n"] {
+  fill: var(--cp-out);
+}

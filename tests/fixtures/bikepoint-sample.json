@@ -1,0 +1,128 @@
+[
+  {
+    "id": "BikePoints_1",
+    "commonName": "River Street , Clerkenwell",
+    "additionalProperties": [
+      {
+        "key": "TerminalName",
+        "value": "001023",
+        "modified": "2026-12-02T22:26:50.2Z"
+      },
+      {
+        "key": "Installed",
+        "value": "true",
+        "modified": "2026-12-02T22:26:50.2Z"
+      },
+      {
+        "key": "Locked",
+        "value": "false",
+        "modified": "2026-12-02T22:26:50.2Z"
+      },
+      {
+        "key": "InstallDate",
+        "value": "1278947280000",
+        "modified": "2026-12-02T22:26:50.2Z"
+      },
+      {
+        "key": "RemovalDate",
+        "value": "",
+        "modified": "2026-12-02T22:26:50.2Z"
+      },
+      {
+        "key": "Temporary",
+        "value": "false",
+        "modified": "2026-12-02T22:26:50.2Z"
+      },
+      {
+        "key": "NbBikes",
+        "value": "14",
+        "modified": "2026-12-02T22:26:50.2Z"
+      },
+      {
+        "key": "NbEmptyDocks",
+        "value": "0",
+        "modified": "2026-12-02T22:26:50.2Z"
+      },
+      {
+        "key": "NbDocks",
+        "value": "19",
+        "modified": "2026-12-02T22:26:50.2Z"
+      },
+      {
+        "key": "NbStandardBikes",
+        "value": "14",
+        "modified": "2026-12-02T22:26:50.2Z"
+      },
+      {
+        "key": "NbEBikes",
+        "value": "0",
+        "modified": "2026-12-02T22:26:50.2Z"
+      }
+    ],
+    "lat": 51.529163,
+    "lon": -0.10997
+  },
+  {
+    "id": "BikePoints_2",
+    "commonName": "Phillimore Gardens, Kensington",
+    "additionalProperties": [
+      {
+        "key": "TerminalName",
+        "value": "001018",
+        "modified": "2026-12-02T23:23:15.207Z"
+      },
+      {
+        "key": "Installed",
+        "value": "true",
+        "modified": "2026-12-02T23:23:15.207Z"
+      },
+      {
+        "key": "Locked",
+        "value": "false",
+        "modified": "2026-12-02T23:23:15.207Z"
+      },
+      {
+        "key": "InstallDate",
+        "value": "1278585780000",
+        "modified": "2026-12-02T23:23:15.207Z"
+      },
+      {
+        "key": "RemovalDate",
+        "value": "",
+        "modified": "2026-12-02T23:23:15.207Z"
+      },
+      {
+        "key": "Temporary",
+        "value": "false",
+        "modified": "2026-12-02T23:23:15.207Z"
+      },
+      {
+        "key": "NbBikes",
+        "value": "0",
+        "modified": "2026-12-02T23:23:15.207Z"
+      },
+      {
+        "key": "NbEmptyDocks",
+        "value": "34",
+        "modified": "2026-12-02T23:23:15.207Z"
+      },
+      {
+        "key": "NbDocks",
+        "value": "37",
+        "modified": "2026-12-02T23:23:15.207Z"
+      },
+      {
+        "key": "NbStandardBikes",
+        "value": "0",
+        "modified": "2026-12-02T23:23:15.207Z"
+      },
+      {
+        "key": "NbEBikes",
+        "value": "0",
+        "modified": "2026-12-02T23:23:15.207Z"
+      }
+    ],
+    "lat": 51.499606,
+    "lon": -0.197574
+  }
+]

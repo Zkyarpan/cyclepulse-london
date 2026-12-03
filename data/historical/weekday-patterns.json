@@ -1,0 +1,26 @@
+{
+  "Sun": {
+    "avg_bikes": 12.8,
+    "avg_empty_docks": 13.08,
+    "avg_ratio": 0.492,
+    "sample_count": 64070
+  },
+  "Mon": {
+    "avg_bikes": 12.51,
+    "avg_empty_docks": 13.34,
+    "avg_ratio": 0.482,
+    "sample_count": 65652
+  },
+  "Wed": {
+    "avg_bikes": 13.28,
+    "avg_empty_docks": 12.49,
+    "avg_ratio": 0.514,
+    "sample_count": 3164
+  },
+  "Tue": {
+    "avg_bikes": 12.8,
+    "avg_empty_docks": 12.96,
+    "avg_ratio": 0.497,
+    "sample_count": 66407
+  }
+}

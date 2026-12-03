@@ -1,0 +1,146 @@
+{
+  "0": {
+    "avg_bikes": 13.21,
+    "avg_empty_docks": 12.59,
+    "avg_ratio": 0.511,
+    "sample_count": 9492
+  },
+  "1": {
+    "avg_bikes": 13.21,
+    "avg_empty_docks": 12.62,
+    "avg_ratio": 0.51,
+    "sample_count": 6328
+  },
+  "2": {
+    "avg_bikes": 13.27,
+    "avg_empty_docks": 12.56,
+    "avg_ratio": 0.513,
+    "sample_count": 2373
+  },
+  "3": {
+    "avg_bikes": 13.31,
+    "avg_empty_docks": 12.52,
+    "avg_ratio": 0.514,
+    "sample_count": 2373
+  },
+  "4": {
+    "avg_bikes": 13.35,
+    "avg_empty_docks": 12.46,
+    "avg_ratio": 0.516,
+    "sample_count": 3955
+  },
+  "5": {
+    "avg_bikes": 13.36,
+    "avg_empty_docks": 12.44,
+    "avg_ratio": 0.516,
+    "sample_count": 7119
+  },
+  "6": {
+    "avg_bikes": 13.29,
+    "avg_empty_docks": 12.51,
+    "avg_ratio": 0.514,
+    "sample_count": 9492
+  },
+  "7": {
+    "avg_bikes": 13.11,
+    "avg_empty_docks": 12.69,
+    "avg_ratio": 0.507,
+    "sample_count": 9492
+  },
+  "8": {
+    "avg_bikes": 12.9,
+    "avg_empty_docks": 12.9,
+    "avg_ratio": 0.499,
+    "sample_count": 9490
+  },
+  "9": {
+    "avg_bikes": 12.83,
+    "avg_empty_docks": 12.98,
+    "avg_ratio": 0.497,
+    "sample_count": 9488
+  },
+  "10": {
+    "avg_bikes": 12.71,
+    "avg_empty_docks": 13.11,
+    "avg_ratio": 0.491,
+    "sample_count": 9488
+  },
+  "11": {
+    "avg_bikes": 12.44,
+    "avg_empty_docks": 13.4,
+    "avg_ratio": 0.479,
+    "sample_count": 9487
+  },
+  "12": {
+    "avg_bikes": 12.28,
+    "avg_empty_docks": 13.57,
+    "avg_ratio": 0.472,
+    "sample_count": 9488
+  },
+  "13": {
+    "avg_bikes": 12.35,
+    "avg_empty_docks": 13.53,
+    "avg_ratio": 0.476,
+    "sample_count": 7907
+  },
+  "14": {
+    "avg_bikes": 12.24,
+    "avg_empty_docks": 13.64,
+    "avg_ratio": 0.472,
+    "sample_count": 8698
+  },
+  "15": {
+    "avg_bikes": 12.18,
+    "avg_empty_docks": 13.69,
+    "avg_ratio": 0.469,
+    "sample_count": 9488
+  },
+  "16": {
+    "avg_bikes": 12.12,
+    "avg_empty_docks": 13.74,
+    "avg_ratio": 0.466,
+    "sample_count": 9488
+  },
+  "17": {
+    "avg_bikes": 12.08,
+    "avg_empty_docks": 13.77,
+    "avg_ratio": 0.465,
+    "sample_count": 8698
+  },
+  "18": {
+    "avg_bikes": 12.08,
+    "avg_empty_docks": 13.75,
+    "avg_ratio": 0.466,
+    "sample_count": 9489
+  },
+  "19": {
+    "avg_bikes": 12.39,
+    "avg_empty_docks": 13.43,
+    "avg_ratio": 0.479,
+    "sample_count": 9492
+  },
+  "20": {
+    "avg_bikes": 12.71,
+    "avg_empty_docks": 13.11,
+    "avg_ratio": 0.492,
+    "sample_count": 9492
+  },
+  "21": {
+    "avg_bikes": 12.91,
+    "avg_empty_docks": 12.91,
+    "avg_ratio": 0.5,
+    "sample_count": 9492
+  },
+  "22": {
+    "avg_bikes": 13.03,
+    "avg_empty_docks": 12.79,
+    "avg_ratio": 0.504,
+    "sample_count": 9492
+  },
+  "23": {
+    "avg_bikes": 13.14,
+    "avg_empty_docks": 12.67,
+    "avg_ratio": 0.508,
+    "sample_count": 9492
+  }
+}

@@ -1,0 +1,6330 @@
+{
+  "BikePoints_331": {
+    "avg_bikes": 11.4,
+    "avg_empty_docks": 18.3,
+    "avg_capacity": 29.7,
+    "avg_ratio": 0.386,
+    "empty_rate_percent": 8.73,
+    "sample_count": 252
+  },
+  "BikePoints_573": {
+    "avg_bikes": 7.6,
+    "avg_empty_docks": 9.1,
+    "avg_capacity": 16.7,
+    "avg_ratio": 0.471,
+    "empty_rate_percent": 4.76,
+    "sample_count": 252
+  },
+  "BikePoints_352": {
+    "avg_bikes": 16.8,
+    "avg_empty_docks": 2.2,
+    "avg_capacity": 19.0,
+    "avg_ratio": 0.885,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_56": {
+    "avg_bikes": 5.1,
+    "avg_empty_docks": 10.3,
+    "avg_capacity": 15.4,
+    "avg_ratio": 0.338,
+    "empty_rate_percent": 9.92,
+    "sample_count": 252
+  },
+  "BikePoints_568": {
+    "avg_bikes": 7.9,
+    "avg_empty_docks": 10.1,
+    "avg_capacity": 18.0,
+    "avg_ratio": 0.44,
+    "empty_rate_percent": 11.9,
+    "sample_count": 252
+  },
+  "BikePoints_757": {
+    "avg_bikes": 9.8,
+    "avg_empty_docks": 14.2,
+    "avg_capacity": 23.9,
+    "avg_ratio": 0.41,
+    "empty_rate_percent": 8.33,
+    "sample_count": 252
+  },
+  "BikePoints_129": {
+    "avg_bikes": 5.0,
+    "avg_empty_docks": 11.8,
+    "avg_capacity": 16.9,
+    "avg_ratio": 0.298,
+    "empty_rate_percent": 25.79,
+    "sample_count": 252
+  },
+  "BikePoints_154": {
+    "avg_bikes": 14.4,
+    "avg_empty_docks": 18.8,
+    "avg_capacity": 33.3,
+    "avg_ratio": 0.445,
+    "empty_rate_percent": 8.73,
+    "sample_count": 252
+  },
+  "BikePoints_34": {
+    "avg_bikes": 12.9,
+    "avg_empty_docks": 3.1,
+    "avg_capacity": 16.0,
+    "avg_ratio": 0.807,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_532": {
+    "avg_bikes": 14.4,
+    "avg_empty_docks": 47.5,
+    "avg_capacity": 62.0,
+    "avg_ratio": 0.233,
+    "empty_rate_percent": 1.59,
+    "sample_count": 252
+  },
+  "BikePoints_708": {
+    "avg_bikes": 25.4,
+    "avg_empty_docks": 7.4,
+    "avg_capacity": 32.8,
+    "avg_ratio": 0.776,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_336": {
+    "avg_bikes": 13.2,
+    "avg_empty_docks": 4.5,
+    "avg_capacity": 17.8,
+    "avg_ratio": 0.744,
+    "empty_rate_percent": 7.94,
+    "sample_count": 252
+  },
+  "BikePoints_704": {
+    "avg_bikes": 5.7,
+    "avg_empty_docks": 12.1,
+    "avg_capacity": 17.8,
+    "avg_ratio": 0.321,
+    "empty_rate_percent": 7.14,
+    "sample_count": 252
+  },
+  "BikePoints_710": {
+    "avg_bikes": 11.1,
+    "avg_empty_docks": 8.9,
+    "avg_capacity": 20.0,
+    "avg_ratio": 0.557,
+    "empty_rate_percent": 3.97,
+    "sample_count": 252
+  },
+  "BikePoints_197": {
+    "avg_bikes": 18.2,
+    "avg_empty_docks": 7.8,
+    "avg_capacity": 26.0,
+    "avg_ratio": 0.701,
+    "empty_rate_percent": 2.38,
+    "sample_count": 252
+  },
+  "BikePoints_71": {
+    "avg_bikes": 4.6,
+    "avg_empty_docks": 27.3,
+    "avg_capacity": 31.9,
+    "avg_ratio": 0.145,
+    "empty_rate_percent": 24.21,
+    "sample_count": 252
+  },
+  "BikePoints_767": {
+    "avg_bikes": 7.3,
+    "avg_empty_docks": 22.7,
+    "avg_capacity": 30.0,
+    "avg_ratio": 0.243,
+    "empty_rate_percent": 15.48,
+    "sample_count": 252
+  },
+  "BikePoints_779": {
+    "avg_bikes": 4.9,
+    "avg_empty_docks": 22.7,
+    "avg_capacity": 27.6,
+    "avg_ratio": 0.176,
+    "empty_rate_percent": 25.79,
+    "sample_count": 252
+  },
+  "BikePoints_161": {
+    "avg_bikes": 12.0,
+    "avg_empty_docks": 2.5,
+    "avg_capacity": 14.5,
+    "avg_ratio": 0.824,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_325": {
+    "avg_bikes": 10.4,
+    "avg_empty_docks": 7.3,
+    "avg_capacity": 17.6,
+    "avg_ratio": 0.591,
+    "empty_rate_percent": 1.19,
+    "sample_count": 252
+  },
+  "BikePoints_499": {
+    "avg_bikes": 6.4,
+    "avg_empty_docks": 28.6,
+    "avg_capacity": 35.0,
+    "avg_ratio": 0.182,
+    "empty_rate_percent": 15.48,
+    "sample_count": 252
+  },
+  "BikePoints_570": {
+    "avg_bikes": 10.0,
+    "avg_empty_docks": 23.6,
+    "avg_capacity": 33.6,
+    "avg_ratio": 0.303,
+    "empty_rate_percent": 10.71,
+    "sample_count": 252
+  },
+  "BikePoints_653": {
+    "avg_bikes": 17.5,
+    "avg_empty_docks": 6.9,
+    "avg_capacity": 24.4,
+    "avg_ratio": 0.714,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_772": {
+    "avg_bikes": 31.3,
+    "avg_empty_docks": 3.4,
+    "avg_capacity": 34.7,
+    "avg_ratio": 0.902,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_111": {
+    "avg_bikes": 18.6,
+    "avg_empty_docks": 8.5,
+    "avg_capacity": 27.1,
+    "avg_ratio": 0.684,
+    "empty_rate_percent": 2.38,
+    "sample_count": 252
+  },
+  "BikePoints_172": {
+    "avg_bikes": 10.6,
+    "avg_empty_docks": 8.4,
+    "avg_capacity": 19.0,
+    "avg_ratio": 0.56,
+    "empty_rate_percent": 0.79,
+    "sample_count": 252
+  },
+  "BikePoints_393": {
+    "avg_bikes": 2.4,
+    "avg_empty_docks": 11.5,
+    "avg_capacity": 13.9,
+    "avg_ratio": 0.178,
+    "empty_rate_percent": 55.95,
+    "sample_count": 252
+  },
+  "BikePoints_608": {
+    "avg_bikes": 28.0,
+    "avg_empty_docks": 2.0,
+    "avg_capacity": 30.0,
+    "avg_ratio": 0.933,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_724": {
+    "avg_bikes": 11.1,
+    "avg_empty_docks": 16.9,
+    "avg_capacity": 28.0,
+    "avg_ratio": 0.398,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_727": {
+    "avg_bikes": 10.5,
+    "avg_empty_docks": 11.9,
+    "avg_capacity": 22.4,
+    "avg_ratio": 0.466,
+    "empty_rate_percent": 4.37,
+    "sample_count": 252
+  },
+  "BikePoints_827": {
+    "avg_bikes": 16.1,
+    "avg_empty_docks": 5.9,
+    "avg_capacity": 22.0,
+    "avg_ratio": 0.731,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_199": {
+    "avg_bikes": 6.1,
+    "avg_empty_docks": 15.9,
+    "avg_capacity": 22.1,
+    "avg_ratio": 0.278,
+    "empty_rate_percent": 19.44,
+    "sample_count": 252
+  },
+  "BikePoints_435": {
+    "avg_bikes": 19.9,
+    "avg_empty_docks": 3.1,
+    "avg_capacity": 23.0,
+    "avg_ratio": 0.864,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_690": {
+    "avg_bikes": 13.1,
+    "avg_empty_docks": 10.8,
+    "avg_capacity": 23.8,
+    "avg_ratio": 0.551,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_259": {
+    "avg_bikes": 11.8,
+    "avg_empty_docks": 4.2,
+    "avg_capacity": 16.0,
+    "avg_ratio": 0.739,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_529": {
+    "avg_bikes": 12.3,
+    "avg_empty_docks": 5.7,
+    "avg_capacity": 18.0,
+    "avg_ratio": 0.684,
+    "empty_rate_percent": 3.17,
+    "sample_count": 252
+  },
+  "BikePoints_624": {
+    "avg_bikes": 25.9,
+    "avg_empty_docks": 8.9,
+    "avg_capacity": 34.8,
+    "avg_ratio": 0.745,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_671": {
+    "avg_bikes": 9.9,
+    "avg_empty_docks": 46.1,
+    "avg_capacity": 56.0,
+    "avg_ratio": 0.176,
+    "empty_rate_percent": 1.19,
+    "sample_count": 252
+  },
+  "BikePoints_307": {
+    "avg_bikes": 11.9,
+    "avg_empty_docks": 7.6,
+    "avg_capacity": 19.5,
+    "avg_ratio": 0.609,
+    "empty_rate_percent": 6.35,
+    "sample_count": 252
+  },
+  "BikePoints_340": {
+    "avg_bikes": 6.3,
+    "avg_empty_docks": 8.3,
+    "avg_capacity": 14.6,
+    "avg_ratio": 0.436,
+    "empty_rate_percent": 17.46,
+    "sample_count": 252
+  },
+  "BikePoints_371": {
+    "avg_bikes": 17.0,
+    "avg_empty_docks": 4.0,
+    "avg_capacity": 21.0,
+    "avg_ratio": 0.807,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_437": {
+    "avg_bikes": 25.9,
+    "avg_empty_docks": 0.9,
+    "avg_capacity": 26.8,
+    "avg_ratio": 0.965,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_668": {
+    "avg_bikes": 21.1,
+    "avg_empty_docks": 4.0,
+    "avg_capacity": 25.1,
+    "avg_ratio": 0.839,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_787": {
+    "avg_bikes": 9.7,
+    "avg_empty_docks": 24.6,
+    "avg_capacity": 34.3,
+    "avg_ratio": 0.284,
+    "empty_rate_percent": 2.78,
+    "sample_count": 252
+  },
+  "BikePoints_236": {
+    "avg_bikes": 7.2,
+    "avg_empty_docks": 22.4,
+    "avg_capacity": 29.6,
+    "avg_ratio": 0.245,
+    "empty_rate_percent": 15.48,
+    "sample_count": 252
+  },
+  "BikePoints_244": {
+    "avg_bikes": 7.8,
+    "avg_empty_docks": 9.9,
+    "avg_capacity": 17.6,
+    "avg_ratio": 0.448,
+    "empty_rate_percent": 15.08,
+    "sample_count": 252
+  },
+  "BikePoints_250": {
+    "avg_bikes": 6.0,
+    "avg_empty_docks": 3.9,
+    "avg_capacity": 9.9,
+    "avg_ratio": 0.609,
+    "empty_rate_percent": 0.4,
+    "sample_count": 252
+  },
+  "BikePoints_383": {
+    "avg_bikes": 8.9,
+    "avg_empty_docks": 8.9,
+    "avg_capacity": 17.8,
+    "avg_ratio": 0.504,
+    "empty_rate_percent": 23.41,
+    "sample_count": 252
+  },
+  "BikePoints_643": {
+    "avg_bikes": 5.6,
+    "avg_empty_docks": 15.8,
+    "avg_capacity": 21.4,
+    "avg_ratio": 0.262,
+    "empty_rate_percent": 1.98,
+    "sample_count": 252
+  },
+  "BikePoints_246": {
+    "avg_bikes": 10.4,
+    "avg_empty_docks": 30.6,
+    "avg_capacity": 41.0,
+    "avg_ratio": 0.254,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_337": {
+    "avg_bikes": 4.0,
+    "avg_empty_docks": 10.1,
+    "avg_capacity": 14.2,
+    "avg_ratio": 0.285,
+    "empty_rate_percent": 12.3,
+    "sample_count": 252
+  },
+  "BikePoints_409": {
+    "avg_bikes": 31.2,
+    "avg_empty_docks": 7.4,
+    "avg_capacity": 38.6,
+    "avg_ratio": 0.809,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_722": {
+    "avg_bikes": 5.0,
+    "avg_empty_docks": 14.0,
+    "avg_capacity": 19.0,
+    "avg_ratio": 0.264,
+    "empty_rate_percent": 32.14,
+    "sample_count": 252
+  },
+  "BikePoints_813": {
+    "avg_bikes": 35.3,
+    "avg_empty_docks": 1.6,
+    "avg_capacity": 36.9,
+    "avg_ratio": 0.957,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_559": {
+    "avg_bikes": 3.1,
+    "avg_empty_docks": 20.7,
+    "avg_capacity": 23.8,
+    "avg_ratio": 0.132,
+    "empty_rate_percent": 12.3,
+    "sample_count": 252
+  },
+  "BikePoints_580": {
+    "avg_bikes": 24.6,
+    "avg_empty_docks": 11.0,
+    "avg_capacity": 35.6,
+    "avg_ratio": 0.69,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_487": {
+    "avg_bikes": 9.9,
+    "avg_empty_docks": 11.1,
+    "avg_capacity": 21.0,
+    "avg_ratio": 0.472,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_806": {
+    "avg_bikes": 9.7,
+    "avg_empty_docks": 17.3,
+    "avg_capacity": 27.0,
+    "avg_ratio": 0.36,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_243": {
+    "avg_bikes": 12.9,
+    "avg_empty_docks": 9.9,
+    "avg_capacity": 22.8,
+    "avg_ratio": 0.56,
+    "empty_rate_percent": 6.75,
+    "sample_count": 252
+  },
+  "BikePoints_462": {
+    "avg_bikes": 25.8,
+    "avg_empty_docks": 13.6,
+    "avg_capacity": 39.4,
+    "avg_ratio": 0.65,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_483": {
+    "avg_bikes": 7.5,
+    "avg_empty_docks": 25.1,
+    "avg_capacity": 32.6,
+    "avg_ratio": 0.231,
+    "empty_rate_percent": 15.48,
+    "sample_count": 252
+  },
+  "BikePoints_432": {
+    "avg_bikes": 3.0,
+    "avg_empty_docks": 9.0,
+    "avg_capacity": 12.1,
+    "avg_ratio": 0.251,
+    "empty_rate_percent": 49.21,
+    "sample_count": 252
+  },
+  "BikePoints_510": {
+    "avg_bikes": 26.7,
+    "avg_empty_docks": 13.8,
+    "avg_capacity": 40.5,
+    "avg_ratio": 0.658,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_725": {
+    "avg_bikes": 17.3,
+    "avg_empty_docks": 5.8,
+    "avg_capacity": 23.1,
+    "avg_ratio": 0.751,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_152": {
+    "avg_bikes": 13.6,
+    "avg_empty_docks": 6.3,
+    "avg_capacity": 19.9,
+    "avg_ratio": 0.683,
+    "empty_rate_percent": 0.4,
+    "sample_count": 252
+  },
+  "BikePoints_4": {
+    "avg_bikes": 12.1,
+    "avg_empty_docks": 10.9,
+    "avg_capacity": 23.0,
+    "avg_ratio": 0.528,
+    "empty_rate_percent": 9.52,
+    "sample_count": 252
+  },
+  "BikePoints_474": {
+    "avg_bikes": 12.3,
+    "avg_empty_docks": 6.4,
+    "avg_capacity": 18.7,
+    "avg_ratio": 0.663,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_646": {
+    "avg_bikes": 8.5,
+    "avg_empty_docks": 4.7,
+    "avg_capacity": 13.2,
+    "avg_ratio": 0.643,
+    "empty_rate_percent": 1.19,
+    "sample_count": 252
+  },
+  "BikePoints_780": {
+    "avg_bikes": 12.5,
+    "avg_empty_docks": 11.5,
+    "avg_capacity": 24.0,
+    "avg_ratio": 0.519,
+    "empty_rate_percent": 1.59,
+    "sample_count": 252
+  },
+  "BikePoints_765": {
+    "avg_bikes": 5.4,
+    "avg_empty_docks": 32.6,
+    "avg_capacity": 38.0,
+    "avg_ratio": 0.143,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_127": {
+    "avg_bikes": 4.2,
+    "avg_empty_docks": 12.8,
+    "avg_capacity": 17.0,
+    "avg_ratio": 0.247,
+    "empty_rate_percent": 23.02,
+    "sample_count": 252
+  },
+  "BikePoints_397": {
+    "avg_bikes": 7.3,
+    "avg_empty_docks": 8.6,
+    "avg_capacity": 15.9,
+    "avg_ratio": 0.463,
+    "empty_rate_percent": 10.32,
+    "sample_count": 252
+  },
+  "BikePoints_649": {
+    "avg_bikes": 7.9,
+    "avg_empty_docks": 12.1,
+    "avg_capacity": 20.0,
+    "avg_ratio": 0.395,
+    "empty_rate_percent": 1.59,
+    "sample_count": 252
+  },
+  "BikePoints_652": {
+    "avg_bikes": 5.6,
+    "avg_empty_docks": 23.3,
+    "avg_capacity": 28.9,
+    "avg_ratio": 0.193,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_702": {
+    "avg_bikes": 12.5,
+    "avg_empty_docks": 11.4,
+    "avg_capacity": 23.9,
+    "avg_ratio": 0.525,
+    "empty_rate_percent": 8.73,
+    "sample_count": 252
+  },
+  "BikePoints_107": {
+    "avg_bikes": 9.1,
+    "avg_empty_docks": 10.9,
+    "avg_capacity": 20.0,
+    "avg_ratio": 0.456,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_133": {
+    "avg_bikes": 9.7,
+    "avg_empty_docks": 8.1,
+    "avg_capacity": 17.8,
+    "avg_ratio": 0.543,
+    "empty_rate_percent": 10.32,
+    "sample_count": 252
+  },
+  "BikePoints_335": {
+    "avg_bikes": 21.3,
+    "avg_empty_docks": 10.0,
+    "avg_capacity": 31.3,
+    "avg_ratio": 0.674,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_803": {
+    "avg_bikes": 15.9,
+    "avg_empty_docks": 7.1,
+    "avg_capacity": 23.0,
+    "avg_ratio": 0.692,
+    "empty_rate_percent": 1.59,
+    "sample_count": 252
+  },
+  "BikePoints_3": {
+    "avg_bikes": 5.1,
+    "avg_empty_docks": 26.9,
+    "avg_capacity": 32.0,
+    "avg_ratio": 0.159,
+    "empty_rate_percent": 26.98,
+    "sample_count": 252
+  },
+  "BikePoints_455": {
+    "avg_bikes": 12.8,
+    "avg_empty_docks": 3.8,
+    "avg_capacity": 16.6,
+    "avg_ratio": 0.774,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_756": {
+    "avg_bikes": 12.3,
+    "avg_empty_docks": 8.7,
+    "avg_capacity": 21.0,
+    "avg_ratio": 0.584,
+    "empty_rate_percent": 3.57,
+    "sample_count": 252
+  },
+  "BikePoints_45": {
+    "avg_bikes": 9.3,
+    "avg_empty_docks": 16.7,
+    "avg_capacity": 26.0,
+    "avg_ratio": 0.357,
+    "empty_rate_percent": 6.75,
+    "sample_count": 252
+  },
+  "BikePoints_48": {
+    "avg_bikes": 7.0,
+    "avg_empty_docks": 17.1,
+    "avg_capacity": 24.1,
+    "avg_ratio": 0.291,
+    "empty_rate_percent": 17.06,
+    "sample_count": 252
+  },
+  "BikePoints_514": {
+    "avg_bikes": 10.4,
+    "avg_empty_docks": 6.5,
+    "avg_capacity": 16.9,
+    "avg_ratio": 0.614,
+    "empty_rate_percent": 0.4,
+    "sample_count": 252
+  },
+  "BikePoints_130": {
+    "avg_bikes": 14.1,
+    "avg_empty_docks": 6.8,
+    "avg_capacity": 20.8,
+    "avg_ratio": 0.673,
+    "empty_rate_percent": 0.79,
+    "sample_count": 252
+  },
+  "BikePoints_46": {
+    "avg_bikes": 7.3,
+    "avg_empty_docks": 7.9,
+    "avg_capacity": 15.2,
+    "avg_ratio": 0.477,
+    "empty_rate_percent": 7.54,
+    "sample_count": 252
+  },
+  "BikePoints_478": {
+    "avg_bikes": 13.7,
+    "avg_empty_docks": 6.7,
+    "avg_capacity": 20.4,
+    "avg_ratio": 0.67,
+    "empty_rate_percent": 0.4,
+    "sample_count": 252
+  },
+  "BikePoints_503": {
+    "avg_bikes": 11.2,
+    "avg_empty_docks": 24.8,
+    "avg_capacity": 36.0,
+    "avg_ratio": 0.312,
+    "empty_rate_percent": 0.4,
+    "sample_count": 252
+  },
+  "BikePoints_176": {
+    "avg_bikes": 5.9,
+    "avg_empty_docks": 16.2,
+    "avg_capacity": 22.1,
+    "avg_ratio": 0.265,
+    "empty_rate_percent": 7.54,
+    "sample_count": 252
+  },
+  "BikePoints_30": {
+    "avg_bikes": 9.1,
+    "avg_empty_docks": 14.9,
+    "avg_capacity": 24.0,
+    "avg_ratio": 0.379,
+    "empty_rate_percent": 2.38,
+    "sample_count": 252
+  },
+  "BikePoints_381": {
+    "avg_bikes": 6.5,
+    "avg_empty_docks": 7.5,
+    "avg_capacity": 14.0,
+    "avg_ratio": 0.465,
+    "empty_rate_percent": 11.9,
+    "sample_count": 252
+  },
+  "BikePoints_645": {
+    "avg_bikes": 14.0,
+    "avg_empty_docks": 7.0,
+    "avg_capacity": 21.0,
+    "avg_ratio": 0.665,
+    "empty_rate_percent": 1.19,
+    "sample_count": 252
+  },
+  "BikePoints_740": {
+    "avg_bikes": 8.5,
+    "avg_empty_docks": 17.5,
+    "avg_capacity": 26.0,
+    "avg_ratio": 0.327,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_105": {
+    "avg_bikes": 6.2,
+    "avg_empty_docks": 19.5,
+    "avg_capacity": 25.8,
+    "avg_ratio": 0.242,
+    "empty_rate_percent": 11.11,
+    "sample_count": 252
+  },
+  "BikePoints_177": {
+    "avg_bikes": 20.0,
+    "avg_empty_docks": 5.0,
+    "avg_capacity": 25.0,
+    "avg_ratio": 0.801,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_178": {
+    "avg_bikes": 12.7,
+    "avg_empty_docks": 4.8,
+    "avg_capacity": 17.5,
+    "avg_ratio": 0.725,
+    "empty_rate_percent": 4.76,
+    "sample_count": 252
+  },
+  "BikePoints_619": {
+    "avg_bikes": 18.2,
+    "avg_empty_docks": 24.8,
+    "avg_capacity": 43.0,
+    "avg_ratio": 0.424,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_316": {
+    "avg_bikes": 18.0,
+    "avg_empty_docks": 3.0,
+    "avg_capacity": 21.0,
+    "avg_ratio": 0.857,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_354": {
+    "avg_bikes": 18.5,
+    "avg_empty_docks": 18.3,
+    "avg_capacity": 36.8,
+    "avg_ratio": 0.503,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_716": {
+    "avg_bikes": 5.8,
+    "avg_empty_docks": 17.0,
+    "avg_capacity": 22.8,
+    "avg_ratio": 0.254,
+    "empty_rate_percent": 11.11,
+    "sample_count": 252
+  },
+  "BikePoints_167": {
+    "avg_bikes": 15.0,
+    "avg_empty_docks": 3.0,
+    "avg_capacity": 18.0,
+    "avg_ratio": 0.835,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_815": {
+    "avg_bikes": 25.3,
+    "avg_empty_docks": 7.4,
+    "avg_capacity": 32.7,
+    "avg_ratio": 0.776,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_90": {
+    "avg_bikes": 14.3,
+    "avg_empty_docks": 12.7,
+    "avg_capacity": 27.0,
+    "avg_ratio": 0.53,
+    "empty_rate_percent": 9.52,
+    "sample_count": 252
+  },
+  "BikePoints_20": {
+    "avg_bikes": 8.2,
+    "avg_empty_docks": 19.8,
+    "avg_capacity": 28.0,
+    "avg_ratio": 0.295,
+    "empty_rate_percent": 11.51,
+    "sample_count": 252
+  },
+  "BikePoints_21": {
+    "avg_bikes": 19.2,
+    "avg_empty_docks": 5.8,
+    "avg_capacity": 25.0,
+    "avg_ratio": 0.767,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_270": {
+    "avg_bikes": 28.0,
+    "avg_empty_docks": 2.7,
+    "avg_capacity": 30.7,
+    "avg_ratio": 0.911,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_497": {
+    "avg_bikes": 2.0,
+    "avg_empty_docks": 23.0,
+    "avg_capacity": 25.0,
+    "avg_ratio": 0.079,
+    "empty_rate_percent": 18.25,
+    "sample_count": 252
+  },
+  "BikePoints_509": {
+    "avg_bikes": 2.6,
+    "avg_empty_docks": 16.2,
+    "avg_capacity": 18.8,
+    "avg_ratio": 0.142,
+    "empty_rate_percent": 57.14,
+    "sample_count": 252
+  },
+  "BikePoints_729": {
+    "avg_bikes": 7.1,
+    "avg_empty_docks": 15.1,
+    "avg_capacity": 22.2,
+    "avg_ratio": 0.328,
+    "empty_rate_percent": 11.51,
+    "sample_count": 252
+  },
+  "BikePoints_834": {
+    "avg_bikes": 18.5,
+    "avg_empty_docks": 7.3,
+    "avg_capacity": 25.8,
+    "avg_ratio": 0.716,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_183": {
+    "avg_bikes": 9.8,
+    "avg_empty_docks": 14.2,
+    "avg_capacity": 24.0,
+    "avg_ratio": 0.409,
+    "empty_rate_percent": 7.14,
+    "sample_count": 252
+  },
+  "BikePoints_189": {
+    "avg_bikes": 6.0,
+    "avg_empty_docks": 12.0,
+    "avg_capacity": 18.0,
+    "avg_ratio": 0.333,
+    "empty_rate_percent": 23.81,
+    "sample_count": 252
+  },
+  "BikePoints_193": {
+    "avg_bikes": 46.1,
+    "avg_empty_docks": 13.3,
+    "avg_capacity": 59.4,
+    "avg_ratio": 0.777,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_202": {
+    "avg_bikes": 10.7,
+    "avg_empty_docks": 26.3,
+    "avg_capacity": 37.0,
+    "avg_ratio": 0.29,
+    "empty_rate_percent": 3.17,
+    "sample_count": 252
+  },
+  "BikePoints_287": {
+    "avg_bikes": 5.8,
+    "avg_empty_docks": 16.4,
+    "avg_capacity": 22.2,
+    "avg_ratio": 0.264,
+    "empty_rate_percent": 16.27,
+    "sample_count": 252
+  },
+  "BikePoints_655": {
+    "avg_bikes": 20.5,
+    "avg_empty_docks": 6.0,
+    "avg_capacity": 26.5,
+    "avg_ratio": 0.771,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_743": {
+    "avg_bikes": 20.3,
+    "avg_empty_docks": 8.7,
+    "avg_capacity": 29.0,
+    "avg_ratio": 0.699,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_8": {
+    "avg_bikes": 17.2,
+    "avg_empty_docks": 20.7,
+    "avg_capacity": 37.9,
+    "avg_ratio": 0.452,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_475": {
+    "avg_bikes": 14.0,
+    "avg_empty_docks": 17.0,
+    "avg_capacity": 31.0,
+    "avg_ratio": 0.451,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_650": {
+    "avg_bikes": 13.7,
+    "avg_empty_docks": 7.3,
+    "avg_capacity": 21.0,
+    "avg_ratio": 0.653,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_450": {
+    "avg_bikes": 5.1,
+    "avg_empty_docks": 22.4,
+    "avg_capacity": 27.4,
+    "avg_ratio": 0.183,
+    "empty_rate_percent": 9.13,
+    "sample_count": 252
+  },
+  "BikePoints_51": {
+    "avg_bikes": 14.7,
+    "avg_empty_docks": 14.3,
+    "avg_capacity": 29.0,
+    "avg_ratio": 0.507,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_565": {
+    "avg_bikes": 5.3,
+    "avg_empty_docks": 11.7,
+    "avg_capacity": 17.0,
+    "avg_ratio": 0.313,
+    "empty_rate_percent": 7.14,
+    "sample_count": 252
+  },
+  "BikePoints_611": {
+    "avg_bikes": 1.5,
+    "avg_empty_docks": 18.5,
+    "avg_capacity": 20.0,
+    "avg_ratio": 0.077,
+    "empty_rate_percent": 28.97,
+    "sample_count": 252
+  },
+  "BikePoints_726": {
+    "avg_bikes": 9.0,
+    "avg_empty_docks": 11.8,
+    "avg_capacity": 20.8,
+    "avg_ratio": 0.427,
+    "empty_rate_percent": 7.14,
+    "sample_count": 252
+  },
+  "BikePoints_456": {
+    "avg_bikes": 29.1,
+    "avg_empty_docks": 2.5,
+    "avg_capacity": 31.6,
+    "avg_ratio": 0.922,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_484": {
+    "avg_bikes": 4.1,
+    "avg_empty_docks": 17.5,
+    "avg_capacity": 21.7,
+    "avg_ratio": 0.191,
+    "empty_rate_percent": 10.71,
+    "sample_count": 252
+  },
+  "BikePoints_513": {
+    "avg_bikes": 33.4,
+    "avg_empty_docks": 17.6,
+    "avg_capacity": 51.0,
+    "avg_ratio": 0.656,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_558": {
+    "avg_bikes": 10.8,
+    "avg_empty_docks": 13.2,
+    "avg_capacity": 24.0,
+    "avg_ratio": 0.452,
+    "empty_rate_percent": 3.17,
+    "sample_count": 252
+  },
+  "BikePoints_67": {
+    "avg_bikes": 5.8,
+    "avg_empty_docks": 21.7,
+    "avg_capacity": 27.5,
+    "avg_ratio": 0.212,
+    "empty_rate_percent": 39.29,
+    "sample_count": 252
+  },
+  "BikePoints_695": {
+    "avg_bikes": 11.2,
+    "avg_empty_docks": 8.6,
+    "avg_capacity": 19.7,
+    "avg_ratio": 0.566,
+    "empty_rate_percent": 4.76,
+    "sample_count": 252
+  },
+  "BikePoints_453": {
+    "avg_bikes": 6.9,
+    "avg_empty_docks": 17.1,
+    "avg_capacity": 24.0,
+    "avg_ratio": 0.288,
+    "empty_rate_percent": 1.19,
+    "sample_count": 252
+  },
+  "BikePoints_562": {
+    "avg_bikes": 5.6,
+    "avg_empty_docks": 15.4,
+    "avg_capacity": 21.0,
+    "avg_ratio": 0.265,
+    "empty_rate_percent": 23.81,
+    "sample_count": 252
+  },
+  "BikePoints_180": {
+    "avg_bikes": 11.6,
+    "avg_empty_docks": 4.9,
+    "avg_capacity": 16.4,
+    "avg_ratio": 0.709,
+    "empty_rate_percent": 0.79,
+    "sample_count": 252
+  },
+  "BikePoints_658": {
+    "avg_bikes": 21.9,
+    "avg_empty_docks": 7.0,
+    "avg_capacity": 28.9,
+    "avg_ratio": 0.761,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_723": {
+    "avg_bikes": 14.3,
+    "avg_empty_docks": 32.7,
+    "avg_capacity": 47.0,
+    "avg_ratio": 0.304,
+    "empty_rate_percent": 0.79,
+    "sample_count": 252
+  },
+  "BikePoints_829": {
+    "avg_bikes": 21.1,
+    "avg_empty_docks": 3.4,
+    "avg_capacity": 24.6,
+    "avg_ratio": 0.86,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_134": {
+    "avg_bikes": 8.1,
+    "avg_empty_docks": 11.3,
+    "avg_capacity": 19.5,
+    "avg_ratio": 0.416,
+    "empty_rate_percent": 4.37,
+    "sample_count": 252
+  },
+  "BikePoints_339": {
+    "avg_bikes": 4.9,
+    "avg_empty_docks": 10.9,
+    "avg_capacity": 15.8,
+    "avg_ratio": 0.322,
+    "empty_rate_percent": 15.48,
+    "sample_count": 252
+  },
+  "BikePoints_564": {
+    "avg_bikes": 25.8,
+    "avg_empty_docks": 12.9,
+    "avg_capacity": 38.7,
+    "avg_ratio": 0.662,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_627": {
+    "avg_bikes": 8.1,
+    "avg_empty_docks": 11.9,
+    "avg_capacity": 20.0,
+    "avg_ratio": 0.407,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_714": {
+    "avg_bikes": 18.4,
+    "avg_empty_docks": 6.2,
+    "avg_capacity": 24.6,
+    "avg_ratio": 0.755,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_263": {
+    "avg_bikes": 6.2,
+    "avg_empty_docks": 14.6,
+    "avg_capacity": 20.9,
+    "avg_ratio": 0.297,
+    "empty_rate_percent": 18.65,
+    "sample_count": 252
+  },
+  "BikePoints_449": {
+    "avg_bikes": 16.3,
+    "avg_empty_docks": 18.3,
+    "avg_capacity": 34.6,
+    "avg_ratio": 0.472,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_500": {
+    "avg_bikes": 15.4,
+    "avg_empty_docks": 23.9,
+    "avg_capacity": 39.3,
+    "avg_ratio": 0.392,
+    "empty_rate_percent": 3.17,
+    "sample_count": 252
+  },
+  "BikePoints_577": {
+    "avg_bikes": 7.5,
+    "avg_empty_docks": 11.5,
+    "avg_capacity": 19.0,
+    "avg_ratio": 0.394,
+    "empty_rate_percent": 1.19,
+    "sample_count": 252
+  },
+  "BikePoints_156": {
+    "avg_bikes": 23.7,
+    "avg_empty_docks": 8.2,
+    "avg_capacity": 31.9,
+    "avg_ratio": 0.744,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_280": {
+    "avg_bikes": 6.4,
+    "avg_empty_docks": 3.6,
+    "avg_capacity": 10.0,
+    "avg_ratio": 0.636,
+    "empty_rate_percent": 2.38,
+    "sample_count": 252
+  },
+  "BikePoints_360": {
+    "avg_bikes": 18.5,
+    "avg_empty_docks": 7.2,
+    "avg_capacity": 25.7,
+    "avg_ratio": 0.721,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_441": {
+    "avg_bikes": 22.8,
+    "avg_empty_docks": 1.0,
+    "avg_capacity": 23.8,
+    "avg_ratio": 0.957,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_841": {
+    "avg_bikes": 12.0,
+    "avg_empty_docks": 7.1,
+    "avg_capacity": 19.1,
+    "avg_ratio": 0.63,
+    "empty_rate_percent": 2.38,
+    "sample_count": 252
+  },
+  "BikePoints_372": {
+    "avg_bikes": 7.0,
+    "avg_empty_docks": 17.0,
+    "avg_capacity": 24.0,
+    "avg_ratio": 0.291,
+    "empty_rate_percent": 38.49,
+    "sample_count": 252
+  },
+  "BikePoints_469": {
+    "avg_bikes": 10.4,
+    "avg_empty_docks": 33.6,
+    "avg_capacity": 44.0,
+    "avg_ratio": 0.236,
+    "empty_rate_percent": 5.16,
+    "sample_count": 252
+  },
+  "BikePoints_680": {
+    "avg_bikes": 11.3,
+    "avg_empty_docks": 16.6,
+    "avg_capacity": 27.9,
+    "avg_ratio": 0.405,
+    "empty_rate_percent": 1.19,
+    "sample_count": 252
+  },
+  "BikePoints_748": {
+    "avg_bikes": 13.0,
+    "avg_empty_docks": 11.6,
+    "avg_capacity": 24.5,
+    "avg_ratio": 0.527,
+    "empty_rate_percent": 4.76,
+    "sample_count": 252
+  },
+  "BikePoints_279": {
+    "avg_bikes": 3.3,
+    "avg_empty_docks": 21.7,
+    "avg_capacity": 25.0,
+    "avg_ratio": 0.131,
+    "empty_rate_percent": 15.08,
+    "sample_count": 252
+  },
+  "BikePoints_507": {
+    "avg_bikes": 10.1,
+    "avg_empty_docks": 20.5,
+    "avg_capacity": 30.6,
+    "avg_ratio": 0.332,
+    "empty_rate_percent": 5.56,
+    "sample_count": 252
+  },
+  "BikePoints_64": {
+    "avg_bikes": 16.1,
+    "avg_empty_docks": 9.6,
+    "avg_capacity": 25.7,
+    "avg_ratio": 0.62,
+    "empty_rate_percent": 2.38,
+    "sample_count": 252
+  },
+  "BikePoints_667": {
+    "avg_bikes": 27.9,
+    "avg_empty_docks": 4.8,
+    "avg_capacity": 32.7,
+    "avg_ratio": 0.854,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_711": {
+    "avg_bikes": 7.1,
+    "avg_empty_docks": 23.9,
+    "avg_capacity": 31.0,
+    "avg_ratio": 0.229,
+    "empty_rate_percent": 3.57,
+    "sample_count": 252
+  },
+  "BikePoints_731": {
+    "avg_bikes": 22.9,
+    "avg_empty_docks": 12.6,
+    "avg_capacity": 35.5,
+    "avg_ratio": 0.645,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_120": {
+    "avg_bikes": 5.3,
+    "avg_empty_docks": 11.7,
+    "avg_capacity": 17.0,
+    "avg_ratio": 0.311,
+    "empty_rate_percent": 5.16,
+    "sample_count": 252
+  },
+  "BikePoints_184": {
+    "avg_bikes": 6.1,
+    "avg_empty_docks": 27.7,
+    "avg_capacity": 33.8,
+    "avg_ratio": 0.183,
+    "empty_rate_percent": 13.49,
+    "sample_count": 252
+  },
+  "BikePoints_467": {
+    "avg_bikes": 2.4,
+    "avg_empty_docks": 14.0,
+    "avg_capacity": 16.4,
+    "avg_ratio": 0.146,
+    "empty_rate_percent": 16.67,
+    "sample_count": 252
+  },
+  "BikePoints_579": {
+    "avg_bikes": 16.9,
+    "avg_empty_docks": 17.3,
+    "avg_capacity": 34.2,
+    "avg_ratio": 0.496,
+    "empty_rate_percent": 13.1,
+    "sample_count": 252
+  },
+  "BikePoints_442": {
+    "avg_bikes": 4.9,
+    "avg_empty_docks": 19.1,
+    "avg_capacity": 24.0,
+    "avg_ratio": 0.206,
+    "empty_rate_percent": 6.35,
+    "sample_count": 252
+  },
+  "BikePoints_583": {
+    "avg_bikes": 10.0,
+    "avg_empty_docks": 8.9,
+    "avg_capacity": 19.0,
+    "avg_ratio": 0.529,
+    "empty_rate_percent": 1.59,
+    "sample_count": 252
+  },
+  "BikePoints_262": {
+    "avg_bikes": 26.5,
+    "avg_empty_docks": 8.1,
+    "avg_capacity": 34.6,
+    "avg_ratio": 0.767,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_278": {
+    "avg_bikes": 21.8,
+    "avg_empty_docks": 4.3,
+    "avg_capacity": 26.1,
+    "avg_ratio": 0.835,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_320": {
+    "avg_bikes": 13.5,
+    "avg_empty_docks": 10.2,
+    "avg_capacity": 23.7,
+    "avg_ratio": 0.587,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_587": {
+    "avg_bikes": 6.0,
+    "avg_empty_docks": 14.0,
+    "avg_capacity": 20.0,
+    "avg_ratio": 0.299,
+    "empty_rate_percent": 6.75,
+    "sample_count": 252
+  },
+  "BikePoints_370": {
+    "avg_bikes": 1.6,
+    "avg_empty_docks": 18.3,
+    "avg_capacity": 19.9,
+    "avg_ratio": 0.081,
+    "empty_rate_percent": 26.59,
+    "sample_count": 252
+  },
+  "BikePoints_388": {
+    "avg_bikes": 6.2,
+    "avg_empty_docks": 5.7,
+    "avg_capacity": 12.0,
+    "avg_ratio": 0.517,
+    "empty_rate_percent": 16.27,
+    "sample_count": 252
+  },
+  "BikePoints_586": {
+    "avg_bikes": 14.1,
+    "avg_empty_docks": 16.9,
+    "avg_capacity": 31.0,
+    "avg_ratio": 0.456,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_705": {
+    "avg_bikes": 14.2,
+    "avg_empty_docks": 9.5,
+    "avg_capacity": 23.7,
+    "avg_ratio": 0.599,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_109": {
+    "avg_bikes": 20.0,
+    "avg_empty_docks": 35.9,
+    "avg_capacity": 55.9,
+    "avg_ratio": 0.359,
+    "empty_rate_percent": 1.59,
+    "sample_count": 252
+  },
+  "BikePoints_214": {
+    "avg_bikes": 22.9,
+    "avg_empty_docks": 8.8,
+    "avg_capacity": 31.6,
+    "avg_ratio": 0.726,
+    "empty_rate_percent": 4.76,
+    "sample_count": 252
+  },
+  "BikePoints_242": {
+    "avg_bikes": 4.4,
+    "avg_empty_docks": 16.9,
+    "avg_capacity": 21.2,
+    "avg_ratio": 0.204,
+    "empty_rate_percent": 3.57,
+    "sample_count": 252
+  },
+  "BikePoints_286": {
+    "avg_bikes": 8.0,
+    "avg_empty_docks": 26.9,
+    "avg_capacity": 34.8,
+    "avg_ratio": 0.229,
+    "empty_rate_percent": 9.52,
+    "sample_count": 252
+  },
+  "BikePoints_838": {
+    "avg_bikes": 3.4,
+    "avg_empty_docks": 21.6,
+    "avg_capacity": 25.0,
+    "avg_ratio": 0.135,
+    "empty_rate_percent": 47.22,
+    "sample_count": 252
+  },
+  "BikePoints_234": {
+    "avg_bikes": 5.7,
+    "avg_empty_docks": 16.2,
+    "avg_capacity": 21.9,
+    "avg_ratio": 0.264,
+    "empty_rate_percent": 19.05,
+    "sample_count": 252
+  },
+  "BikePoints_314": {
+    "avg_bikes": 26.0,
+    "avg_empty_docks": 10.0,
+    "avg_capacity": 36.0,
+    "avg_ratio": 0.721,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_365": {
+    "avg_bikes": 10.8,
+    "avg_empty_docks": 36.2,
+    "avg_capacity": 47.0,
+    "avg_ratio": 0.231,
+    "empty_rate_percent": 10.71,
+    "sample_count": 252
+  },
+  "BikePoints_378": {
+    "avg_bikes": 10.7,
+    "avg_empty_docks": 29.9,
+    "avg_capacity": 40.7,
+    "avg_ratio": 0.262,
+    "empty_rate_percent": 32.14,
+    "sample_count": 252
+  },
+  "BikePoints_596": {
+    "avg_bikes": 9.1,
+    "avg_empty_docks": 11.8,
+    "avg_capacity": 21.0,
+    "avg_ratio": 0.436,
+    "empty_rate_percent": 0.79,
+    "sample_count": 252
+  },
+  "BikePoints_628": {
+    "avg_bikes": 15.8,
+    "avg_empty_docks": 9.4,
+    "avg_capacity": 25.3,
+    "avg_ratio": 0.629,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_720": {
+    "avg_bikes": 4.5,
+    "avg_empty_docks": 17.0,
+    "avg_capacity": 21.4,
+    "avg_ratio": 0.206,
+    "empty_rate_percent": 13.89,
+    "sample_count": 252
+  },
+  "BikePoints_213": {
+    "avg_bikes": 12.2,
+    "avg_empty_docks": 22.6,
+    "avg_capacity": 34.8,
+    "avg_ratio": 0.355,
+    "empty_rate_percent": 1.59,
+    "sample_count": 252
+  },
+  "BikePoints_494": {
+    "avg_bikes": 5.1,
+    "avg_empty_docks": 30.9,
+    "avg_capacity": 36.0,
+    "avg_ratio": 0.141,
+    "empty_rate_percent": 3.97,
+    "sample_count": 252
+  },
+  "BikePoints_563": {
+    "avg_bikes": 14.5,
+    "avg_empty_docks": 10.5,
+    "avg_capacity": 25.0,
+    "avg_ratio": 0.58,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_576": {
+    "avg_bikes": 13.8,
+    "avg_empty_docks": 8.5,
+    "avg_capacity": 22.3,
+    "avg_ratio": 0.621,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_466": {
+    "avg_bikes": 3.2,
+    "avg_empty_docks": 17.3,
+    "avg_capacity": 20.5,
+    "avg_ratio": 0.156,
+    "empty_rate_percent": 17.06,
+    "sample_count": 252
+  },
+  "BikePoints_470": {
+    "avg_bikes": 12.9,
+    "avg_empty_docks": 33.1,
+    "avg_capacity": 46.0,
+    "avg_ratio": 0.28,
+    "empty_rate_percent": 0.4,
+    "sample_count": 252
+  },
+  "BikePoints_594": {
+    "avg_bikes": 11.4,
+    "avg_empty_docks": 20.6,
+    "avg_capacity": 32.0,
+    "avg_ratio": 0.355,
+    "empty_rate_percent": 17.86,
+    "sample_count": 252
+  },
+  "BikePoints_398": {
+    "avg_bikes": 15.4,
+    "avg_empty_docks": 14.4,
+    "avg_capacity": 29.8,
+    "avg_ratio": 0.514,
+    "empty_rate_percent": 6.75,
+    "sample_count": 252
+  },
+  "BikePoints_537": {
+    "avg_bikes": 8.0,
+    "avg_empty_docks": 8.8,
+    "avg_capacity": 16.8,
+    "avg_ratio": 0.474,
+    "empty_rate_percent": 3.57,
+    "sample_count": 252
+  },
+  "BikePoints_600": {
+    "avg_bikes": 13.7,
+    "avg_empty_docks": 6.4,
+    "avg_capacity": 20.1,
+    "avg_ratio": 0.68,
+    "empty_rate_percent": 0.79,
+    "sample_count": 252
+  },
+  "BikePoints_713": {
+    "avg_bikes": 15.1,
+    "avg_empty_docks": 4.0,
+    "avg_capacity": 19.1,
+    "avg_ratio": 0.787,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_217": {
+    "avg_bikes": 5.6,
+    "avg_empty_docks": 9.5,
+    "avg_capacity": 15.2,
+    "avg_ratio": 0.371,
+    "empty_rate_percent": 12.3,
+    "sample_count": 252
+  },
+  "BikePoints_691": {
+    "avg_bikes": 9.6,
+    "avg_empty_docks": 12.9,
+    "avg_capacity": 22.5,
+    "avg_ratio": 0.424,
+    "empty_rate_percent": 0.4,
+    "sample_count": 252
+  },
+  "BikePoints_162": {
+    "avg_bikes": 6.2,
+    "avg_empty_docks": 13.4,
+    "avg_capacity": 19.6,
+    "avg_ratio": 0.313,
+    "empty_rate_percent": 22.62,
+    "sample_count": 252
+  },
+  "BikePoints_17": {
+    "avg_bikes": 8.0,
+    "avg_empty_docks": 16.4,
+    "avg_capacity": 24.5,
+    "avg_ratio": 0.329,
+    "empty_rate_percent": 6.35,
+    "sample_count": 252
+  },
+  "BikePoints_319": {
+    "avg_bikes": 8.6,
+    "avg_empty_docks": 12.4,
+    "avg_capacity": 21.0,
+    "avg_ratio": 0.409,
+    "empty_rate_percent": 3.97,
+    "sample_count": 252
+  },
+  "BikePoints_396": {
+    "avg_bikes": 6.3,
+    "avg_empty_docks": 8.9,
+    "avg_capacity": 15.2,
+    "avg_ratio": 0.413,
+    "empty_rate_percent": 18.65,
+    "sample_count": 252
+  },
+  "BikePoints_540": {
+    "avg_bikes": 3.8,
+    "avg_empty_docks": 23.1,
+    "avg_capacity": 26.9,
+    "avg_ratio": 0.14,
+    "empty_rate_percent": 9.13,
+    "sample_count": 252
+  },
+  "BikePoints_640": {
+    "avg_bikes": 16.6,
+    "avg_empty_docks": 10.0,
+    "avg_capacity": 26.6,
+    "avg_ratio": 0.625,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_299": {
+    "avg_bikes": 14.5,
+    "avg_empty_docks": 4.5,
+    "avg_capacity": 19.0,
+    "avg_ratio": 0.764,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_524": {
+    "avg_bikes": 12.7,
+    "avg_empty_docks": 24.0,
+    "avg_capacity": 36.7,
+    "avg_ratio": 0.345,
+    "empty_rate_percent": 3.57,
+    "sample_count": 252
+  },
+  "BikePoints_53": {
+    "avg_bikes": 11.5,
+    "avg_empty_docks": 6.5,
+    "avg_capacity": 18.0,
+    "avg_ratio": 0.639,
+    "empty_rate_percent": 8.73,
+    "sample_count": 252
+  },
+  "BikePoints_706": {
+    "avg_bikes": 24.5,
+    "avg_empty_docks": 5.7,
+    "avg_capacity": 30.2,
+    "avg_ratio": 0.811,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_759": {
+    "avg_bikes": 6.8,
+    "avg_empty_docks": 11.1,
+    "avg_capacity": 17.9,
+    "avg_ratio": 0.381,
+    "empty_rate_percent": 8.73,
+    "sample_count": 252
+  },
+  "BikePoints_785": {
+    "avg_bikes": 8.8,
+    "avg_empty_docks": 48.1,
+    "avg_capacity": 56.9,
+    "avg_ratio": 0.156,
+    "empty_rate_percent": 5.95,
+    "sample_count": 252
+  },
+  "BikePoints_148": {
+    "avg_bikes": 10.7,
+    "avg_empty_docks": 5.3,
+    "avg_capacity": 16.0,
+    "avg_ratio": 0.671,
+    "empty_rate_percent": 2.38,
+    "sample_count": 252
+  },
+  "BikePoints_298": {
+    "avg_bikes": 11.2,
+    "avg_empty_docks": 9.6,
+    "avg_capacity": 20.9,
+    "avg_ratio": 0.539,
+    "empty_rate_percent": 3.57,
+    "sample_count": 252
+  },
+  "BikePoints_348": {
+    "avg_bikes": 6.2,
+    "avg_empty_docks": 10.5,
+    "avg_capacity": 16.7,
+    "avg_ratio": 0.375,
+    "empty_rate_percent": 7.14,
+    "sample_count": 252
+  },
+  "BikePoints_443": {
+    "avg_bikes": 19.7,
+    "avg_empty_docks": 9.5,
+    "avg_capacity": 29.2,
+    "avg_ratio": 0.677,
+    "empty_rate_percent": 1.98,
+    "sample_count": 252
+  },
+  "BikePoints_444": {
+    "avg_bikes": 5.5,
+    "avg_empty_docks": 15.8,
+    "avg_capacity": 21.4,
+    "avg_ratio": 0.256,
+    "empty_rate_percent": 12.3,
+    "sample_count": 252
+  },
+  "BikePoints_588": {
+    "avg_bikes": 5.5,
+    "avg_empty_docks": 20.6,
+    "avg_capacity": 26.2,
+    "avg_ratio": 0.211,
+    "empty_rate_percent": 5.56,
+    "sample_count": 252
+  },
+  "BikePoints_732": {
+    "avg_bikes": 11.0,
+    "avg_empty_docks": 8.8,
+    "avg_capacity": 19.8,
+    "avg_ratio": 0.559,
+    "empty_rate_percent": 5.16,
+    "sample_count": 252
+  },
+  "BikePoints_809": {
+    "avg_bikes": 7.0,
+    "avg_empty_docks": 20.7,
+    "avg_capacity": 27.7,
+    "avg_ratio": 0.256,
+    "empty_rate_percent": 39.29,
+    "sample_count": 252
+  },
+  "BikePoints_814": {
+    "avg_bikes": 23.4,
+    "avg_empty_docks": 6.6,
+    "avg_capacity": 30.0,
+    "avg_ratio": 0.781,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_22": {
+    "avg_bikes": 5.2,
+    "avg_empty_docks": 13.6,
+    "avg_capacity": 18.8,
+    "avg_ratio": 0.278,
+    "empty_rate_percent": 5.16,
+    "sample_count": 252
+  },
+  "BikePoints_333": {
+    "avg_bikes": 7.5,
+    "avg_empty_docks": 29.1,
+    "avg_capacity": 36.6,
+    "avg_ratio": 0.207,
+    "empty_rate_percent": 17.06,
+    "sample_count": 252
+  },
+  "BikePoints_541": {
+    "avg_bikes": 10.0,
+    "avg_empty_docks": 17.2,
+    "avg_capacity": 27.2,
+    "avg_ratio": 0.368,
+    "empty_rate_percent": 15.87,
+    "sample_count": 252
+  },
+  "BikePoints_835": {
+    "avg_bikes": 4.6,
+    "avg_empty_docks": 19.8,
+    "avg_capacity": 24.3,
+    "avg_ratio": 0.189,
+    "empty_rate_percent": 32.54,
+    "sample_count": 252
+  },
+  "BikePoints_252": {
+    "avg_bikes": 23.2,
+    "avg_empty_docks": 5.7,
+    "avg_capacity": 28.9,
+    "avg_ratio": 0.8,
+    "empty_rate_percent": 0.0,
+    "sample_count": 251
+  },
+  "BikePoints_295": {
+    "avg_bikes": 16.2,
+    "avg_empty_docks": 9.8,
+    "avg_capacity": 26.0,
+    "avg_ratio": 0.625,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_610": {
+    "avg_bikes": 5.8,
+    "avg_empty_docks": 15.2,
+    "avg_capacity": 21.0,
+    "avg_ratio": 0.276,
+    "empty_rate_percent": 1.59,
+    "sample_count": 252
+  },
+  "BikePoints_626": {
+    "avg_bikes": 13.5,
+    "avg_empty_docks": 9.3,
+    "avg_capacity": 22.7,
+    "avg_ratio": 0.596,
+    "empty_rate_percent": 5.16,
+    "sample_count": 252
+  },
+  "BikePoints_153": {
+    "avg_bikes": 7.8,
+    "avg_empty_docks": 17.9,
+    "avg_capacity": 25.7,
+    "avg_ratio": 0.308,
+    "empty_rate_percent": 8.73,
+    "sample_count": 252
+  },
+  "BikePoints_264": {
+    "avg_bikes": 13.6,
+    "avg_empty_docks": 5.8,
+    "avg_capacity": 19.5,
+    "avg_ratio": 0.705,
+    "empty_rate_percent": 3.97,
+    "sample_count": 252
+  },
+  "BikePoints_266": {
+    "avg_bikes": 7.9,
+    "avg_empty_docks": 32.6,
+    "avg_capacity": 40.5,
+    "avg_ratio": 0.197,
+    "empty_rate_percent": 23.41,
+    "sample_count": 252
+  },
+  "BikePoints_296": {
+    "avg_bikes": 7.1,
+    "avg_empty_docks": 10.9,
+    "avg_capacity": 18.0,
+    "avg_ratio": 0.393,
+    "empty_rate_percent": 11.11,
+    "sample_count": 252
+  },
+  "BikePoints_349": {
+    "avg_bikes": 6.1,
+    "avg_empty_docks": 10.4,
+    "avg_capacity": 16.5,
+    "avg_ratio": 0.371,
+    "empty_rate_percent": 23.02,
+    "sample_count": 252
+  },
+  "BikePoints_542": {
+    "avg_bikes": 15.5,
+    "avg_empty_docks": 15.4,
+    "avg_capacity": 30.9,
+    "avg_ratio": 0.502,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_219": {
+    "avg_bikes": 10.1,
+    "avg_empty_docks": 17.7,
+    "avg_capacity": 27.8,
+    "avg_ratio": 0.366,
+    "empty_rate_percent": 16.27,
+    "sample_count": 252
+  },
+  "BikePoints_528": {
+    "avg_bikes": 8.5,
+    "avg_empty_docks": 7.4,
+    "avg_capacity": 15.9,
+    "avg_ratio": 0.531,
+    "empty_rate_percent": 21.43,
+    "sample_count": 252
+  },
+  "BikePoints_556": {
+    "avg_bikes": 7.8,
+    "avg_empty_docks": 19.0,
+    "avg_capacity": 26.8,
+    "avg_ratio": 0.295,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_660": {
+    "avg_bikes": 7.2,
+    "avg_empty_docks": 12.8,
+    "avg_capacity": 20.0,
+    "avg_ratio": 0.364,
+    "empty_rate_percent": 9.92,
+    "sample_count": 252
+  },
+  "BikePoints_68": {
+    "avg_bikes": 4.2,
+    "avg_empty_docks": 21.7,
+    "avg_capacity": 25.9,
+    "avg_ratio": 0.164,
+    "empty_rate_percent": 33.73,
+    "sample_count": 252
+  },
+  "BikePoints_461": {
+    "avg_bikes": 6.8,
+    "avg_empty_docks": 19.2,
+    "avg_capacity": 26.0,
+    "avg_ratio": 0.262,
+    "empty_rate_percent": 3.57,
+    "sample_count": 252
+  },
+  "BikePoints_802": {
+    "avg_bikes": 22.8,
+    "avg_empty_docks": 8.3,
+    "avg_capacity": 31.1,
+    "avg_ratio": 0.731,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_92": {
+    "avg_bikes": 33.6,
+    "avg_empty_docks": 6.5,
+    "avg_capacity": 40.1,
+    "avg_ratio": 0.84,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_261": {
+    "avg_bikes": 4.3,
+    "avg_empty_docks": 11.1,
+    "avg_capacity": 15.4,
+    "avg_ratio": 0.278,
+    "empty_rate_percent": 28.17,
+    "sample_count": 252
+  },
+  "BikePoints_400": {
+    "avg_bikes": 9.4,
+    "avg_empty_docks": 16.5,
+    "avg_capacity": 25.9,
+    "avg_ratio": 0.362,
+    "empty_rate_percent": 1.98,
+    "sample_count": 252
+  },
+  "BikePoints_69": {
+    "avg_bikes": 2.2,
+    "avg_empty_docks": 21.7,
+    "avg_capacity": 23.9,
+    "avg_ratio": 0.093,
+    "empty_rate_percent": 13.49,
+    "sample_count": 252
+  },
+  "BikePoints_745": {
+    "avg_bikes": 7.7,
+    "avg_empty_docks": 21.3,
+    "avg_capacity": 29.0,
+    "avg_ratio": 0.266,
+    "empty_rate_percent": 0.4,
+    "sample_count": 252
+  },
+  "BikePoints_751": {
+    "avg_bikes": 12.2,
+    "avg_empty_docks": 11.8,
+    "avg_capacity": 24.0,
+    "avg_ratio": 0.507,
+    "empty_rate_percent": 12.7,
+    "sample_count": 252
+  },
+  "BikePoints_78": {
+    "avg_bikes": 6.3,
+    "avg_empty_docks": 10.7,
+    "avg_capacity": 17.0,
+    "avg_ratio": 0.373,
+    "empty_rate_percent": 2.78,
+    "sample_count": 252
+  },
+  "BikePoints_126": {
+    "avg_bikes": 11.1,
+    "avg_empty_docks": 40.7,
+    "avg_capacity": 51.8,
+    "avg_ratio": 0.214,
+    "empty_rate_percent": 9.92,
+    "sample_count": 252
+  },
+  "BikePoints_150": {
+    "avg_bikes": 10.8,
+    "avg_empty_docks": 16.4,
+    "avg_capacity": 27.2,
+    "avg_ratio": 0.397,
+    "empty_rate_percent": 7.54,
+    "sample_count": 252
+  },
+  "BikePoints_379": {
+    "avg_bikes": 7.1,
+    "avg_empty_docks": 10.7,
+    "avg_capacity": 17.8,
+    "avg_ratio": 0.405,
+    "empty_rate_percent": 18.25,
+    "sample_count": 252
+  },
+  "BikePoints_618": {
+    "avg_bikes": 4.9,
+    "avg_empty_docks": 19.1,
+    "avg_capacity": 24.0,
+    "avg_ratio": 0.203,
+    "empty_rate_percent": 19.44,
+    "sample_count": 252
+  },
+  "BikePoints_85": {
+    "avg_bikes": 20.9,
+    "avg_empty_docks": 19.9,
+    "avg_capacity": 40.8,
+    "avg_ratio": 0.514,
+    "empty_rate_percent": 0.4,
+    "sample_count": 252
+  },
+  "BikePoints_328": {
+    "avg_bikes": 4.0,
+    "avg_empty_docks": 18.0,
+    "avg_capacity": 22.0,
+    "avg_ratio": 0.181,
+    "empty_rate_percent": 15.08,
+    "sample_count": 252
+  },
+  "BikePoints_37": {
+    "avg_bikes": 2.6,
+    "avg_empty_docks": 14.1,
+    "avg_capacity": 16.8,
+    "avg_ratio": 0.157,
+    "empty_rate_percent": 20.63,
+    "sample_count": 252
+  },
+  "BikePoints_648": {
+    "avg_bikes": 9.9,
+    "avg_empty_docks": 20.1,
+    "avg_capacity": 30.0,
+    "avg_ratio": 0.331,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_681": {
+    "avg_bikes": 18.1,
+    "avg_empty_docks": 27.4,
+    "avg_capacity": 45.6,
+    "avg_ratio": 0.398,
+    "empty_rate_percent": 0.79,
+    "sample_count": 252
+  },
+  "BikePoints_82": {
+    "avg_bikes": 3.1,
+    "avg_empty_docks": 11.1,
+    "avg_capacity": 14.2,
+    "avg_ratio": 0.214,
+    "empty_rate_percent": 35.32,
+    "sample_count": 252
+  },
+  "BikePoints_24": {
+    "avg_bikes": 15.9,
+    "avg_empty_docks": 19.0,
+    "avg_capacity": 34.9,
+    "avg_ratio": 0.458,
+    "empty_rate_percent": 1.59,
+    "sample_count": 252
+  },
+  "BikePoints_301": {
+    "avg_bikes": 10.0,
+    "avg_empty_docks": 12.9,
+    "avg_capacity": 22.9,
+    "avg_ratio": 0.438,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_363": {
+    "avg_bikes": 11.4,
+    "avg_empty_docks": 12.4,
+    "avg_capacity": 23.8,
+    "avg_ratio": 0.478,
+    "empty_rate_percent": 0.4,
+    "sample_count": 252
+  },
+  "BikePoints_651": {
+    "avg_bikes": 3.2,
+    "avg_empty_docks": 21.8,
+    "avg_capacity": 25.0,
+    "avg_ratio": 0.126,
+    "empty_rate_percent": 11.9,
+    "sample_count": 252
+  },
+  "BikePoints_637": {
+    "avg_bikes": 18.3,
+    "avg_empty_docks": 6.7,
+    "avg_capacity": 25.0,
+    "avg_ratio": 0.73,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_185": {
+    "avg_bikes": 8.9,
+    "avg_empty_docks": 4.3,
+    "avg_capacity": 13.3,
+    "avg_ratio": 0.671,
+    "empty_rate_percent": 5.16,
+    "sample_count": 252
+  },
+  "BikePoints_43": {
+    "avg_bikes": 6.0,
+    "avg_empty_docks": 11.8,
+    "avg_capacity": 17.8,
+    "avg_ratio": 0.334,
+    "empty_rate_percent": 19.84,
+    "sample_count": 252
+  },
+  "BikePoints_431": {
+    "avg_bikes": 14.4,
+    "avg_empty_docks": 5.1,
+    "avg_capacity": 19.5,
+    "avg_ratio": 0.742,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_480": {
+    "avg_bikes": 14.2,
+    "avg_empty_docks": 10.8,
+    "avg_capacity": 24.9,
+    "avg_ratio": 0.57,
+    "empty_rate_percent": 6.75,
+    "sample_count": 252
+  },
+  "BikePoints_54": {
+    "avg_bikes": 4.1,
+    "avg_empty_docks": 22.9,
+    "avg_capacity": 27.0,
+    "avg_ratio": 0.152,
+    "empty_rate_percent": 3.57,
+    "sample_count": 252
+  },
+  "BikePoints_796": {
+    "avg_bikes": 26.5,
+    "avg_empty_docks": 2.5,
+    "avg_capacity": 29.0,
+    "avg_ratio": 0.915,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_332": {
+    "avg_bikes": 6.9,
+    "avg_empty_docks": 13.1,
+    "avg_capacity": 20.0,
+    "avg_ratio": 0.343,
+    "empty_rate_percent": 16.27,
+    "sample_count": 252
+  },
+  "BikePoints_52": {
+    "avg_bikes": 9.9,
+    "avg_empty_docks": 8.1,
+    "avg_capacity": 18.0,
+    "avg_ratio": 0.551,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_196": {
+    "avg_bikes": 8.3,
+    "avg_empty_docks": 8.7,
+    "avg_capacity": 17.0,
+    "avg_ratio": 0.488,
+    "empty_rate_percent": 1.98,
+    "sample_count": 252
+  },
+  "BikePoints_206": {
+    "avg_bikes": 8.8,
+    "avg_empty_docks": 26.0,
+    "avg_capacity": 34.8,
+    "avg_ratio": 0.253,
+    "empty_rate_percent": 2.38,
+    "sample_count": 252
+  },
+  "BikePoints_248": {
+    "avg_bikes": 5.6,
+    "avg_empty_docks": 19.5,
+    "avg_capacity": 25.2,
+    "avg_ratio": 0.223,
+    "empty_rate_percent": 18.25,
+    "sample_count": 252
+  },
+  "BikePoints_546": {
+    "avg_bikes": 4.6,
+    "avg_empty_docks": 16.4,
+    "avg_capacity": 21.0,
+    "avg_ratio": 0.218,
+    "empty_rate_percent": 40.48,
+    "sample_count": 252
+  },
+  "BikePoints_717": {
+    "avg_bikes": 13.0,
+    "avg_empty_docks": 29.0,
+    "avg_capacity": 42.0,
+    "avg_ratio": 0.31,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_97": {
+    "avg_bikes": 4.2,
+    "avg_empty_docks": 13.8,
+    "avg_capacity": 18.0,
+    "avg_ratio": 0.233,
+    "empty_rate_percent": 26.98,
+    "sample_count": 252
+  },
+  "BikePoints_125": {
+    "avg_bikes": 12.0,
+    "avg_empty_docks": 7.9,
+    "avg_capacity": 19.9,
+    "avg_ratio": 0.605,
+    "empty_rate_percent": 0.4,
+    "sample_count": 252
+  },
+  "BikePoints_188": {
+    "avg_bikes": 10.4,
+    "avg_empty_docks": 7.3,
+    "avg_capacity": 17.8,
+    "avg_ratio": 0.585,
+    "empty_rate_percent": 9.13,
+    "sample_count": 252
+  },
+  "BikePoints_566": {
+    "avg_bikes": 37.7,
+    "avg_empty_docks": 3.5,
+    "avg_capacity": 41.3,
+    "avg_ratio": 0.914,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_592": {
+    "avg_bikes": 5.4,
+    "avg_empty_docks": 14.4,
+    "avg_capacity": 19.8,
+    "avg_ratio": 0.274,
+    "empty_rate_percent": 26.19,
+    "sample_count": 252
+  },
+  "BikePoints_693": {
+    "avg_bikes": 13.6,
+    "avg_empty_docks": 3.4,
+    "avg_capacity": 17.0,
+    "avg_ratio": 0.801,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_163": {
+    "avg_bikes": 19.9,
+    "avg_empty_docks": 5.2,
+    "avg_capacity": 25.2,
+    "avg_ratio": 0.792,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_272": {
+    "avg_bikes": 11.8,
+    "avg_empty_docks": 7.6,
+    "avg_capacity": 19.3,
+    "avg_ratio": 0.607,
+    "empty_rate_percent": 3.17,
+    "sample_count": 252
+  },
+  "BikePoints_294": {
+    "avg_bikes": 8.2,
+    "avg_empty_docks": 6.1,
+    "avg_capacity": 14.3,
+    "avg_ratio": 0.572,
+    "empty_rate_percent": 9.13,
+    "sample_count": 252
+  },
+  "BikePoints_375": {
+    "avg_bikes": 11.8,
+    "avg_empty_docks": 5.9,
+    "avg_capacity": 17.8,
+    "avg_ratio": 0.661,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_491": {
+    "avg_bikes": 3.6,
+    "avg_empty_docks": 41.4,
+    "avg_capacity": 45.0,
+    "avg_ratio": 0.08,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_108": {
+    "avg_bikes": 11.4,
+    "avg_empty_docks": 17.5,
+    "avg_capacity": 28.9,
+    "avg_ratio": 0.394,
+    "empty_rate_percent": 1.59,
+    "sample_count": 252
+  },
+  "BikePoints_11": {
+    "avg_bikes": 8.6,
+    "avg_empty_docks": 15.3,
+    "avg_capacity": 23.9,
+    "avg_ratio": 0.36,
+    "empty_rate_percent": 16.67,
+    "sample_count": 252
+  },
+  "BikePoints_166": {
+    "avg_bikes": 11.4,
+    "avg_empty_docks": 15.6,
+    "avg_capacity": 27.0,
+    "avg_ratio": 0.423,
+    "empty_rate_percent": 11.9,
+    "sample_count": 252
+  },
+  "BikePoints_229": {
+    "avg_bikes": 33.4,
+    "avg_empty_docks": 11.1,
+    "avg_capacity": 44.5,
+    "avg_ratio": 0.751,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_495": {
+    "avg_bikes": 5.1,
+    "avg_empty_docks": 32.9,
+    "avg_capacity": 38.0,
+    "avg_ratio": 0.133,
+    "empty_rate_percent": 12.7,
+    "sample_count": 252
+  },
+  "BikePoints_530": {
+    "avg_bikes": 15.7,
+    "avg_empty_docks": 2.3,
+    "avg_capacity": 18.0,
+    "avg_ratio": 0.873,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_844": {
+    "avg_bikes": 21.8,
+    "avg_empty_docks": 12.1,
+    "avg_capacity": 33.9,
+    "avg_ratio": 0.642,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_226": {
+    "avg_bikes": 8.9,
+    "avg_empty_docks": 13.0,
+    "avg_capacity": 21.9,
+    "avg_ratio": 0.406,
+    "empty_rate_percent": 10.71,
+    "sample_count": 252
+  },
+  "BikePoints_557": {
+    "avg_bikes": 5.4,
+    "avg_empty_docks": 14.3,
+    "avg_capacity": 19.7,
+    "avg_ratio": 0.277,
+    "empty_rate_percent": 13.89,
+    "sample_count": 252
+  },
+  "BikePoints_742": {
+    "avg_bikes": 10.5,
+    "avg_empty_docks": 10.7,
+    "avg_capacity": 21.1,
+    "avg_ratio": 0.494,
+    "empty_rate_percent": 1.98,
+    "sample_count": 252
+  },
+  "BikePoints_289": {
+    "avg_bikes": 4.5,
+    "avg_empty_docks": 10.5,
+    "avg_capacity": 15.0,
+    "avg_ratio": 0.303,
+    "empty_rate_percent": 13.1,
+    "sample_count": 252
+  },
+  "BikePoints_436": {
+    "avg_bikes": 20.4,
+    "avg_empty_docks": 13.3,
+    "avg_capacity": 33.7,
+    "avg_ratio": 0.612,
+    "empty_rate_percent": 13.89,
+    "sample_count": 252
+  },
+  "BikePoints_94": {
+    "avg_bikes": 20.4,
+    "avg_empty_docks": 7.4,
+    "avg_capacity": 27.7,
+    "avg_ratio": 0.734,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_281": {
+    "avg_bikes": 12.2,
+    "avg_empty_docks": 5.0,
+    "avg_capacity": 17.2,
+    "avg_ratio": 0.705,
+    "empty_rate_percent": 2.38,
+    "sample_count": 252
+  },
+  "BikePoints_735": {
+    "avg_bikes": 21.2,
+    "avg_empty_docks": 5.6,
+    "avg_capacity": 26.9,
+    "avg_ratio": 0.789,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_468": {
+    "avg_bikes": 4.6,
+    "avg_empty_docks": 19.4,
+    "avg_capacity": 24.0,
+    "avg_ratio": 0.194,
+    "empty_rate_percent": 13.1,
+    "sample_count": 252
+  },
+  "BikePoints_730": {
+    "avg_bikes": 15.1,
+    "avg_empty_docks": 1.6,
+    "avg_capacity": 16.7,
+    "avg_ratio": 0.905,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_257": {
+    "avg_bikes": 7.4,
+    "avg_empty_docks": 8.4,
+    "avg_capacity": 15.8,
+    "avg_ratio": 0.469,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_27": {
+    "avg_bikes": 6.2,
+    "avg_empty_docks": 26.8,
+    "avg_capacity": 33.0,
+    "avg_ratio": 0.187,
+    "empty_rate_percent": 18.25,
+    "sample_count": 252
+  },
+  "BikePoints_49": {
+    "avg_bikes": 8.0,
+    "avg_empty_docks": 7.6,
+    "avg_capacity": 15.6,
+    "avg_ratio": 0.509,
+    "empty_rate_percent": 7.14,
+    "sample_count": 252
+  },
+  "BikePoints_659": {
+    "avg_bikes": 15.4,
+    "avg_empty_docks": 17.3,
+    "avg_capacity": 32.7,
+    "avg_ratio": 0.474,
+    "empty_rate_percent": 9.92,
+    "sample_count": 252
+  },
+  "BikePoints_327": {
+    "avg_bikes": 7.0,
+    "avg_empty_docks": 14.9,
+    "avg_capacity": 21.8,
+    "avg_ratio": 0.323,
+    "empty_rate_percent": 21.43,
+    "sample_count": 252
+  },
+  "BikePoints_310": {
+    "avg_bikes": 14.5,
+    "avg_empty_docks": 4.2,
+    "avg_capacity": 18.7,
+    "avg_ratio": 0.775,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_390": {
+    "avg_bikes": 28.4,
+    "avg_empty_docks": 12.6,
+    "avg_capacity": 41.0,
+    "avg_ratio": 0.693,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_16": {
+    "avg_bikes": 7.2,
+    "avg_empty_docks": 11.8,
+    "avg_capacity": 19.0,
+    "avg_ratio": 0.381,
+    "empty_rate_percent": 11.9,
+    "sample_count": 252
+  },
+  "BikePoints_269": {
+    "avg_bikes": 33.4,
+    "avg_empty_docks": 11.7,
+    "avg_capacity": 45.1,
+    "avg_ratio": 0.741,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_794": {
+    "avg_bikes": 11.9,
+    "avg_empty_docks": 8.6,
+    "avg_capacity": 20.5,
+    "avg_ratio": 0.582,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_799": {
+    "avg_bikes": 13.2,
+    "avg_empty_docks": 10.2,
+    "avg_capacity": 23.4,
+    "avg_ratio": 0.553,
+    "empty_rate_percent": 1.98,
+    "sample_count": 252
+  },
+  "BikePoints_800": {
+    "avg_bikes": 20.6,
+    "avg_empty_docks": 9.4,
+    "avg_capacity": 30.0,
+    "avg_ratio": 0.685,
+    "empty_rate_percent": 0.4,
+    "sample_count": 252
+  },
+  "BikePoints_182": {
+    "avg_bikes": 6.4,
+    "avg_empty_docks": 11.6,
+    "avg_capacity": 18.0,
+    "avg_ratio": 0.355,
+    "empty_rate_percent": 21.43,
+    "sample_count": 252
+  },
+  "BikePoints_632": {
+    "avg_bikes": 5.6,
+    "avg_empty_docks": 22.1,
+    "avg_capacity": 27.7,
+    "avg_ratio": 0.203,
+    "empty_rate_percent": 20.63,
+    "sample_count": 252
+  },
+  "BikePoints_728": {
+    "avg_bikes": 5.2,
+    "avg_empty_docks": 23.8,
+    "avg_capacity": 29.0,
+    "avg_ratio": 0.179,
+    "empty_rate_percent": 0.4,
+    "sample_count": 252
+  },
+  "BikePoints_138": {
+    "avg_bikes": 12.6,
+    "avg_empty_docks": 6.4,
+    "avg_capacity": 19.0,
+    "avg_ratio": 0.665,
+    "empty_rate_percent": 1.19,
+    "sample_count": 252
+  },
+  "BikePoints_181": {
+    "avg_bikes": 13.0,
+    "avg_empty_docks": 7.8,
+    "avg_capacity": 20.8,
+    "avg_ratio": 0.626,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_204": {
+    "avg_bikes": 7.5,
+    "avg_empty_docks": 11.2,
+    "avg_capacity": 18.8,
+    "avg_ratio": 0.401,
+    "empty_rate_percent": 3.17,
+    "sample_count": 252
+  },
+  "BikePoints_215": {
+    "avg_bikes": 9.9,
+    "avg_empty_docks": 42.6,
+    "avg_capacity": 52.5,
+    "avg_ratio": 0.19,
+    "empty_rate_percent": 19.12,
+    "sample_count": 251
+  },
+  "BikePoints_313": {
+    "avg_bikes": 10.2,
+    "avg_empty_docks": 27.1,
+    "avg_capacity": 37.3,
+    "avg_ratio": 0.274,
+    "empty_rate_percent": 4.37,
+    "sample_count": 252
+  },
+  "BikePoints_473": {
+    "avg_bikes": 14.0,
+    "avg_empty_docks": 3.6,
+    "avg_capacity": 17.5,
+    "avg_ratio": 0.799,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_545": {
+    "avg_bikes": 18.7,
+    "avg_empty_docks": 3.7,
+    "avg_capacity": 22.5,
+    "avg_ratio": 0.836,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_86": {
+    "avg_bikes": 21.7,
+    "avg_empty_docks": 1.9,
+    "avg_capacity": 23.5,
+    "avg_ratio": 0.921,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_322": {
+    "avg_bikes": 7.7,
+    "avg_empty_docks": 17.6,
+    "avg_capacity": 25.3,
+    "avg_ratio": 0.305,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_502": {
+    "avg_bikes": 12.6,
+    "avg_empty_docks": 8.4,
+    "avg_capacity": 21.0,
+    "avg_ratio": 0.6,
+    "empty_rate_percent": 0.4,
+    "sample_count": 252
+  },
+  "BikePoints_662": {
+    "avg_bikes": 19.7,
+    "avg_empty_docks": 4.2,
+    "avg_capacity": 23.9,
+    "avg_ratio": 0.823,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_93": {
+    "avg_bikes": 8.4,
+    "avg_empty_docks": 28.6,
+    "avg_capacity": 37.0,
+    "avg_ratio": 0.228,
+    "empty_rate_percent": 15.48,
+    "sample_count": 252
+  },
+  "BikePoints_277": {
+    "avg_bikes": 7.9,
+    "avg_empty_docks": 9.0,
+    "avg_capacity": 16.9,
+    "avg_ratio": 0.467,
+    "empty_rate_percent": 2.78,
+    "sample_count": 252
+  },
+  "BikePoints_344": {
+    "avg_bikes": 4.4,
+    "avg_empty_docks": 12.4,
+    "avg_capacity": 16.8,
+    "avg_ratio": 0.262,
+    "empty_rate_percent": 12.3,
+    "sample_count": 252
+  },
+  "BikePoints_512": {
+    "avg_bikes": 16.1,
+    "avg_empty_docks": 13.1,
+    "avg_capacity": 29.1,
+    "avg_ratio": 0.551,
+    "empty_rate_percent": 3.97,
+    "sample_count": 252
+  },
+  "BikePoints_268": {
+    "avg_bikes": 25.5,
+    "avg_empty_docks": 2.4,
+    "avg_capacity": 27.9,
+    "avg_ratio": 0.912,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_527": {
+    "avg_bikes": 17.2,
+    "avg_empty_docks": 2.3,
+    "avg_capacity": 19.6,
+    "avg_ratio": 0.881,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_538": {
+    "avg_bikes": 10.9,
+    "avg_empty_docks": 7.2,
+    "avg_capacity": 18.1,
+    "avg_ratio": 0.602,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_831": {
+    "avg_bikes": 23.7,
+    "avg_empty_docks": 1.3,
+    "avg_capacity": 25.0,
+    "avg_ratio": 0.946,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_114": {
+    "avg_bikes": 11.8,
+    "avg_empty_docks": 8.4,
+    "avg_capacity": 20.3,
+    "avg_ratio": 0.576,
+    "empty_rate_percent": 4.76,
+    "sample_count": 252
+  },
+  "BikePoints_227": {
+    "avg_bikes": 10.0,
+    "avg_empty_docks": 13.0,
+    "avg_capacity": 23.0,
+    "avg_ratio": 0.435,
+    "empty_rate_percent": 5.95,
+    "sample_count": 252
+  },
+  "BikePoints_232": {
+    "avg_bikes": 3.5,
+    "avg_empty_docks": 12.5,
+    "avg_capacity": 16.0,
+    "avg_ratio": 0.219,
+    "empty_rate_percent": 23.41,
+    "sample_count": 252
+  },
+  "BikePoints_629": {
+    "avg_bikes": 26.1,
+    "avg_empty_docks": 1.9,
+    "avg_capacity": 28.0,
+    "avg_ratio": 0.932,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_13": {
+    "avg_bikes": 7.0,
+    "avg_empty_docks": 12.1,
+    "avg_capacity": 19.1,
+    "avg_ratio": 0.367,
+    "empty_rate_percent": 11.9,
+    "sample_count": 252
+  },
+  "BikePoints_224": {
+    "avg_bikes": 5.9,
+    "avg_empty_docks": 10.1,
+    "avg_capacity": 16.0,
+    "avg_ratio": 0.375,
+    "empty_rate_percent": 20.63,
+    "sample_count": 252
+  },
+  "BikePoints_386": {
+    "avg_bikes": 7.8,
+    "avg_empty_docks": 7.0,
+    "avg_capacity": 14.8,
+    "avg_ratio": 0.523,
+    "empty_rate_percent": 23.81,
+    "sample_count": 252
+  },
+  "BikePoints_464": {
+    "avg_bikes": 6.2,
+    "avg_empty_docks": 18.8,
+    "avg_capacity": 25.0,
+    "avg_ratio": 0.246,
+    "empty_rate_percent": 3.17,
+    "sample_count": 252
+  },
+  "BikePoints_501": {
+    "avg_bikes": 4.9,
+    "avg_empty_docks": 19.1,
+    "avg_capacity": 23.9,
+    "avg_ratio": 0.204,
+    "empty_rate_percent": 7.14,
+    "sample_count": 252
+  },
+  "BikePoints_123": {
+    "avg_bikes": 11.0,
+    "avg_empty_docks": 6.6,
+    "avg_capacity": 17.6,
+    "avg_ratio": 0.632,
+    "empty_rate_percent": 8.33,
+    "sample_count": 252
+  },
+  "BikePoints_201": {
+    "avg_bikes": 7.9,
+    "avg_empty_docks": 7.5,
+    "avg_capacity": 15.4,
+    "avg_ratio": 0.513,
+    "empty_rate_percent": 6.75,
+    "sample_count": 252
+  },
+  "BikePoints_692": {
+    "avg_bikes": 15.6,
+    "avg_empty_docks": 4.5,
+    "avg_capacity": 20.2,
+    "avg_ratio": 0.775,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_736": {
+    "avg_bikes": 21.3,
+    "avg_empty_docks": 6.4,
+    "avg_capacity": 27.7,
+    "avg_ratio": 0.768,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_764": {
+    "avg_bikes": 29.6,
+    "avg_empty_docks": 2.9,
+    "avg_capacity": 32.5,
+    "avg_ratio": 0.909,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_786": {
+    "avg_bikes": 5.1,
+    "avg_empty_docks": 34.8,
+    "avg_capacity": 39.9,
+    "avg_ratio": 0.126,
+    "empty_rate_percent": 18.25,
+    "sample_count": 252
+  },
+  "BikePoints_33": {
+    "avg_bikes": 7.8,
+    "avg_empty_docks": 10.2,
+    "avg_capacity": 18.0,
+    "avg_ratio": 0.431,
+    "empty_rate_percent": 3.17,
+    "sample_count": 252
+  },
+  "BikePoints_712": {
+    "avg_bikes": 5.8,
+    "avg_empty_docks": 15.8,
+    "avg_capacity": 21.5,
+    "avg_ratio": 0.27,
+    "empty_rate_percent": 1.59,
+    "sample_count": 252
+  },
+  "BikePoints_733": {
+    "avg_bikes": 10.5,
+    "avg_empty_docks": 7.5,
+    "avg_capacity": 18.0,
+    "avg_ratio": 0.581,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_2": {
+    "avg_bikes": 22.7,
+    "avg_empty_docks": 12.9,
+    "avg_capacity": 35.6,
+    "avg_ratio": 0.636,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_276": {
+    "avg_bikes": 9.2,
+    "avg_empty_docks": 14.4,
+    "avg_capacity": 23.7,
+    "avg_ratio": 0.392,
+    "empty_rate_percent": 21.03,
+    "sample_count": 252
+  },
+  "BikePoints_446": {
+    "avg_bikes": 6.0,
+    "avg_empty_docks": 21.0,
+    "avg_capacity": 27.0,
+    "avg_ratio": 0.224,
+    "empty_rate_percent": 8.73,
+    "sample_count": 252
+  },
+  "BikePoints_121": {
+    "avg_bikes": 5.0,
+    "avg_empty_docks": 17.0,
+    "avg_capacity": 22.0,
+    "avg_ratio": 0.226,
+    "empty_rate_percent": 23.81,
+    "sample_count": 252
+  },
+  "BikePoints_175": {
+    "avg_bikes": 19.8,
+    "avg_empty_docks": 30.6,
+    "avg_capacity": 50.4,
+    "avg_ratio": 0.392,
+    "empty_rate_percent": 1.19,
+    "sample_count": 252
+  },
+  "BikePoints_518": {
+    "avg_bikes": 10.3,
+    "avg_empty_docks": 19.7,
+    "avg_capacity": 30.0,
+    "avg_ratio": 0.344,
+    "empty_rate_percent": 4.37,
+    "sample_count": 252
+  },
+  "BikePoints_604": {
+    "avg_bikes": 4.8,
+    "avg_empty_docks": 12.4,
+    "avg_capacity": 17.2,
+    "avg_ratio": 0.282,
+    "empty_rate_percent": 23.02,
+    "sample_count": 252
+  },
+  "BikePoints_174": {
+    "avg_bikes": 7.8,
+    "avg_empty_docks": 26.3,
+    "avg_capacity": 34.2,
+    "avg_ratio": 0.228,
+    "empty_rate_percent": 19.05,
+    "sample_count": 252
+  },
+  "BikePoints_297": {
+    "avg_bikes": 13.1,
+    "avg_empty_docks": 3.9,
+    "avg_capacity": 17.0,
+    "avg_ratio": 0.771,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_476": {
+    "avg_bikes": 16.6,
+    "avg_empty_docks": 4.2,
+    "avg_capacity": 20.8,
+    "avg_ratio": 0.798,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_536": {
+    "avg_bikes": 3.5,
+    "avg_empty_docks": 31.5,
+    "avg_capacity": 35.0,
+    "avg_ratio": 0.099,
+    "empty_rate_percent": 12.3,
+    "sample_count": 252
+  },
+  "BikePoints_807": {
+    "avg_bikes": 6.8,
+    "avg_empty_docks": 17.1,
+    "avg_capacity": 23.9,
+    "avg_ratio": 0.286,
+    "empty_rate_percent": 1.59,
+    "sample_count": 252
+  },
+  "BikePoints_117": {
+    "avg_bikes": 21.2,
+    "avg_empty_docks": 3.7,
+    "avg_capacity": 25.0,
+    "avg_ratio": 0.85,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_395": {
+    "avg_bikes": 11.4,
+    "avg_empty_docks": 3.1,
+    "avg_capacity": 14.5,
+    "avg_ratio": 0.782,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_571": {
+    "avg_bikes": 24.8,
+    "avg_empty_docks": 4.0,
+    "avg_capacity": 28.8,
+    "avg_ratio": 0.86,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_634": {
+    "avg_bikes": 20.1,
+    "avg_empty_docks": 12.1,
+    "avg_capacity": 32.2,
+    "avg_ratio": 0.626,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_505": {
+    "avg_bikes": 5.3,
+    "avg_empty_docks": 22.7,
+    "avg_capacity": 28.0,
+    "avg_ratio": 0.188,
+    "empty_rate_percent": 17.06,
+    "sample_count": 252
+  },
+  "BikePoints_525": {
+    "avg_bikes": 17.1,
+    "avg_empty_docks": 6.5,
+    "avg_capacity": 23.6,
+    "avg_ratio": 0.725,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_638": {
+    "avg_bikes": 18.6,
+    "avg_empty_docks": 9.0,
+    "avg_capacity": 27.7,
+    "avg_ratio": 0.677,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_696": {
+    "avg_bikes": 5.9,
+    "avg_empty_docks": 14.4,
+    "avg_capacity": 20.3,
+    "avg_ratio": 0.291,
+    "empty_rate_percent": 2.38,
+    "sample_count": 252
+  },
+  "BikePoints_734": {
+    "avg_bikes": 24.8,
+    "avg_empty_docks": 5.8,
+    "avg_capacity": 30.6,
+    "avg_ratio": 0.81,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_190": {
+    "avg_bikes": 10.2,
+    "avg_empty_docks": 9.8,
+    "avg_capacity": 20.0,
+    "avg_ratio": 0.511,
+    "empty_rate_percent": 1.98,
+    "sample_count": 252
+  },
+  "BikePoints_356": {
+    "avg_bikes": 6.1,
+    "avg_empty_docks": 8.0,
+    "avg_capacity": 14.1,
+    "avg_ratio": 0.436,
+    "empty_rate_percent": 15.87,
+    "sample_count": 252
+  },
+  "BikePoints_481": {
+    "avg_bikes": 23.1,
+    "avg_empty_docks": 5.9,
+    "avg_capacity": 29.0,
+    "avg_ratio": 0.796,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_519": {
+    "avg_bikes": 8.9,
+    "avg_empty_docks": 23.1,
+    "avg_capacity": 32.0,
+    "avg_ratio": 0.279,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_782": {
+    "avg_bikes": 14.4,
+    "avg_empty_docks": 9.4,
+    "avg_capacity": 23.9,
+    "avg_ratio": 0.605,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_797": {
+    "avg_bikes": 17.7,
+    "avg_empty_docks": 9.6,
+    "avg_capacity": 27.4,
+    "avg_ratio": 0.647,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_845": {
+    "avg_bikes": 18.9,
+    "avg_empty_docks": 10.3,
+    "avg_capacity": 29.3,
+    "avg_ratio": 0.648,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_110": {
+    "avg_bikes": 5.8,
+    "avg_empty_docks": 11.2,
+    "avg_capacity": 17.0,
+    "avg_ratio": 0.339,
+    "empty_rate_percent": 7.54,
+    "sample_count": 252
+  },
+  "BikePoints_220": {
+    "avg_bikes": 24.5,
+    "avg_empty_docks": 2.5,
+    "avg_capacity": 27.0,
+    "avg_ratio": 0.906,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_761": {
+    "avg_bikes": 5.0,
+    "avg_empty_docks": 19.6,
+    "avg_capacity": 24.7,
+    "avg_ratio": 0.205,
+    "empty_rate_percent": 13.89,
+    "sample_count": 252
+  },
+  "BikePoints_775": {
+    "avg_bikes": 29.7,
+    "avg_empty_docks": 2.2,
+    "avg_capacity": 31.9,
+    "avg_ratio": 0.933,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_515": {
+    "avg_bikes": 7.5,
+    "avg_empty_docks": 16.5,
+    "avg_capacity": 24.0,
+    "avg_ratio": 0.314,
+    "empty_rate_percent": 7.54,
+    "sample_count": 252
+  },
+  "BikePoints_617": {
+    "avg_bikes": 3.8,
+    "avg_empty_docks": 17.2,
+    "avg_capacity": 21.0,
+    "avg_ratio": 0.182,
+    "empty_rate_percent": 8.73,
+    "sample_count": 252
+  },
+  "BikePoints_739": {
+    "avg_bikes": 11.9,
+    "avg_empty_docks": 16.1,
+    "avg_capacity": 28.0,
+    "avg_ratio": 0.424,
+    "empty_rate_percent": 5.16,
+    "sample_count": 252
+  },
+  "BikePoints_755": {
+    "avg_bikes": 16.1,
+    "avg_empty_docks": 7.4,
+    "avg_capacity": 23.4,
+    "avg_ratio": 0.684,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_101": {
+    "avg_bikes": 10.2,
+    "avg_empty_docks": 11.8,
+    "avg_capacity": 22.0,
+    "avg_ratio": 0.462,
+    "empty_rate_percent": 16.27,
+    "sample_count": 252
+  },
+  "BikePoints_102": {
+    "avg_bikes": 5.0,
+    "avg_empty_docks": 11.0,
+    "avg_capacity": 16.0,
+    "avg_ratio": 0.305,
+    "empty_rate_percent": 17.86,
+    "sample_count": 252
+  },
+  "BikePoints_164": {
+    "avg_bikes": 7.3,
+    "avg_empty_docks": 8.7,
+    "avg_capacity": 16.0,
+    "avg_ratio": 0.454,
+    "empty_rate_percent": 24.21,
+    "sample_count": 252
+  },
+  "BikePoints_239": {
+    "avg_bikes": 9.3,
+    "avg_empty_docks": 15.7,
+    "avg_capacity": 25.0,
+    "avg_ratio": 0.368,
+    "empty_rate_percent": 6.75,
+    "sample_count": 252
+  },
+  "BikePoints_511": {
+    "avg_bikes": 15.9,
+    "avg_empty_docks": 17.1,
+    "avg_capacity": 33.0,
+    "avg_ratio": 0.482,
+    "empty_rate_percent": 0.4,
+    "sample_count": 252
+  },
+  "BikePoints_533": {
+    "avg_bikes": 17.3,
+    "avg_empty_docks": 14.2,
+    "avg_capacity": 31.5,
+    "avg_ratio": 0.552,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_553": {
+    "avg_bikes": 14.0,
+    "avg_empty_docks": 7.2,
+    "avg_capacity": 21.2,
+    "avg_ratio": 0.666,
+    "empty_rate_percent": 4.37,
+    "sample_count": 252
+  },
+  "BikePoints_676": {
+    "avg_bikes": 26.7,
+    "avg_empty_docks": 8.3,
+    "avg_capacity": 35.0,
+    "avg_ratio": 0.763,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_273": {
+    "avg_bikes": 26.2,
+    "avg_empty_docks": 9.8,
+    "avg_capacity": 36.0,
+    "avg_ratio": 0.725,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_55": {
+    "avg_bikes": 5.3,
+    "avg_empty_docks": 27.7,
+    "avg_capacity": 33.0,
+    "avg_ratio": 0.16,
+    "empty_rate_percent": 40.48,
+    "sample_count": 252
+  },
+  "BikePoints_603": {
+    "avg_bikes": 34.5,
+    "avg_empty_docks": 9.1,
+    "avg_capacity": 43.6,
+    "avg_ratio": 0.792,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_119": {
+    "avg_bikes": 3.3,
+    "avg_empty_docks": 13.9,
+    "avg_capacity": 17.2,
+    "avg_ratio": 0.19,
+    "empty_rate_percent": 20.24,
+    "sample_count": 252
+  },
+  "BikePoints_195": {
+    "avg_bikes": 23.9,
+    "avg_empty_docks": 6.1,
+    "avg_capacity": 30.0,
+    "avg_ratio": 0.797,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_309": {
+    "avg_bikes": 35.6,
+    "avg_empty_docks": 5.3,
+    "avg_capacity": 41.0,
+    "avg_ratio": 0.87,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_382": {
+    "avg_bikes": 9.8,
+    "avg_empty_docks": 5.2,
+    "avg_capacity": 15.0,
+    "avg_ratio": 0.651,
+    "empty_rate_percent": 6.35,
+    "sample_count": 252
+  },
+  "BikePoints_547": {
+    "avg_bikes": 21.6,
+    "avg_empty_docks": 22.0,
+    "avg_capacity": 43.6,
+    "avg_ratio": 0.494,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_6": {
+    "avg_bikes": 6.8,
+    "avg_empty_docks": 11.2,
+    "avg_capacity": 18.0,
+    "avg_ratio": 0.377,
+    "empty_rate_percent": 19.84,
+    "sample_count": 252
+  },
+  "BikePoints_654": {
+    "avg_bikes": 30.5,
+    "avg_empty_docks": 3.5,
+    "avg_capacity": 34.0,
+    "avg_ratio": 0.897,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_715": {
+    "avg_bikes": 6.0,
+    "avg_empty_docks": 16.0,
+    "avg_capacity": 22.0,
+    "avg_ratio": 0.274,
+    "empty_rate_percent": 3.97,
+    "sample_count": 252
+  },
+  "BikePoints_216": {
+    "avg_bikes": 5.8,
+    "avg_empty_docks": 23.5,
+    "avg_capacity": 29.3,
+    "avg_ratio": 0.198,
+    "empty_rate_percent": 13.89,
+    "sample_count": 252
+  },
+  "BikePoints_607": {
+    "avg_bikes": 14.7,
+    "avg_empty_docks": 4.2,
+    "avg_capacity": 18.9,
+    "avg_ratio": 0.774,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_157": {
+    "avg_bikes": 13.1,
+    "avg_empty_docks": 23.4,
+    "avg_capacity": 36.5,
+    "avg_ratio": 0.361,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_267": {
+    "avg_bikes": 14.3,
+    "avg_empty_docks": 7.7,
+    "avg_capacity": 22.0,
+    "avg_ratio": 0.648,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_526": {
+    "avg_bikes": 7.3,
+    "avg_empty_docks": 19.7,
+    "avg_capacity": 27.0,
+    "avg_ratio": 0.27,
+    "empty_rate_percent": 1.59,
+    "sample_count": 252
+  },
+  "BikePoints_670": {
+    "avg_bikes": 11.5,
+    "avg_empty_docks": 16.1,
+    "avg_capacity": 27.6,
+    "avg_ratio": 0.419,
+    "empty_rate_percent": 1.19,
+    "sample_count": 252
+  },
+  "BikePoints_144": {
+    "avg_bikes": 40.5,
+    "avg_empty_docks": 5.6,
+    "avg_capacity": 46.1,
+    "avg_ratio": 0.877,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_238": {
+    "avg_bikes": 5.3,
+    "avg_empty_docks": 25.4,
+    "avg_capacity": 30.7,
+    "avg_ratio": 0.174,
+    "empty_rate_percent": 18.65,
+    "sample_count": 252
+  },
+  "BikePoints_597": {
+    "avg_bikes": 11.5,
+    "avg_empty_docks": 15.5,
+    "avg_capacity": 27.0,
+    "avg_ratio": 0.428,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_488": {
+    "avg_bikes": 8.4,
+    "avg_empty_docks": 13.6,
+    "avg_capacity": 22.0,
+    "avg_ratio": 0.384,
+    "empty_rate_percent": 1.19,
+    "sample_count": 252
+  },
+  "BikePoints_622": {
+    "avg_bikes": 5.3,
+    "avg_empty_docks": 22.9,
+    "avg_capacity": 28.3,
+    "avg_ratio": 0.189,
+    "empty_rate_percent": 7.14,
+    "sample_count": 252
+  },
+  "BikePoints_665": {
+    "avg_bikes": 17.8,
+    "avg_empty_docks": 3.2,
+    "avg_capacity": 21.0,
+    "avg_ratio": 0.848,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_789": {
+    "avg_bikes": 11.8,
+    "avg_empty_docks": 25.4,
+    "avg_capacity": 37.2,
+    "avg_ratio": 0.316,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_830": {
+    "avg_bikes": 20.4,
+    "avg_empty_docks": 5.4,
+    "avg_capacity": 25.8,
+    "avg_ratio": 0.792,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_100": {
+    "avg_bikes": 19.2,
+    "avg_empty_docks": 4.3,
+    "avg_capacity": 23.5,
+    "avg_ratio": 0.815,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_411": {
+    "avg_bikes": 10.4,
+    "avg_empty_docks": 8.6,
+    "avg_capacity": 19.0,
+    "avg_ratio": 0.546,
+    "empty_rate_percent": 1.98,
+    "sample_count": 252
+  },
+  "BikePoints_498": {
+    "avg_bikes": 4.6,
+    "avg_empty_docks": 36.7,
+    "avg_capacity": 41.3,
+    "avg_ratio": 0.112,
+    "empty_rate_percent": 14.29,
+    "sample_count": 252
+  },
+  "BikePoints_543": {
+    "avg_bikes": 8.1,
+    "avg_empty_docks": 12.9,
+    "avg_capacity": 21.0,
+    "avg_ratio": 0.386,
+    "empty_rate_percent": 11.9,
+    "sample_count": 252
+  },
+  "BikePoints_684": {
+    "avg_bikes": 28.5,
+    "avg_empty_docks": 3.4,
+    "avg_capacity": 31.9,
+    "avg_ratio": 0.893,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_721": {
+    "avg_bikes": 8.1,
+    "avg_empty_docks": 9.9,
+    "avg_capacity": 18.0,
+    "avg_ratio": 0.45,
+    "empty_rate_percent": 2.38,
+    "sample_count": 252
+  },
+  "BikePoints_744": {
+    "avg_bikes": 27.4,
+    "avg_empty_docks": 2.5,
+    "avg_capacity": 29.9,
+    "avg_ratio": 0.918,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_635": {
+    "avg_bikes": 16.2,
+    "avg_empty_docks": 18.7,
+    "avg_capacity": 34.9,
+    "avg_ratio": 0.463,
+    "empty_rate_percent": 2.38,
+    "sample_count": 252
+  },
+  "BikePoints_387": {
+    "avg_bikes": 25.2,
+    "avg_empty_docks": 4.2,
+    "avg_capacity": 29.4,
+    "avg_ratio": 0.856,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_826": {
+    "avg_bikes": 24.2,
+    "avg_empty_docks": 3.7,
+    "avg_capacity": 27.9,
+    "avg_ratio": 0.867,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_839": {
+    "avg_bikes": 23.5,
+    "avg_empty_docks": 5.6,
+    "avg_capacity": 29.1,
+    "avg_ratio": 0.808,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_613": {
+    "avg_bikes": 20.0,
+    "avg_empty_docks": 3.6,
+    "avg_capacity": 23.6,
+    "avg_ratio": 0.849,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_74": {
+    "avg_bikes": 13.5,
+    "avg_empty_docks": 2.0,
+    "avg_capacity": 15.5,
+    "avg_ratio": 0.869,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_291": {
+    "avg_bikes": 11.5,
+    "avg_empty_docks": 20.5,
+    "avg_capacity": 32.0,
+    "avg_ratio": 0.359,
+    "empty_rate_percent": 6.35,
+    "sample_count": 252
+  },
+  "BikePoints_584": {
+    "avg_bikes": 6.2,
+    "avg_empty_docks": 14.8,
+    "avg_capacity": 21.0,
+    "avg_ratio": 0.295,
+    "empty_rate_percent": 21.03,
+    "sample_count": 252
+  },
+  "BikePoints_91": {
+    "avg_bikes": 12.4,
+    "avg_empty_docks": 7.5,
+    "avg_capacity": 19.9,
+    "avg_ratio": 0.62,
+    "empty_rate_percent": 0.4,
+    "sample_count": 252
+  },
+  "BikePoints_661": {
+    "avg_bikes": 12.1,
+    "avg_empty_docks": 24.5,
+    "avg_capacity": 36.6,
+    "avg_ratio": 0.333,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_88": {
+    "avg_bikes": 17.3,
+    "avg_empty_docks": 7.1,
+    "avg_capacity": 24.5,
+    "avg_ratio": 0.708,
+    "empty_rate_percent": 7.94,
+    "sample_count": 252
+  },
+  "BikePoints_412": {
+    "avg_bikes": 14.9,
+    "avg_empty_docks": 2.1,
+    "avg_capacity": 17.0,
+    "avg_ratio": 0.876,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_7": {
+    "avg_bikes": 8.7,
+    "avg_empty_docks": 6.3,
+    "avg_capacity": 14.9,
+    "avg_ratio": 0.58,
+    "empty_rate_percent": 7.54,
+    "sample_count": 252
+  },
+  "BikePoints_254": {
+    "avg_bikes": 4.1,
+    "avg_empty_docks": 13.9,
+    "avg_capacity": 18.0,
+    "avg_ratio": 0.23,
+    "empty_rate_percent": 18.25,
+    "sample_count": 252
+  },
+  "BikePoints_392": {
+    "avg_bikes": 7.2,
+    "avg_empty_docks": 13.1,
+    "avg_capacity": 20.3,
+    "avg_ratio": 0.352,
+    "empty_rate_percent": 37.7,
+    "sample_count": 252
+  },
+  "BikePoints_448": {
+    "avg_bikes": 30.2,
+    "avg_empty_docks": 4.8,
+    "avg_capacity": 35.0,
+    "avg_ratio": 0.862,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_602": {
+    "avg_bikes": 29.1,
+    "avg_empty_docks": 14.9,
+    "avg_capacity": 44.0,
+    "avg_ratio": 0.661,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_642": {
+    "avg_bikes": 28.7,
+    "avg_empty_docks": 7.3,
+    "avg_capacity": 36.0,
+    "avg_ratio": 0.798,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_795": {
+    "avg_bikes": 1.9,
+    "avg_empty_docks": 28.1,
+    "avg_capacity": 30.0,
+    "avg_ratio": 0.063,
+    "empty_rate_percent": 26.19,
+    "sample_count": 252
+  },
+  "BikePoints_424": {
+    "avg_bikes": 25.1,
+    "avg_empty_docks": 2.7,
+    "avg_capacity": 27.9,
+    "avg_ratio": 0.901,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_477": {
+    "avg_bikes": 22.3,
+    "avg_empty_docks": 13.7,
+    "avg_capacity": 36.0,
+    "avg_ratio": 0.619,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_95": {
+    "avg_bikes": 8.1,
+    "avg_empty_docks": 6.9,
+    "avg_capacity": 15.0,
+    "avg_ratio": 0.537,
+    "empty_rate_percent": 0.79,
+    "sample_count": 252
+  },
+  "BikePoints_211": {
+    "avg_bikes": 25.1,
+    "avg_empty_docks": 8.2,
+    "avg_capacity": 33.3,
+    "avg_ratio": 0.757,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_282": {
+    "avg_bikes": 23.3,
+    "avg_empty_docks": 17.7,
+    "avg_capacity": 41.0,
+    "avg_ratio": 0.568,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_523": {
+    "avg_bikes": 5.4,
+    "avg_empty_docks": 18.6,
+    "avg_capacity": 24.0,
+    "avg_ratio": 0.226,
+    "empty_rate_percent": 0.79,
+    "sample_count": 252
+  },
+  "BikePoints_534": {
+    "avg_bikes": 23.5,
+    "avg_empty_docks": 2.9,
+    "avg_capacity": 26.4,
+    "avg_ratio": 0.886,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_630": {
+    "avg_bikes": 20.9,
+    "avg_empty_docks": 7.1,
+    "avg_capacity": 28.0,
+    "avg_ratio": 0.747,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_561": {
+    "avg_bikes": 7.0,
+    "avg_empty_docks": 15.0,
+    "avg_capacity": 22.0,
+    "avg_ratio": 0.317,
+    "empty_rate_percent": 5.95,
+    "sample_count": 252
+  },
+  "BikePoints_9": {
+    "avg_bikes": 10.0,
+    "avg_empty_docks": 8.7,
+    "avg_capacity": 18.8,
+    "avg_ratio": 0.533,
+    "empty_rate_percent": 9.52,
+    "sample_count": 252
+  },
+  "BikePoints_18": {
+    "avg_bikes": 18.1,
+    "avg_empty_docks": 8.4,
+    "avg_capacity": 26.5,
+    "avg_ratio": 0.68,
+    "empty_rate_percent": 2.38,
+    "sample_count": 252
+  },
+  "BikePoints_669": {
+    "avg_bikes": 34.4,
+    "avg_empty_docks": 3.6,
+    "avg_capacity": 38.0,
+    "avg_ratio": 0.906,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_707": {
+    "avg_bikes": 4.6,
+    "avg_empty_docks": 26.8,
+    "avg_capacity": 31.4,
+    "avg_ratio": 0.146,
+    "empty_rate_percent": 27.38,
+    "sample_count": 252
+  },
+  "BikePoints_832": {
+    "avg_bikes": 26.7,
+    "avg_empty_docks": 2.8,
+    "avg_capacity": 29.5,
+    "avg_ratio": 0.905,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_492": {
+    "avg_bikes": 15.4,
+    "avg_empty_docks": 20.6,
+    "avg_capacity": 36.1,
+    "avg_ratio": 0.426,
+    "empty_rate_percent": 15.08,
+    "sample_count": 252
+  },
+  "BikePoints_790": {
+    "avg_bikes": 15.8,
+    "avg_empty_docks": 8.5,
+    "avg_capacity": 24.2,
+    "avg_ratio": 0.647,
+    "empty_rate_percent": 0.4,
+    "sample_count": 252
+  },
+  "BikePoints_31": {
+    "avg_bikes": 15.4,
+    "avg_empty_docks": 20.6,
+    "avg_capacity": 36.0,
+    "avg_ratio": 0.427,
+    "empty_rate_percent": 8.73,
+    "sample_count": 252
+  },
+  "BikePoints_70": {
+    "avg_bikes": 12.2,
+    "avg_empty_docks": 11.1,
+    "avg_capacity": 23.4,
+    "avg_ratio": 0.525,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_25": {
+    "avg_bikes": 19.7,
+    "avg_empty_docks": 29.2,
+    "avg_capacity": 48.9,
+    "avg_ratio": 0.402,
+    "empty_rate_percent": 6.35,
+    "sample_count": 252
+  },
+  "BikePoints_317": {
+    "avg_bikes": 25.8,
+    "avg_empty_docks": 5.5,
+    "avg_capacity": 31.3,
+    "avg_ratio": 0.825,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_361": {
+    "avg_bikes": 33.0,
+    "avg_empty_docks": 21.2,
+    "avg_capacity": 54.1,
+    "avg_ratio": 0.611,
+    "empty_rate_percent": 8.73,
+    "sample_count": 252
+  },
+  "BikePoints_116": {
+    "avg_bikes": 8.1,
+    "avg_empty_docks": 12.9,
+    "avg_capacity": 21.0,
+    "avg_ratio": 0.386,
+    "empty_rate_percent": 19.44,
+    "sample_count": 252
+  },
+  "BikePoints_15": {
+    "avg_bikes": 14.5,
+    "avg_empty_docks": 10.2,
+    "avg_capacity": 24.7,
+    "avg_ratio": 0.593,
+    "empty_rate_percent": 5.16,
+    "sample_count": 252
+  },
+  "BikePoints_61": {
+    "avg_bikes": 24.4,
+    "avg_empty_docks": 7.0,
+    "avg_capacity": 31.4,
+    "avg_ratio": 0.781,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_697": {
+    "avg_bikes": 12.4,
+    "avg_empty_docks": 12.6,
+    "avg_capacity": 25.0,
+    "avg_ratio": 0.497,
+    "empty_rate_percent": 2.38,
+    "sample_count": 252
+  },
+  "BikePoints_776": {
+    "avg_bikes": 16.5,
+    "avg_empty_docks": 3.0,
+    "avg_capacity": 19.5,
+    "avg_ratio": 0.848,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_426": {
+    "avg_bikes": 8.2,
+    "avg_empty_docks": 8.8,
+    "avg_capacity": 17.0,
+    "avg_ratio": 0.479,
+    "empty_rate_percent": 4.37,
+    "sample_count": 252
+  },
+  "BikePoints_255": {
+    "avg_bikes": 9.0,
+    "avg_empty_docks": 13.0,
+    "avg_capacity": 22.0,
+    "avg_ratio": 0.411,
+    "empty_rate_percent": 7.14,
+    "sample_count": 252
+  },
+  "BikePoints_312": {
+    "avg_bikes": 3.2,
+    "avg_empty_docks": 16.6,
+    "avg_capacity": 19.8,
+    "avg_ratio": 0.164,
+    "empty_rate_percent": 24.6,
+    "sample_count": 252
+  },
+  "BikePoints_42": {
+    "avg_bikes": 14.3,
+    "avg_empty_docks": 13.2,
+    "avg_capacity": 27.5,
+    "avg_ratio": 0.523,
+    "empty_rate_percent": 2.38,
+    "sample_count": 252
+  },
+  "BikePoints_623": {
+    "avg_bikes": 20.7,
+    "avg_empty_docks": 1.3,
+    "avg_capacity": 22.0,
+    "avg_ratio": 0.939,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_812": {
+    "avg_bikes": 15.0,
+    "avg_empty_docks": 11.9,
+    "avg_capacity": 26.9,
+    "avg_ratio": 0.561,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_98": {
+    "avg_bikes": 11.5,
+    "avg_empty_docks": 40.4,
+    "avg_capacity": 51.8,
+    "avg_ratio": 0.221,
+    "empty_rate_percent": 5.56,
+    "sample_count": 252
+  },
+  "BikePoints_118": {
+    "avg_bikes": 9.4,
+    "avg_empty_docks": 3.6,
+    "avg_capacity": 13.0,
+    "avg_ratio": 0.725,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_353": {
+    "avg_bikes": 10.9,
+    "avg_empty_docks": 6.1,
+    "avg_capacity": 17.0,
+    "avg_ratio": 0.64,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_747": {
+    "avg_bikes": 20.9,
+    "avg_empty_docks": 2.0,
+    "avg_capacity": 22.9,
+    "avg_ratio": 0.912,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_210": {
+    "avg_bikes": 8.3,
+    "avg_empty_docks": 12.5,
+    "avg_capacity": 20.9,
+    "avg_ratio": 0.398,
+    "empty_rate_percent": 7.54,
+    "sample_count": 252
+  },
+  "BikePoints_292": {
+    "avg_bikes": 10.8,
+    "avg_empty_docks": 4.2,
+    "avg_capacity": 15.0,
+    "avg_ratio": 0.715,
+    "empty_rate_percent": 4.76,
+    "sample_count": 252
+  },
+  "BikePoints_343": {
+    "avg_bikes": 11.6,
+    "avg_empty_docks": 21.3,
+    "avg_capacity": 32.9,
+    "avg_ratio": 0.346,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_358": {
+    "avg_bikes": 8.6,
+    "avg_empty_docks": 11.3,
+    "avg_capacity": 19.9,
+    "avg_ratio": 0.43,
+    "empty_rate_percent": 9.13,
+    "sample_count": 252
+  },
+  "BikePoints_44": {
+    "avg_bikes": 7.6,
+    "avg_empty_docks": 12.4,
+    "avg_capacity": 20.0,
+    "avg_ratio": 0.381,
+    "empty_rate_percent": 21.83,
+    "sample_count": 252
+  },
+  "BikePoints_454": {
+    "avg_bikes": 14.7,
+    "avg_empty_docks": 5.3,
+    "avg_capacity": 20.0,
+    "avg_ratio": 0.734,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_535": {
+    "avg_bikes": 8.3,
+    "avg_empty_docks": 14.2,
+    "avg_capacity": 22.5,
+    "avg_ratio": 0.369,
+    "empty_rate_percent": 8.73,
+    "sample_count": 252
+  },
+  "BikePoints_703": {
+    "avg_bikes": 3.5,
+    "avg_empty_docks": 21.3,
+    "avg_capacity": 24.7,
+    "avg_ratio": 0.142,
+    "empty_rate_percent": 43.65,
+    "sample_count": 252
+  },
+  "BikePoints_36": {
+    "avg_bikes": 6.5,
+    "avg_empty_docks": 20.9,
+    "avg_capacity": 27.4,
+    "avg_ratio": 0.235,
+    "empty_rate_percent": 5.95,
+    "sample_count": 252
+  },
+  "BikePoints_391": {
+    "avg_bikes": 5.2,
+    "avg_empty_docks": 10.7,
+    "avg_capacity": 15.9,
+    "avg_ratio": 0.326,
+    "empty_rate_percent": 31.75,
+    "sample_count": 252
+  },
+  "BikePoints_482": {
+    "avg_bikes": 3.4,
+    "avg_empty_docks": 10.6,
+    "avg_capacity": 14.0,
+    "avg_ratio": 0.244,
+    "empty_rate_percent": 49.6,
+    "sample_count": 252
+  },
+  "BikePoints_158": {
+    "avg_bikes": 7.8,
+    "avg_empty_docks": 10.1,
+    "avg_capacity": 17.9,
+    "avg_ratio": 0.434,
+    "empty_rate_percent": 8.73,
+    "sample_count": 252
+  },
+  "BikePoints_423": {
+    "avg_bikes": 28.1,
+    "avg_empty_docks": 2.6,
+    "avg_capacity": 30.7,
+    "avg_ratio": 0.916,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_440": {
+    "avg_bikes": 30.5,
+    "avg_empty_docks": 2.3,
+    "avg_capacity": 32.8,
+    "avg_ratio": 0.929,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_490": {
+    "avg_bikes": 25.3,
+    "avg_empty_docks": 19.2,
+    "avg_capacity": 44.5,
+    "avg_ratio": 0.569,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_644": {
+    "avg_bikes": 29.7,
+    "avg_empty_docks": 4.3,
+    "avg_capacity": 34.0,
+    "avg_ratio": 0.875,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_647": {
+    "avg_bikes": 9.9,
+    "avg_empty_docks": 17.1,
+    "avg_capacity": 27.0,
+    "avg_ratio": 0.367,
+    "empty_rate_percent": 7.14,
+    "sample_count": 252
+  },
+  "BikePoints_19": {
+    "avg_bikes": 8.2,
+    "avg_empty_docks": 21.7,
+    "avg_capacity": 29.9,
+    "avg_ratio": 0.274,
+    "empty_rate_percent": 10.71,
+    "sample_count": 252
+  },
+  "BikePoints_496": {
+    "avg_bikes": 7.1,
+    "avg_empty_docks": 30.9,
+    "avg_capacity": 38.0,
+    "avg_ratio": 0.187,
+    "empty_rate_percent": 6.35,
+    "sample_count": 252
+  },
+  "BikePoints_698": {
+    "avg_bikes": 30.4,
+    "avg_empty_docks": 3.9,
+    "avg_capacity": 34.3,
+    "avg_ratio": 0.887,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_769": {
+    "avg_bikes": 8.8,
+    "avg_empty_docks": 12.2,
+    "avg_capacity": 21.0,
+    "avg_ratio": 0.421,
+    "empty_rate_percent": 12.3,
+    "sample_count": 252
+  },
+  "BikePoints_171": {
+    "avg_bikes": 4.7,
+    "avg_empty_docks": 9.0,
+    "avg_capacity": 13.6,
+    "avg_ratio": 0.341,
+    "empty_rate_percent": 15.87,
+    "sample_count": 252
+  },
+  "BikePoints_404": {
+    "avg_bikes": 6.2,
+    "avg_empty_docks": 5.6,
+    "avg_capacity": 11.8,
+    "avg_ratio": 0.529,
+    "empty_rate_percent": 6.75,
+    "sample_count": 252
+  },
+  "BikePoints_405": {
+    "avg_bikes": 4.6,
+    "avg_empty_docks": 10.0,
+    "avg_capacity": 14.6,
+    "avg_ratio": 0.316,
+    "empty_rate_percent": 17.46,
+    "sample_count": 252
+  },
+  "BikePoints_521": {
+    "avg_bikes": 6.9,
+    "avg_empty_docks": 12.1,
+    "avg_capacity": 19.0,
+    "avg_ratio": 0.364,
+    "empty_rate_percent": 4.37,
+    "sample_count": 252
+  },
+  "BikePoints_599": {
+    "avg_bikes": 19.3,
+    "avg_empty_docks": 7.5,
+    "avg_capacity": 26.8,
+    "avg_ratio": 0.721,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_754": {
+    "avg_bikes": 16.5,
+    "avg_empty_docks": 6.6,
+    "avg_capacity": 23.1,
+    "avg_ratio": 0.713,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_187": {
+    "avg_bikes": 6.2,
+    "avg_empty_docks": 18.7,
+    "avg_capacity": 24.9,
+    "avg_ratio": 0.247,
+    "empty_rate_percent": 20.24,
+    "sample_count": 252
+  },
+  "BikePoints_324": {
+    "avg_bikes": 9.4,
+    "avg_empty_docks": 3.9,
+    "avg_capacity": 13.3,
+    "avg_ratio": 0.706,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_47": {
+    "avg_bikes": 8.5,
+    "avg_empty_docks": 9.9,
+    "avg_capacity": 18.4,
+    "avg_ratio": 0.459,
+    "empty_rate_percent": 11.51,
+    "sample_count": 252
+  },
+  "BikePoints_544": {
+    "avg_bikes": 9.3,
+    "avg_empty_docks": 12.7,
+    "avg_capacity": 22.0,
+    "avg_ratio": 0.421,
+    "empty_rate_percent": 1.59,
+    "sample_count": 252
+  },
+  "BikePoints_32": {
+    "avg_bikes": 27.5,
+    "avg_empty_docks": 14.3,
+    "avg_capacity": 41.8,
+    "avg_ratio": 0.658,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_663": {
+    "avg_bikes": 6.6,
+    "avg_empty_docks": 17.2,
+    "avg_capacity": 23.8,
+    "avg_ratio": 0.278,
+    "empty_rate_percent": 3.57,
+    "sample_count": 252
+  },
+  "BikePoints_208": {
+    "avg_bikes": 3.0,
+    "avg_empty_docks": 17.0,
+    "avg_capacity": 20.0,
+    "avg_ratio": 0.148,
+    "empty_rate_percent": 13.49,
+    "sample_count": 252
+  },
+  "BikePoints_452": {
+    "avg_bikes": 6.4,
+    "avg_empty_docks": 17.6,
+    "avg_capacity": 24.0,
+    "avg_ratio": 0.267,
+    "empty_rate_percent": 5.16,
+    "sample_count": 252
+  },
+  "BikePoints_615": {
+    "avg_bikes": 7.4,
+    "avg_empty_docks": 16.5,
+    "avg_capacity": 24.0,
+    "avg_ratio": 0.311,
+    "empty_rate_percent": 13.89,
+    "sample_count": 252
+  },
+  "BikePoints_763": {
+    "avg_bikes": 4.6,
+    "avg_empty_docks": 40.9,
+    "avg_capacity": 45.5,
+    "avg_ratio": 0.102,
+    "empty_rate_percent": 16.67,
+    "sample_count": 252
+  },
+  "BikePoints_784": {
+    "avg_bikes": 5.2,
+    "avg_empty_docks": 26.5,
+    "avg_capacity": 31.8,
+    "avg_ratio": 0.165,
+    "empty_rate_percent": 11.9,
+    "sample_count": 252
+  },
+  "BikePoints_106": {
+    "avg_bikes": 6.3,
+    "avg_empty_docks": 14.7,
+    "avg_capacity": 21.0,
+    "avg_ratio": 0.301,
+    "empty_rate_percent": 22.62,
+    "sample_count": 252
+  },
+  "BikePoints_539": {
+    "avg_bikes": 2.3,
+    "avg_empty_docks": 19.2,
+    "avg_capacity": 21.5,
+    "avg_ratio": 0.108,
+    "empty_rate_percent": 15.48,
+    "sample_count": 252
+  },
+  "BikePoints_625": {
+    "avg_bikes": 13.1,
+    "avg_empty_docks": 14.0,
+    "avg_capacity": 27.1,
+    "avg_ratio": 0.484,
+    "empty_rate_percent": 3.57,
+    "sample_count": 252
+  },
+  "BikePoints_675": {
+    "avg_bikes": 25.0,
+    "avg_empty_docks": 5.0,
+    "avg_capacity": 30.0,
+    "avg_ratio": 0.835,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_12": {
+    "avg_bikes": 8.5,
+    "avg_empty_docks": 40.3,
+    "avg_capacity": 48.8,
+    "avg_ratio": 0.174,
+    "empty_rate_percent": 15.08,
+    "sample_count": 252
+  },
+  "BikePoints_554": {
+    "avg_bikes": 4.4,
+    "avg_empty_docks": 9.6,
+    "avg_capacity": 14.0,
+    "avg_ratio": 0.315,
+    "empty_rate_percent": 3.17,
+    "sample_count": 252
+  },
+  "BikePoints_750": {
+    "avg_bikes": 10.0,
+    "avg_empty_docks": 16.1,
+    "avg_capacity": 26.1,
+    "avg_ratio": 0.382,
+    "empty_rate_percent": 1.98,
+    "sample_count": 252
+  },
+  "BikePoints_793": {
+    "avg_bikes": 8.9,
+    "avg_empty_docks": 18.9,
+    "avg_capacity": 27.8,
+    "avg_ratio": 0.321,
+    "empty_rate_percent": 6.75,
+    "sample_count": 252
+  },
+  "BikePoints_131": {
+    "avg_bikes": 6.5,
+    "avg_empty_docks": 8.6,
+    "avg_capacity": 15.2,
+    "avg_ratio": 0.431,
+    "empty_rate_percent": 7.54,
+    "sample_count": 252
+  },
+  "BikePoints_169": {
+    "avg_bikes": 8.5,
+    "avg_empty_docks": 8.7,
+    "avg_capacity": 17.1,
+    "avg_ratio": 0.491,
+    "empty_rate_percent": 7.94,
+    "sample_count": 252
+  },
+  "BikePoints_419": {
+    "avg_bikes": 5.8,
+    "avg_empty_docks": 9.1,
+    "avg_capacity": 14.9,
+    "avg_ratio": 0.389,
+    "empty_rate_percent": 9.92,
+    "sample_count": 252
+  },
+  "BikePoints_445": {
+    "avg_bikes": 4.4,
+    "avg_empty_docks": 21.8,
+    "avg_capacity": 26.2,
+    "avg_ratio": 0.168,
+    "empty_rate_percent": 11.9,
+    "sample_count": 252
+  },
+  "BikePoints_460": {
+    "avg_bikes": 20.4,
+    "avg_empty_docks": 12.6,
+    "avg_capacity": 33.0,
+    "avg_ratio": 0.62,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_112": {
+    "avg_bikes": 3.9,
+    "avg_empty_docks": 16.9,
+    "avg_capacity": 20.9,
+    "avg_ratio": 0.188,
+    "empty_rate_percent": 34.52,
+    "sample_count": 252
+  },
+  "BikePoints_334": {
+    "avg_bikes": 7.5,
+    "avg_empty_docks": 2.2,
+    "avg_capacity": 9.7,
+    "avg_ratio": 0.763,
+    "empty_rate_percent": 6.35,
+    "sample_count": 252
+  },
+  "BikePoints_840": {
+    "avg_bikes": 14.7,
+    "avg_empty_docks": 7.3,
+    "avg_capacity": 22.0,
+    "avg_ratio": 0.667,
+    "empty_rate_percent": 1.98,
+    "sample_count": 252
+  },
+  "BikePoints_394": {
+    "avg_bikes": 4.2,
+    "avg_empty_docks": 13.8,
+    "avg_capacity": 18.0,
+    "avg_ratio": 0.234,
+    "empty_rate_percent": 11.9,
+    "sample_count": 252
+  },
+  "BikePoints_72": {
+    "avg_bikes": 6.1,
+    "avg_empty_docks": 8.9,
+    "avg_capacity": 15.0,
+    "avg_ratio": 0.404,
+    "empty_rate_percent": 3.57,
+    "sample_count": 252
+  },
+  "BikePoints_833": {
+    "avg_bikes": 35.0,
+    "avg_empty_docks": 6.2,
+    "avg_capacity": 41.2,
+    "avg_ratio": 0.848,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_203": {
+    "avg_bikes": 5.2,
+    "avg_empty_docks": 9.7,
+    "avg_capacity": 14.9,
+    "avg_ratio": 0.345,
+    "empty_rate_percent": 13.1,
+    "sample_count": 252
+  },
+  "BikePoints_308": {
+    "avg_bikes": 15.6,
+    "avg_empty_docks": 3.9,
+    "avg_capacity": 19.5,
+    "avg_ratio": 0.801,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_549": {
+    "avg_bikes": 40.2,
+    "avg_empty_docks": 3.6,
+    "avg_capacity": 43.9,
+    "avg_ratio": 0.917,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_5": {
+    "avg_bikes": 18.4,
+    "avg_empty_docks": 7.6,
+    "avg_capacity": 26.1,
+    "avg_ratio": 0.711,
+    "empty_rate_percent": 2.78,
+    "sample_count": 252
+  },
+  "BikePoints_256": {
+    "avg_bikes": 5.0,
+    "avg_empty_docks": 10.0,
+    "avg_capacity": 15.0,
+    "avg_ratio": 0.335,
+    "empty_rate_percent": 21.03,
+    "sample_count": 252
+  },
+  "BikePoints_288": {
+    "avg_bikes": 31.1,
+    "avg_empty_docks": 2.9,
+    "avg_capacity": 34.0,
+    "avg_ratio": 0.916,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_408": {
+    "avg_bikes": 10.3,
+    "avg_empty_docks": 13.7,
+    "avg_capacity": 24.0,
+    "avg_ratio": 0.43,
+    "empty_rate_percent": 3.97,
+    "sample_count": 252
+  },
+  "BikePoints_428": {
+    "avg_bikes": 7.0,
+    "avg_empty_docks": 12.7,
+    "avg_capacity": 19.7,
+    "avg_ratio": 0.359,
+    "empty_rate_percent": 29.76,
+    "sample_count": 252
+  },
+  "BikePoints_674": {
+    "avg_bikes": 21.9,
+    "avg_empty_docks": 18.1,
+    "avg_capacity": 40.0,
+    "avg_ratio": 0.546,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_783": {
+    "avg_bikes": 17.0,
+    "avg_empty_docks": 8.3,
+    "avg_capacity": 25.3,
+    "avg_ratio": 0.671,
+    "empty_rate_percent": 0.79,
+    "sample_count": 252
+  },
+  "BikePoints_136": {
+    "avg_bikes": 10.8,
+    "avg_empty_docks": 20.8,
+    "avg_capacity": 31.6,
+    "avg_ratio": 0.34,
+    "empty_rate_percent": 17.06,
+    "sample_count": 252
+  },
+  "BikePoints_218": {
+    "avg_bikes": 12.0,
+    "avg_empty_docks": 7.5,
+    "avg_capacity": 19.5,
+    "avg_ratio": 0.622,
+    "empty_rate_percent": 0.79,
+    "sample_count": 252
+  },
+  "BikePoints_355": {
+    "avg_bikes": 16.4,
+    "avg_empty_docks": 4.6,
+    "avg_capacity": 21.0,
+    "avg_ratio": 0.783,
+    "empty_rate_percent": 1.59,
+    "sample_count": 252
+  },
+  "BikePoints_58": {
+    "avg_bikes": 10.5,
+    "avg_empty_docks": 9.5,
+    "avg_capacity": 20.0,
+    "avg_ratio": 0.527,
+    "empty_rate_percent": 0.4,
+    "sample_count": 252
+  },
+  "BikePoints_689": {
+    "avg_bikes": 25.6,
+    "avg_empty_docks": 4.4,
+    "avg_capacity": 30.0,
+    "avg_ratio": 0.854,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_253": {
+    "avg_bikes": 16.5,
+    "avg_empty_docks": 13.3,
+    "avg_capacity": 29.8,
+    "avg_ratio": 0.556,
+    "empty_rate_percent": 5.95,
+    "sample_count": 252
+  },
+  "BikePoints_260": {
+    "avg_bikes": 8.0,
+    "avg_empty_docks": 10.0,
+    "avg_capacity": 18.0,
+    "avg_ratio": 0.444,
+    "empty_rate_percent": 10.71,
+    "sample_count": 252
+  },
+  "BikePoints_284": {
+    "avg_bikes": 17.4,
+    "avg_empty_docks": 2.0,
+    "avg_capacity": 19.5,
+    "avg_ratio": 0.895,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_362": {
+    "avg_bikes": 16.3,
+    "avg_empty_docks": 39.1,
+    "avg_capacity": 55.4,
+    "avg_ratio": 0.295,
+    "empty_rate_percent": 1.19,
+    "sample_count": 252
+  },
+  "BikePoints_771": {
+    "avg_bikes": 6.0,
+    "avg_empty_docks": 14.6,
+    "avg_capacity": 20.6,
+    "avg_ratio": 0.291,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_165": {
+    "avg_bikes": 5.1,
+    "avg_empty_docks": 9.7,
+    "avg_capacity": 14.8,
+    "avg_ratio": 0.339,
+    "empty_rate_percent": 21.03,
+    "sample_count": 252
+  },
+  "BikePoints_275": {
+    "avg_bikes": 4.2,
+    "avg_empty_docks": 14.8,
+    "avg_capacity": 19.0,
+    "avg_ratio": 0.22,
+    "empty_rate_percent": 25.79,
+    "sample_count": 252
+  },
+  "BikePoints_283": {
+    "avg_bikes": 7.4,
+    "avg_empty_docks": 8.2,
+    "avg_capacity": 15.6,
+    "avg_ratio": 0.473,
+    "empty_rate_percent": 18.25,
+    "sample_count": 252
+  },
+  "BikePoints_560": {
+    "avg_bikes": 3.6,
+    "avg_empty_docks": 17.4,
+    "avg_capacity": 21.0,
+    "avg_ratio": 0.17,
+    "empty_rate_percent": 21.83,
+    "sample_count": 252
+  },
+  "BikePoints_168": {
+    "avg_bikes": 7.2,
+    "avg_empty_docks": 11.0,
+    "avg_capacity": 18.2,
+    "avg_ratio": 0.396,
+    "empty_rate_percent": 17.06,
+    "sample_count": 252
+  },
+  "BikePoints_380": {
+    "avg_bikes": 4.9,
+    "avg_empty_docks": 15.8,
+    "avg_capacity": 20.8,
+    "avg_ratio": 0.236,
+    "empty_rate_percent": 16.67,
+    "sample_count": 252
+  },
+  "BikePoints_486": {
+    "avg_bikes": 6.6,
+    "avg_empty_docks": 28.4,
+    "avg_capacity": 35.0,
+    "avg_ratio": 0.188,
+    "empty_rate_percent": 8.33,
+    "sample_count": 252
+  },
+  "BikePoints_506": {
+    "avg_bikes": 11.4,
+    "avg_empty_docks": 11.6,
+    "avg_capacity": 23.0,
+    "avg_ratio": 0.494,
+    "empty_rate_percent": 4.37,
+    "sample_count": 252
+  },
+  "BikePoints_593": {
+    "avg_bikes": 15.3,
+    "avg_empty_docks": 5.7,
+    "avg_capacity": 21.0,
+    "avg_ratio": 0.73,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_609": {
+    "avg_bikes": 9.1,
+    "avg_empty_docks": 9.4,
+    "avg_capacity": 18.5,
+    "avg_ratio": 0.487,
+    "empty_rate_percent": 9.92,
+    "sample_count": 252
+  },
+  "BikePoints_673": {
+    "avg_bikes": 31.1,
+    "avg_empty_docks": 4.8,
+    "avg_capacity": 35.9,
+    "avg_ratio": 0.866,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_709": {
+    "avg_bikes": 22.0,
+    "avg_empty_docks": 1.0,
+    "avg_capacity": 23.0,
+    "avg_ratio": 0.956,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_818": {
+    "avg_bikes": 19.2,
+    "avg_empty_docks": 5.9,
+    "avg_capacity": 25.1,
+    "avg_ratio": 0.762,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_10": {
+    "avg_bikes": 10.4,
+    "avg_empty_docks": 7.3,
+    "avg_capacity": 17.7,
+    "avg_ratio": 0.593,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_230": {
+    "avg_bikes": 25.7,
+    "avg_empty_docks": 4.9,
+    "avg_capacity": 30.6,
+    "avg_ratio": 0.841,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_351": {
+    "avg_bikes": 13.3,
+    "avg_empty_docks": 13.4,
+    "avg_capacity": 26.7,
+    "avg_ratio": 0.493,
+    "empty_rate_percent": 5.56,
+    "sample_count": 252
+  },
+  "BikePoints_805": {
+    "avg_bikes": 15.8,
+    "avg_empty_docks": 2.2,
+    "avg_capacity": 18.0,
+    "avg_ratio": 0.877,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_207": {
+    "avg_bikes": 11.7,
+    "avg_empty_docks": 6.3,
+    "avg_capacity": 18.0,
+    "avg_ratio": 0.653,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_274": {
+    "avg_bikes": 7.1,
+    "avg_empty_docks": 28.4,
+    "avg_capacity": 35.5,
+    "avg_ratio": 0.201,
+    "empty_rate_percent": 8.33,
+    "sample_count": 252
+  },
+  "BikePoints_636": {
+    "avg_bikes": 10.1,
+    "avg_empty_docks": 17.9,
+    "avg_capacity": 28.0,
+    "avg_ratio": 0.361,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_828": {
+    "avg_bikes": 25.0,
+    "avg_empty_docks": 6.5,
+    "avg_capacity": 31.5,
+    "avg_ratio": 0.793,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_104": {
+    "avg_bikes": 12.4,
+    "avg_empty_docks": 20.3,
+    "avg_capacity": 32.8,
+    "avg_ratio": 0.381,
+    "empty_rate_percent": 4.37,
+    "sample_count": 252
+  },
+  "BikePoints_258": {
+    "avg_bikes": 3.7,
+    "avg_empty_docks": 19.0,
+    "avg_capacity": 22.7,
+    "avg_ratio": 0.163,
+    "empty_rate_percent": 53.17,
+    "sample_count": 252
+  },
+  "BikePoints_350": {
+    "avg_bikes": 14.5,
+    "avg_empty_docks": 4.5,
+    "avg_capacity": 19.0,
+    "avg_ratio": 0.768,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_75": {
+    "avg_bikes": 3.4,
+    "avg_empty_docks": 15.6,
+    "avg_capacity": 19.0,
+    "avg_ratio": 0.179,
+    "empty_rate_percent": 11.9,
+    "sample_count": 252
+  },
+  "BikePoints_817": {
+    "avg_bikes": 6.2,
+    "avg_empty_docks": 19.6,
+    "avg_capacity": 25.8,
+    "avg_ratio": 0.241,
+    "empty_rate_percent": 5.56,
+    "sample_count": 252
+  },
+  "BikePoints_321": {
+    "avg_bikes": 16.8,
+    "avg_empty_docks": 7.1,
+    "avg_capacity": 23.9,
+    "avg_ratio": 0.705,
+    "empty_rate_percent": 1.59,
+    "sample_count": 252
+  },
+  "BikePoints_520": {
+    "avg_bikes": 5.7,
+    "avg_empty_docks": 15.3,
+    "avg_capacity": 21.0,
+    "avg_ratio": 0.27,
+    "empty_rate_percent": 18.25,
+    "sample_count": 252
+  },
+  "BikePoints_679": {
+    "avg_bikes": 17.7,
+    "avg_empty_docks": 8.3,
+    "avg_capacity": 26.0,
+    "avg_ratio": 0.68,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_811": {
+    "avg_bikes": 23.7,
+    "avg_empty_docks": 10.5,
+    "avg_capacity": 34.2,
+    "avg_ratio": 0.695,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_124": {
+    "avg_bikes": 14.3,
+    "avg_empty_docks": 5.2,
+    "avg_capacity": 19.5,
+    "avg_ratio": 0.733,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_427": {
+    "avg_bikes": 7.5,
+    "avg_empty_docks": 34.8,
+    "avg_capacity": 42.3,
+    "avg_ratio": 0.18,
+    "empty_rate_percent": 27.78,
+    "sample_count": 252
+  },
+  "BikePoints_569": {
+    "avg_bikes": 7.8,
+    "avg_empty_docks": 22.1,
+    "avg_capacity": 29.9,
+    "avg_ratio": 0.262,
+    "empty_rate_percent": 3.57,
+    "sample_count": 252
+  },
+  "BikePoints_303": {
+    "avg_bikes": 7.2,
+    "avg_empty_docks": 19.8,
+    "avg_capacity": 27.0,
+    "avg_ratio": 0.27,
+    "empty_rate_percent": 5.95,
+    "sample_count": 252
+  },
+  "BikePoints_347": {
+    "avg_bikes": 9.0,
+    "avg_empty_docks": 8.0,
+    "avg_capacity": 17.0,
+    "avg_ratio": 0.531,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_377": {
+    "avg_bikes": 10.2,
+    "avg_empty_docks": 4.4,
+    "avg_capacity": 14.7,
+    "avg_ratio": 0.696,
+    "empty_rate_percent": 4.76,
+    "sample_count": 252
+  },
+  "BikePoints_402": {
+    "avg_bikes": 8.0,
+    "avg_empty_docks": 7.0,
+    "avg_capacity": 15.0,
+    "avg_ratio": 0.532,
+    "empty_rate_percent": 9.52,
+    "sample_count": 252
+  },
+  "BikePoints_792": {
+    "avg_bikes": 30.7,
+    "avg_empty_docks": 11.3,
+    "avg_capacity": 42.0,
+    "avg_ratio": 0.731,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_223": {
+    "avg_bikes": 12.2,
+    "avg_empty_docks": 11.3,
+    "avg_capacity": 23.5,
+    "avg_ratio": 0.521,
+    "empty_rate_percent": 0.4,
+    "sample_count": 252
+  },
+  "BikePoints_401": {
+    "avg_bikes": 12.5,
+    "avg_empty_docks": 10.4,
+    "avg_capacity": 22.9,
+    "avg_ratio": 0.54,
+    "empty_rate_percent": 2.38,
+    "sample_count": 252
+  },
+  "BikePoints_631": {
+    "avg_bikes": 8.8,
+    "avg_empty_docks": 18.0,
+    "avg_capacity": 26.8,
+    "avg_ratio": 0.329,
+    "empty_rate_percent": 1.59,
+    "sample_count": 252
+  },
+  "BikePoints_821": {
+    "avg_bikes": 5.6,
+    "avg_empty_docks": 19.9,
+    "avg_capacity": 25.5,
+    "avg_ratio": 0.218,
+    "empty_rate_percent": 21.03,
+    "sample_count": 252
+  },
+  "BikePoints_550": {
+    "avg_bikes": 2.1,
+    "avg_empty_docks": 19.9,
+    "avg_capacity": 22.1,
+    "avg_ratio": 0.097,
+    "empty_rate_percent": 36.11,
+    "sample_count": 252
+  },
+  "BikePoints_682": {
+    "avg_bikes": 36.9,
+    "avg_empty_docks": 8.9,
+    "avg_capacity": 45.8,
+    "avg_ratio": 0.805,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_686": {
+    "avg_bikes": 18.0,
+    "avg_empty_docks": 7.9,
+    "avg_capacity": 25.9,
+    "avg_ratio": 0.694,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_768": {
+    "avg_bikes": 27.6,
+    "avg_empty_docks": 8.6,
+    "avg_capacity": 36.3,
+    "avg_ratio": 0.762,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_836": {
+    "avg_bikes": 3.5,
+    "avg_empty_docks": 20.5,
+    "avg_capacity": 24.0,
+    "avg_ratio": 0.148,
+    "empty_rate_percent": 7.14,
+    "sample_count": 252
+  },
+  "BikePoints_113": {
+    "avg_bikes": 1.8,
+    "avg_empty_docks": 16.9,
+    "avg_capacity": 18.7,
+    "avg_ratio": 0.098,
+    "empty_rate_percent": 32.94,
+    "sample_count": 252
+  },
+  "BikePoints_128": {
+    "avg_bikes": 2.6,
+    "avg_empty_docks": 19.3,
+    "avg_capacity": 21.9,
+    "avg_ratio": 0.117,
+    "empty_rate_percent": 14.68,
+    "sample_count": 252
+  },
+  "BikePoints_192": {
+    "avg_bikes": 8.3,
+    "avg_empty_docks": 7.5,
+    "avg_capacity": 15.9,
+    "avg_ratio": 0.521,
+    "empty_rate_percent": 16.67,
+    "sample_count": 252
+  },
+  "BikePoints_247": {
+    "avg_bikes": 18.7,
+    "avg_empty_docks": 30.4,
+    "avg_capacity": 49.1,
+    "avg_ratio": 0.381,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_323": {
+    "avg_bikes": 5.1,
+    "avg_empty_docks": 18.9,
+    "avg_capacity": 24.0,
+    "avg_ratio": 0.213,
+    "empty_rate_percent": 25.0,
+    "sample_count": 252
+  },
+  "BikePoints_399": {
+    "avg_bikes": 11.0,
+    "avg_empty_docks": 11.6,
+    "avg_capacity": 22.6,
+    "avg_ratio": 0.487,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_420": {
+    "avg_bikes": 22.7,
+    "avg_empty_docks": 14.3,
+    "avg_capacity": 37.0,
+    "avg_ratio": 0.615,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_598": {
+    "avg_bikes": 35.2,
+    "avg_empty_docks": 2.4,
+    "avg_capacity": 37.7,
+    "avg_ratio": 0.935,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_290": {
+    "avg_bikes": 4.1,
+    "avg_empty_docks": 15.2,
+    "avg_capacity": 19.3,
+    "avg_ratio": 0.215,
+    "empty_rate_percent": 8.33,
+    "sample_count": 252
+  },
+  "BikePoints_479": {
+    "avg_bikes": 5.2,
+    "avg_empty_docks": 13.6,
+    "avg_capacity": 18.8,
+    "avg_ratio": 0.28,
+    "empty_rate_percent": 13.95,
+    "sample_count": 215
+  },
+  "BikePoints_522": {
+    "avg_bikes": 5.3,
+    "avg_empty_docks": 30.7,
+    "avg_capacity": 36.0,
+    "avg_ratio": 0.147,
+    "empty_rate_percent": 19.05,
+    "sample_count": 252
+  },
+  "BikePoints_664": {
+    "avg_bikes": 8.6,
+    "avg_empty_docks": 13.9,
+    "avg_capacity": 22.4,
+    "avg_ratio": 0.378,
+    "empty_rate_percent": 10.32,
+    "sample_count": 252
+  },
+  "BikePoints_738": {
+    "avg_bikes": 7.2,
+    "avg_empty_docks": 29.8,
+    "avg_capacity": 37.0,
+    "avg_ratio": 0.195,
+    "empty_rate_percent": 4.76,
+    "sample_count": 252
+  },
+  "BikePoints_798": {
+    "avg_bikes": 20.1,
+    "avg_empty_docks": 5.2,
+    "avg_capacity": 25.2,
+    "avg_ratio": 0.793,
+    "empty_rate_percent": 4.37,
+    "sample_count": 252
+  },
+  "BikePoints_820": {
+    "avg_bikes": 18.3,
+    "avg_empty_docks": 5.7,
+    "avg_capacity": 24.0,
+    "avg_ratio": 0.764,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_89": {
+    "avg_bikes": 6.8,
+    "avg_empty_docks": 11.4,
+    "avg_capacity": 18.2,
+    "avg_ratio": 0.372,
+    "empty_rate_percent": 8.33,
+    "sample_count": 252
+  },
+  "BikePoints_221": {
+    "avg_bikes": 12.5,
+    "avg_empty_docks": 2.6,
+    "avg_capacity": 15.0,
+    "avg_ratio": 0.826,
+    "empty_rate_percent": 0.79,
+    "sample_count": 252
+  },
+  "BikePoints_447": {
+    "avg_bikes": 35.6,
+    "avg_empty_docks": 17.4,
+    "avg_capacity": 53.0,
+    "avg_ratio": 0.671,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_683": {
+    "avg_bikes": 20.3,
+    "avg_empty_docks": 7.7,
+    "avg_capacity": 28.0,
+    "avg_ratio": 0.724,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_77": {
+    "avg_bikes": 9.3,
+    "avg_empty_docks": 16.5,
+    "avg_capacity": 25.7,
+    "avg_ratio": 0.365,
+    "empty_rate_percent": 6.75,
+    "sample_count": 252
+  },
+  "BikePoints_804": {
+    "avg_bikes": 15.1,
+    "avg_empty_docks": 11.4,
+    "avg_capacity": 26.5,
+    "avg_ratio": 0.57,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_245": {
+    "avg_bikes": 10.9,
+    "avg_empty_docks": 17.9,
+    "avg_capacity": 28.8,
+    "avg_ratio": 0.378,
+    "empty_rate_percent": 5.56,
+    "sample_count": 252
+  },
+  "BikePoints_595": {
+    "avg_bikes": 15.4,
+    "avg_empty_docks": 6.5,
+    "avg_capacity": 21.9,
+    "avg_ratio": 0.701,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_194": {
+    "avg_bikes": 32.4,
+    "avg_empty_docks": 21.0,
+    "avg_capacity": 53.4,
+    "avg_ratio": 0.611,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_311": {
+    "avg_bikes": 6.7,
+    "avg_empty_docks": 17.3,
+    "avg_capacity": 24.0,
+    "avg_ratio": 0.28,
+    "empty_rate_percent": 1.98,
+    "sample_count": 252
+  },
+  "BikePoints_38": {
+    "avg_bikes": 3.9,
+    "avg_empty_docks": 12.2,
+    "avg_capacity": 16.1,
+    "avg_ratio": 0.244,
+    "empty_rate_percent": 9.52,
+    "sample_count": 252
+  },
+  "BikePoints_80": {
+    "avg_bikes": 30.7,
+    "avg_empty_docks": 12.8,
+    "avg_capacity": 43.5,
+    "avg_ratio": 0.706,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_83": {
+    "avg_bikes": 9.7,
+    "avg_empty_docks": 11.2,
+    "avg_capacity": 20.9,
+    "avg_ratio": 0.462,
+    "empty_rate_percent": 17.06,
+    "sample_count": 252
+  },
+  "BikePoints_143": {
+    "avg_bikes": 16.6,
+    "avg_empty_docks": 7.4,
+    "avg_capacity": 24.0,
+    "avg_ratio": 0.693,
+    "empty_rate_percent": 0.4,
+    "sample_count": 252
+  },
+  "BikePoints_146": {
+    "avg_bikes": 20.9,
+    "avg_empty_docks": 13.3,
+    "avg_capacity": 34.1,
+    "avg_ratio": 0.611,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_251": {
+    "avg_bikes": 12.2,
+    "avg_empty_docks": 20.6,
+    "avg_capacity": 32.8,
+    "avg_ratio": 0.372,
+    "empty_rate_percent": 6.35,
+    "sample_count": 252
+  },
+  "BikePoints_315": {
+    "avg_bikes": 4.6,
+    "avg_empty_docks": 11.4,
+    "avg_capacity": 16.0,
+    "avg_ratio": 0.29,
+    "empty_rate_percent": 10.32,
+    "sample_count": 252
+  },
+  "BikePoints_376": {
+    "avg_bikes": 7.6,
+    "avg_empty_docks": 14.6,
+    "avg_capacity": 22.2,
+    "avg_ratio": 0.343,
+    "empty_rate_percent": 8.33,
+    "sample_count": 252
+  },
+  "BikePoints_606": {
+    "avg_bikes": 2.7,
+    "avg_empty_docks": 22.9,
+    "avg_capacity": 25.6,
+    "avg_ratio": 0.103,
+    "empty_rate_percent": 25.0,
+    "sample_count": 252
+  },
+  "BikePoints_330": {
+    "avg_bikes": 12.2,
+    "avg_empty_docks": 21.8,
+    "avg_capacity": 34.0,
+    "avg_ratio": 0.36,
+    "empty_rate_percent": 9.52,
+    "sample_count": 252
+  },
+  "BikePoints_749": {
+    "avg_bikes": 21.5,
+    "avg_empty_docks": 15.0,
+    "avg_capacity": 36.5,
+    "avg_ratio": 0.59,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_357": {
+    "avg_bikes": 9.1,
+    "avg_empty_docks": 19.9,
+    "avg_capacity": 29.0,
+    "avg_ratio": 0.313,
+    "empty_rate_percent": 8.33,
+    "sample_count": 252
+  },
+  "BikePoints_367": {
+    "avg_bikes": 5.1,
+    "avg_empty_docks": 10.2,
+    "avg_capacity": 15.3,
+    "avg_ratio": 0.342,
+    "empty_rate_percent": 24.6,
+    "sample_count": 252
+  },
+  "BikePoints_459": {
+    "avg_bikes": 6.2,
+    "avg_empty_docks": 10.8,
+    "avg_capacity": 17.0,
+    "avg_ratio": 0.367,
+    "empty_rate_percent": 2.78,
+    "sample_count": 252
+  },
+  "BikePoints_551": {
+    "avg_bikes": 23.6,
+    "avg_empty_docks": 14.4,
+    "avg_capacity": 38.0,
+    "avg_ratio": 0.622,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_237": {
+    "avg_bikes": 15.2,
+    "avg_empty_docks": 14.6,
+    "avg_capacity": 29.8,
+    "avg_ratio": 0.512,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_410": {
+    "avg_bikes": 19.5,
+    "avg_empty_docks": 39.1,
+    "avg_capacity": 58.6,
+    "avg_ratio": 0.328,
+    "empty_rate_percent": 1.19,
+    "sample_count": 252
+  },
+  "BikePoints_173": {
+    "avg_bikes": 10.7,
+    "avg_empty_docks": 4.2,
+    "avg_capacity": 14.8,
+    "avg_ratio": 0.72,
+    "empty_rate_percent": 7.54,
+    "sample_count": 252
+  },
+  "BikePoints_41": {
+    "avg_bikes": 7.0,
+    "avg_empty_docks": 17.0,
+    "avg_capacity": 24.0,
+    "avg_ratio": 0.292,
+    "empty_rate_percent": 13.49,
+    "sample_count": 252
+  },
+  "BikePoints_578": {
+    "avg_bikes": 6.0,
+    "avg_empty_docks": 26.0,
+    "avg_capacity": 32.0,
+    "avg_ratio": 0.188,
+    "empty_rate_percent": 13.89,
+    "sample_count": 252
+  },
+  "BikePoints_62": {
+    "avg_bikes": 16.8,
+    "avg_empty_docks": 6.7,
+    "avg_capacity": 23.5,
+    "avg_ratio": 0.718,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_306": {
+    "avg_bikes": 5.2,
+    "avg_empty_docks": 10.8,
+    "avg_capacity": 16.0,
+    "avg_ratio": 0.324,
+    "empty_rate_percent": 12.7,
+    "sample_count": 252
+  },
+  "BikePoints_364": {
+    "avg_bikes": 12.6,
+    "avg_empty_docks": 18.4,
+    "avg_capacity": 31.0,
+    "avg_ratio": 0.407,
+    "empty_rate_percent": 9.52,
+    "sample_count": 252
+  },
+  "BikePoints_389": {
+    "avg_bikes": 11.0,
+    "avg_empty_docks": 7.0,
+    "avg_capacity": 18.0,
+    "avg_ratio": 0.613,
+    "empty_rate_percent": 0.4,
+    "sample_count": 252
+  },
+  "BikePoints_581": {
+    "avg_bikes": 7.6,
+    "avg_empty_docks": 10.4,
+    "avg_capacity": 18.0,
+    "avg_ratio": 0.424,
+    "empty_rate_percent": 1.98,
+    "sample_count": 252
+  },
+  "BikePoints_589": {
+    "avg_bikes": 8.7,
+    "avg_empty_docks": 8.3,
+    "avg_capacity": 17.0,
+    "avg_ratio": 0.514,
+    "empty_rate_percent": 0.4,
+    "sample_count": 252
+  },
+  "BikePoints_141": {
+    "avg_bikes": 10.0,
+    "avg_empty_docks": 18.0,
+    "avg_capacity": 28.0,
+    "avg_ratio": 0.357,
+    "empty_rate_percent": 6.35,
+    "sample_count": 252
+  },
+  "BikePoints_186": {
+    "avg_bikes": 4.8,
+    "avg_empty_docks": 10.8,
+    "avg_capacity": 15.6,
+    "avg_ratio": 0.318,
+    "empty_rate_percent": 17.06,
+    "sample_count": 252
+  },
+  "BikePoints_548": {
+    "avg_bikes": 23.3,
+    "avg_empty_docks": 2.7,
+    "avg_capacity": 26.0,
+    "avg_ratio": 0.898,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_639": {
+    "avg_bikes": 14.9,
+    "avg_empty_docks": 10.6,
+    "avg_capacity": 25.5,
+    "avg_ratio": 0.585,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_14": {
+    "avg_bikes": 32.1,
+    "avg_empty_docks": 14.2,
+    "avg_capacity": 46.2,
+    "avg_ratio": 0.692,
+    "empty_rate_percent": 2.38,
+    "sample_count": 252
+  },
+  "BikePoints_145": {
+    "avg_bikes": 2.8,
+    "avg_empty_docks": 21.1,
+    "avg_capacity": 23.9,
+    "avg_ratio": 0.116,
+    "empty_rate_percent": 26.59,
+    "sample_count": 252
+  },
+  "BikePoints_191": {
+    "avg_bikes": 15.7,
+    "avg_empty_docks": 16.0,
+    "avg_capacity": 31.7,
+    "avg_ratio": 0.514,
+    "empty_rate_percent": 5.95,
+    "sample_count": 252
+  },
+  "BikePoints_96": {
+    "avg_bikes": 6.8,
+    "avg_empty_docks": 18.7,
+    "avg_capacity": 25.6,
+    "avg_ratio": 0.268,
+    "empty_rate_percent": 10.32,
+    "sample_count": 252
+  },
+  "BikePoints_132": {
+    "avg_bikes": 18.2,
+    "avg_empty_docks": 19.3,
+    "avg_capacity": 37.4,
+    "avg_ratio": 0.486,
+    "empty_rate_percent": 0.4,
+    "sample_count": 252
+  },
+  "BikePoints_149": {
+    "avg_bikes": 10.6,
+    "avg_empty_docks": 6.0,
+    "avg_capacity": 16.6,
+    "avg_ratio": 0.65,
+    "empty_rate_percent": 2.78,
+    "sample_count": 252
+  },
+  "BikePoints_228": {
+    "avg_bikes": 17.7,
+    "avg_empty_docks": 20.2,
+    "avg_capacity": 37.9,
+    "avg_ratio": 0.46,
+    "empty_rate_percent": 7.14,
+    "sample_count": 252
+  },
+  "BikePoints_300": {
+    "avg_bikes": 2.6,
+    "avg_empty_docks": 12.1,
+    "avg_capacity": 14.7,
+    "avg_ratio": 0.177,
+    "empty_rate_percent": 41.27,
+    "sample_count": 252
+  },
+  "BikePoints_368": {
+    "avg_bikes": 14.4,
+    "avg_empty_docks": 10.2,
+    "avg_capacity": 24.6,
+    "avg_ratio": 0.58,
+    "empty_rate_percent": 0.4,
+    "sample_count": 252
+  },
+  "BikePoints_471": {
+    "avg_bikes": 9.9,
+    "avg_empty_docks": 7.1,
+    "avg_capacity": 17.0,
+    "avg_ratio": 0.584,
+    "empty_rate_percent": 0.4,
+    "sample_count": 252
+  },
+  "BikePoints_489": {
+    "avg_bikes": 18.8,
+    "avg_empty_docks": 13.3,
+    "avg_capacity": 32.1,
+    "avg_ratio": 0.587,
+    "empty_rate_percent": 1.98,
+    "sample_count": 252
+  },
+  "BikePoints_685": {
+    "avg_bikes": 8.5,
+    "avg_empty_docks": 20.0,
+    "avg_capacity": 28.5,
+    "avg_ratio": 0.298,
+    "empty_rate_percent": 6.75,
+    "sample_count": 252
+  },
+  "BikePoints_719": {
+    "avg_bikes": 15.6,
+    "avg_empty_docks": 17.2,
+    "avg_capacity": 32.8,
+    "avg_ratio": 0.476,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_115": {
+    "avg_bikes": 8.1,
+    "avg_empty_docks": 25.1,
+    "avg_capacity": 33.2,
+    "avg_ratio": 0.243,
+    "empty_rate_percent": 8.33,
+    "sample_count": 252
+  },
+  "BikePoints_451": {
+    "avg_bikes": 3.6,
+    "avg_empty_docks": 12.4,
+    "avg_capacity": 16.0,
+    "avg_ratio": 0.222,
+    "empty_rate_percent": 16.27,
+    "sample_count": 252
+  },
+  "BikePoints_87": {
+    "avg_bikes": 3.4,
+    "avg_empty_docks": 11.8,
+    "avg_capacity": 15.2,
+    "avg_ratio": 0.221,
+    "empty_rate_percent": 26.19,
+    "sample_count": 252
+  },
+  "BikePoints_142": {
+    "avg_bikes": 10.9,
+    "avg_empty_docks": 12.1,
+    "avg_capacity": 23.0,
+    "avg_ratio": 0.474,
+    "empty_rate_percent": 2.78,
+    "sample_count": 252
+  },
+  "BikePoints_23": {
+    "avg_bikes": 3.2,
+    "avg_empty_docks": 11.8,
+    "avg_capacity": 14.9,
+    "avg_ratio": 0.217,
+    "empty_rate_percent": 26.98,
+    "sample_count": 252
+  },
+  "BikePoints_819": {
+    "avg_bikes": 21.9,
+    "avg_empty_docks": 15.1,
+    "avg_capacity": 37.0,
+    "avg_ratio": 0.594,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_160": {
+    "avg_bikes": 11.1,
+    "avg_empty_docks": 8.9,
+    "avg_capacity": 20.0,
+    "avg_ratio": 0.554,
+    "empty_rate_percent": 6.75,
+    "sample_count": 252
+  },
+  "BikePoints_235": {
+    "avg_bikes": 30.0,
+    "avg_empty_docks": 6.0,
+    "avg_capacity": 36.0,
+    "avg_ratio": 0.833,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_249": {
+    "avg_bikes": 27.6,
+    "avg_empty_docks": 14.0,
+    "avg_capacity": 41.7,
+    "avg_ratio": 0.663,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_39": {
+    "avg_bikes": 12.9,
+    "avg_empty_docks": 26.2,
+    "avg_capacity": 39.1,
+    "avg_ratio": 0.33,
+    "empty_rate_percent": 3.97,
+    "sample_count": 252
+  },
+  "BikePoints_552": {
+    "avg_bikes": 10.7,
+    "avg_empty_docks": 16.3,
+    "avg_capacity": 27.0,
+    "avg_ratio": 0.395,
+    "empty_rate_percent": 7.94,
+    "sample_count": 252
+  },
+  "BikePoints_620": {
+    "avg_bikes": 11.8,
+    "avg_empty_docks": 15.2,
+    "avg_capacity": 27.0,
+    "avg_ratio": 0.436,
+    "empty_rate_percent": 4.76,
+    "sample_count": 252
+  },
+  "BikePoints_81": {
+    "avg_bikes": 8.5,
+    "avg_empty_docks": 9.8,
+    "avg_capacity": 18.4,
+    "avg_ratio": 0.461,
+    "empty_rate_percent": 12.7,
+    "sample_count": 252
+  },
+  "BikePoints_140": {
+    "avg_bikes": 6.3,
+    "avg_empty_docks": 26.3,
+    "avg_capacity": 32.6,
+    "avg_ratio": 0.191,
+    "empty_rate_percent": 26.19,
+    "sample_count": 252
+  },
+  "BikePoints_170": {
+    "avg_bikes": 12.8,
+    "avg_empty_docks": 16.7,
+    "avg_capacity": 29.6,
+    "avg_ratio": 0.435,
+    "empty_rate_percent": 7.94,
+    "sample_count": 252
+  },
+  "BikePoints_26": {
+    "avg_bikes": 9.0,
+    "avg_empty_docks": 10.5,
+    "avg_capacity": 19.5,
+    "avg_ratio": 0.471,
+    "empty_rate_percent": 7.94,
+    "sample_count": 252
+  },
+  "BikePoints_403": {
+    "avg_bikes": 9.3,
+    "avg_empty_docks": 4.6,
+    "avg_capacity": 13.9,
+    "avg_ratio": 0.664,
+    "empty_rate_percent": 5.16,
+    "sample_count": 252
+  },
+  "BikePoints_99": {
+    "avg_bikes": 8.6,
+    "avg_empty_docks": 4.6,
+    "avg_capacity": 13.1,
+    "avg_ratio": 0.651,
+    "empty_rate_percent": 1.98,
+    "sample_count": 252
+  },
+  "BikePoints_433": {
+    "avg_bikes": 6.3,
+    "avg_empty_docks": 26.7,
+    "avg_capacity": 33.0,
+    "avg_ratio": 0.192,
+    "empty_rate_percent": 13.49,
+    "sample_count": 252
+  },
+  "BikePoints_678": {
+    "avg_bikes": 27.5,
+    "avg_empty_docks": 2.5,
+    "avg_capacity": 30.0,
+    "avg_ratio": 0.916,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_76": {
+    "avg_bikes": 3.4,
+    "avg_empty_docks": 17.6,
+    "avg_capacity": 21.0,
+    "avg_ratio": 0.163,
+    "empty_rate_percent": 21.03,
+    "sample_count": 252
+  },
+  "BikePoints_326": {
+    "avg_bikes": 12.6,
+    "avg_empty_docks": 12.9,
+    "avg_capacity": 25.5,
+    "avg_ratio": 0.495,
+    "empty_rate_percent": 4.76,
+    "sample_count": 252
+  },
+  "BikePoints_614": {
+    "avg_bikes": 17.9,
+    "avg_empty_docks": 3.1,
+    "avg_capacity": 21.0,
+    "avg_ratio": 0.852,
+    "empty_rate_percent": 0.4,
+    "sample_count": 252
+  },
+  "BikePoints_718": {
+    "avg_bikes": 38.6,
+    "avg_empty_docks": 5.2,
+    "avg_capacity": 43.9,
+    "avg_ratio": 0.881,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_84": {
+    "avg_bikes": 19.5,
+    "avg_empty_docks": 4.2,
+    "avg_capacity": 23.7,
+    "avg_ratio": 0.821,
+    "empty_rate_percent": 10.32,
+    "sample_count": 252
+  },
+  "BikePoints_318": {
+    "avg_bikes": 7.4,
+    "avg_empty_docks": 10.5,
+    "avg_capacity": 17.9,
+    "avg_ratio": 0.412,
+    "empty_rate_percent": 13.49,
+    "sample_count": 252
+  },
+  "BikePoints_421": {
+    "avg_bikes": 30.9,
+    "avg_empty_docks": 13.5,
+    "avg_capacity": 44.4,
+    "avg_ratio": 0.695,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_700": {
+    "avg_bikes": 11.6,
+    "avg_empty_docks": 13.4,
+    "avg_capacity": 25.0,
+    "avg_ratio": 0.463,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_701": {
+    "avg_bikes": 14.4,
+    "avg_empty_docks": 15.4,
+    "avg_capacity": 29.7,
+    "avg_ratio": 0.482,
+    "empty_rate_percent": 1.59,
+    "sample_count": 252
+  },
+  "BikePoints_777": {
+    "avg_bikes": 19.5,
+    "avg_empty_docks": 1.5,
+    "avg_capacity": 21.0,
+    "avg_ratio": 0.931,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_139": {
+    "avg_bikes": 14.1,
+    "avg_empty_docks": 3.7,
+    "avg_capacity": 17.8,
+    "avg_ratio": 0.791,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_57": {
+    "avg_bikes": 12.1,
+    "avg_empty_docks": 19.9,
+    "avg_capacity": 32.0,
+    "avg_ratio": 0.379,
+    "empty_rate_percent": 15.48,
+    "sample_count": 252
+  },
+  "BikePoints_63": {
+    "avg_bikes": 10.6,
+    "avg_empty_docks": 16.4,
+    "avg_capacity": 27.0,
+    "avg_ratio": 0.391,
+    "empty_rate_percent": 3.17,
+    "sample_count": 252
+  },
+  "BikePoints_699": {
+    "avg_bikes": 5.1,
+    "avg_empty_docks": 33.9,
+    "avg_capacity": 39.0,
+    "avg_ratio": 0.132,
+    "empty_rate_percent": 17.46,
+    "sample_count": 252
+  },
+  "BikePoints_73": {
+    "avg_bikes": 7.1,
+    "avg_empty_docks": 21.9,
+    "avg_capacity": 29.0,
+    "avg_ratio": 0.245,
+    "empty_rate_percent": 9.52,
+    "sample_count": 252
+  },
+  "BikePoints_439": {
+    "avg_bikes": 12.1,
+    "avg_empty_docks": 9.8,
+    "avg_capacity": 21.9,
+    "avg_ratio": 0.553,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_741": {
+    "avg_bikes": 17.7,
+    "avg_empty_docks": 5.3,
+    "avg_capacity": 23.0,
+    "avg_ratio": 0.77,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_60": {
+    "avg_bikes": 3.3,
+    "avg_empty_docks": 14.7,
+    "avg_capacity": 18.0,
+    "avg_ratio": 0.184,
+    "empty_rate_percent": 13.1,
+    "sample_count": 252
+  },
+  "BikePoints_677": {
+    "avg_bikes": 11.2,
+    "avg_empty_docks": 15.8,
+    "avg_capacity": 27.0,
+    "avg_ratio": 0.415,
+    "empty_rate_percent": 7.14,
+    "sample_count": 252
+  },
+  "BikePoints_758": {
+    "avg_bikes": 3.1,
+    "avg_empty_docks": 19.8,
+    "avg_capacity": 22.9,
+    "avg_ratio": 0.134,
+    "empty_rate_percent": 10.71,
+    "sample_count": 252
+  },
+  "BikePoints_572": {
+    "avg_bikes": 23.3,
+    "avg_empty_docks": 9.5,
+    "avg_capacity": 32.8,
+    "avg_ratio": 0.712,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_773": {
+    "avg_bikes": 8.7,
+    "avg_empty_docks": 15.3,
+    "avg_capacity": 24.0,
+    "avg_ratio": 0.362,
+    "empty_rate_percent": 9.13,
+    "sample_count": 252
+  },
+  "BikePoints_1": {
+    "avg_bikes": 5.9,
+    "avg_empty_docks": 11.7,
+    "avg_capacity": 17.6,
+    "avg_ratio": 0.333,
+    "empty_rate_percent": 20.63,
+    "sample_count": 252
+  },
+  "BikePoints_222": {
+    "avg_bikes": 15.1,
+    "avg_empty_docks": 27.5,
+    "avg_capacity": 42.5,
+    "avg_ratio": 0.357,
+    "empty_rate_percent": 18.25,
+    "sample_count": 252
+  },
+  "BikePoints_457": {
+    "avg_bikes": 19.2,
+    "avg_empty_docks": 8.8,
+    "avg_capacity": 28.0,
+    "avg_ratio": 0.685,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_472": {
+    "avg_bikes": 3.9,
+    "avg_empty_docks": 17.1,
+    "avg_capacity": 21.0,
+    "avg_ratio": 0.187,
+    "empty_rate_percent": 11.51,
+    "sample_count": 252
+  },
+  "BikePoints_781": {
+    "avg_bikes": 7.7,
+    "avg_empty_docks": 21.9,
+    "avg_capacity": 29.7,
+    "avg_ratio": 0.26,
+    "empty_rate_percent": 36.9,
+    "sample_count": 252
+  },
+  "BikePoints_788": {
+    "avg_bikes": 29.6,
+    "avg_empty_docks": 0.4,
+    "avg_capacity": 30.0,
+    "avg_ratio": 0.985,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_155": {
+    "avg_bikes": 4.1,
+    "avg_empty_docks": 14.0,
+    "avg_capacity": 18.1,
+    "avg_ratio": 0.222,
+    "empty_rate_percent": 24.6,
+    "sample_count": 252
+  },
+  "BikePoints_359": {
+    "avg_bikes": 4.0,
+    "avg_empty_docks": 13.9,
+    "avg_capacity": 17.9,
+    "avg_ratio": 0.228,
+    "empty_rate_percent": 8.73,
+    "sample_count": 252
+  },
+  "BikePoints_590": {
+    "avg_bikes": 9.8,
+    "avg_empty_docks": 15.4,
+    "avg_capacity": 25.2,
+    "avg_ratio": 0.391,
+    "empty_rate_percent": 1.19,
+    "sample_count": 252
+  },
+  "BikePoints_103": {
+    "avg_bikes": 1.5,
+    "avg_empty_docks": 16.5,
+    "avg_capacity": 18.0,
+    "avg_ratio": 0.083,
+    "empty_rate_percent": 25.0,
+    "sample_count": 252
+  },
+  "BikePoints_345": {
+    "avg_bikes": 25.9,
+    "avg_empty_docks": 7.1,
+    "avg_capacity": 33.0,
+    "avg_ratio": 0.785,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_463": {
+    "avg_bikes": 5.0,
+    "avg_empty_docks": 17.0,
+    "avg_capacity": 22.0,
+    "avg_ratio": 0.227,
+    "empty_rate_percent": 14.68,
+    "sample_count": 252
+  },
+  "BikePoints_465": {
+    "avg_bikes": 6.7,
+    "avg_empty_docks": 20.9,
+    "avg_capacity": 27.6,
+    "avg_ratio": 0.245,
+    "empty_rate_percent": 3.17,
+    "sample_count": 252
+  },
+  "BikePoints_485": {
+    "avg_bikes": 7.2,
+    "avg_empty_docks": 16.8,
+    "avg_capacity": 24.0,
+    "avg_ratio": 0.301,
+    "empty_rate_percent": 0.79,
+    "sample_count": 252
+  },
+  "BikePoints_504": {
+    "avg_bikes": 11.1,
+    "avg_empty_docks": 18.9,
+    "avg_capacity": 30.0,
+    "avg_ratio": 0.37,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_774": {
+    "avg_bikes": 13.6,
+    "avg_empty_docks": 5.4,
+    "avg_capacity": 19.0,
+    "avg_ratio": 0.716,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_816": {
+    "avg_bikes": 20.1,
+    "avg_empty_docks": 7.9,
+    "avg_capacity": 28.0,
+    "avg_ratio": 0.717,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_737": {
+    "avg_bikes": 16.5,
+    "avg_empty_docks": 9.3,
+    "avg_capacity": 25.8,
+    "avg_ratio": 0.641,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_762": {
+    "avg_bikes": 10.7,
+    "avg_empty_docks": 9.0,
+    "avg_capacity": 19.7,
+    "avg_ratio": 0.539,
+    "empty_rate_percent": 1.98,
+    "sample_count": 252
+  },
+  "BikePoints_810": {
+    "avg_bikes": 14.5,
+    "avg_empty_docks": 15.0,
+    "avg_capacity": 29.5,
+    "avg_ratio": 0.492,
+    "empty_rate_percent": 0.79,
+    "sample_count": 252
+  },
+  "BikePoints_212": {
+    "avg_bikes": 1.3,
+    "avg_empty_docks": 15.7,
+    "avg_capacity": 17.0,
+    "avg_ratio": 0.074,
+    "empty_rate_percent": 49.21,
+    "sample_count": 252
+  },
+  "BikePoints_240": {
+    "avg_bikes": 13.1,
+    "avg_empty_docks": 0.8,
+    "avg_capacity": 13.9,
+    "avg_ratio": 0.943,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_341": {
+    "avg_bikes": 14.6,
+    "avg_empty_docks": 8.2,
+    "avg_capacity": 22.8,
+    "avg_ratio": 0.64,
+    "empty_rate_percent": 1.19,
+    "sample_count": 252
+  },
+  "BikePoints_374": {
+    "avg_bikes": 22.2,
+    "avg_empty_docks": 12.4,
+    "avg_capacity": 34.6,
+    "avg_ratio": 0.643,
+    "empty_rate_percent": 1.59,
+    "sample_count": 252
+  },
+  "BikePoints_79": {
+    "avg_bikes": 6.4,
+    "avg_empty_docks": 10.6,
+    "avg_capacity": 17.0,
+    "avg_ratio": 0.378,
+    "empty_rate_percent": 7.94,
+    "sample_count": 252
+  },
+  "BikePoints_265": {
+    "avg_bikes": 7.1,
+    "avg_empty_docks": 9.9,
+    "avg_capacity": 17.0,
+    "avg_ratio": 0.416,
+    "empty_rate_percent": 10.71,
+    "sample_count": 252
+  },
+  "BikePoints_28": {
+    "avg_bikes": 4.0,
+    "avg_empty_docks": 15.0,
+    "avg_capacity": 19.0,
+    "avg_ratio": 0.21,
+    "empty_rate_percent": 7.94,
+    "sample_count": 252
+  },
+  "BikePoints_329": {
+    "avg_bikes": 15.1,
+    "avg_empty_docks": 7.3,
+    "avg_capacity": 22.4,
+    "avg_ratio": 0.676,
+    "empty_rate_percent": 0.4,
+    "sample_count": 252
+  },
+  "BikePoints_517": {
+    "avg_bikes": 7.0,
+    "avg_empty_docks": 10.0,
+    "avg_capacity": 17.0,
+    "avg_ratio": 0.41,
+    "empty_rate_percent": 2.78,
+    "sample_count": 252
+  },
+  "BikePoints_531": {
+    "avg_bikes": 6.5,
+    "avg_empty_docks": 14.5,
+    "avg_capacity": 21.0,
+    "avg_ratio": 0.307,
+    "empty_rate_percent": 17.86,
+    "sample_count": 252
+  },
+  "BikePoints_766": {
+    "avg_bikes": 18.8,
+    "avg_empty_docks": 5.8,
+    "avg_capacity": 24.5,
+    "avg_ratio": 0.763,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_200": {
+    "avg_bikes": 7.5,
+    "avg_empty_docks": 6.1,
+    "avg_capacity": 13.6,
+    "avg_ratio": 0.56,
+    "empty_rate_percent": 2.78,
+    "sample_count": 252
+  },
+  "BikePoints_231": {
+    "avg_bikes": 9.9,
+    "avg_empty_docks": 20.2,
+    "avg_capacity": 30.2,
+    "avg_ratio": 0.331,
+    "empty_rate_percent": 13.1,
+    "sample_count": 252
+  },
+  "BikePoints_516": {
+    "avg_bikes": 10.4,
+    "avg_empty_docks": 7.6,
+    "avg_capacity": 18.0,
+    "avg_ratio": 0.576,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_612": {
+    "avg_bikes": 15.6,
+    "avg_empty_docks": 14.4,
+    "avg_capacity": 30.0,
+    "avg_ratio": 0.52,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_633": {
+    "avg_bikes": 7.4,
+    "avg_empty_docks": 23.1,
+    "avg_capacity": 30.4,
+    "avg_ratio": 0.243,
+    "empty_rate_percent": 1.98,
+    "sample_count": 252
+  },
+  "BikePoints_66": {
+    "avg_bikes": 7.7,
+    "avg_empty_docks": 31.4,
+    "avg_capacity": 39.2,
+    "avg_ratio": 0.197,
+    "empty_rate_percent": 31.35,
+    "sample_count": 252
+  },
+  "BikePoints_694": {
+    "avg_bikes": 17.0,
+    "avg_empty_docks": 3.0,
+    "avg_capacity": 20.0,
+    "avg_ratio": 0.852,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_808": {
+    "avg_bikes": 18.9,
+    "avg_empty_docks": 7.9,
+    "avg_capacity": 26.8,
+    "avg_ratio": 0.705,
+    "empty_rate_percent": 0.4,
+    "sample_count": 252
+  },
+  "BikePoints_135": {
+    "avg_bikes": 13.7,
+    "avg_empty_docks": 5.3,
+    "avg_capacity": 19.1,
+    "avg_ratio": 0.72,
+    "empty_rate_percent": 0.79,
+    "sample_count": 252
+  },
+  "BikePoints_40": {
+    "avg_bikes": 6.2,
+    "avg_empty_docks": 9.3,
+    "avg_capacity": 15.4,
+    "avg_ratio": 0.391,
+    "empty_rate_percent": 19.05,
+    "sample_count": 252
+  },
+  "BikePoints_458": {
+    "avg_bikes": 13.1,
+    "avg_empty_docks": 14.9,
+    "avg_capacity": 28.0,
+    "avg_ratio": 0.466,
+    "empty_rate_percent": 2.78,
+    "sample_count": 252
+  },
+  "BikePoints_508": {
+    "avg_bikes": 5.4,
+    "avg_empty_docks": 12.6,
+    "avg_capacity": 18.0,
+    "avg_ratio": 0.298,
+    "empty_rate_percent": 15.48,
+    "sample_count": 252
+  },
+  "BikePoints_601": {
+    "avg_bikes": 25.5,
+    "avg_empty_docks": 9.2,
+    "avg_capacity": 34.7,
+    "avg_ratio": 0.736,
+    "empty_rate_percent": 0.4,
+    "sample_count": 252
+  },
+  "BikePoints_616": {
+    "avg_bikes": 10.8,
+    "avg_empty_docks": 11.4,
+    "avg_capacity": 22.2,
+    "avg_ratio": 0.484,
+    "empty_rate_percent": 13.1,
+    "sample_count": 252
+  },
+  "BikePoints_233": {
+    "avg_bikes": 14.1,
+    "avg_empty_docks": 7.2,
+    "avg_capacity": 21.3,
+    "avg_ratio": 0.66,
+    "empty_rate_percent": 10.32,
+    "sample_count": 252
+  },
+  "BikePoints_293": {
+    "avg_bikes": 5.7,
+    "avg_empty_docks": 19.1,
+    "avg_capacity": 24.8,
+    "avg_ratio": 0.228,
+    "empty_rate_percent": 10.32,
+    "sample_count": 252
+  },
+  "BikePoints_641": {
+    "avg_bikes": 19.0,
+    "avg_empty_docks": 4.0,
+    "avg_capacity": 23.0,
+    "avg_ratio": 0.828,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_384": {
+    "avg_bikes": 1.6,
+    "avg_empty_docks": 13.4,
+    "avg_capacity": 15.0,
+    "avg_ratio": 0.109,
+    "empty_rate_percent": 34.52,
+    "sample_count": 252
+  },
+  "BikePoints_657": {
+    "avg_bikes": 12.9,
+    "avg_empty_docks": 7.9,
+    "avg_capacity": 20.8,
+    "avg_ratio": 0.619,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_842": {
+    "avg_bikes": 13.3,
+    "avg_empty_docks": 9.9,
+    "avg_capacity": 23.2,
+    "avg_ratio": 0.577,
+    "empty_rate_percent": 4.76,
+    "sample_count": 252
+  },
+  "BikePoints_29": {
+    "avg_bikes": 3.3,
+    "avg_empty_docks": 17.8,
+    "avg_capacity": 21.1,
+    "avg_ratio": 0.156,
+    "empty_rate_percent": 22.62,
+    "sample_count": 252
+  },
+  "BikePoints_366": {
+    "avg_bikes": 6.3,
+    "avg_empty_docks": 19.6,
+    "avg_capacity": 25.9,
+    "avg_ratio": 0.241,
+    "empty_rate_percent": 31.75,
+    "sample_count": 252
+  },
+  "BikePoints_430": {
+    "avg_bikes": 12.1,
+    "avg_empty_docks": 5.9,
+    "avg_capacity": 17.9,
+    "avg_ratio": 0.674,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_746": {
+    "avg_bikes": 8.0,
+    "avg_empty_docks": 15.6,
+    "avg_capacity": 23.6,
+    "avg_ratio": 0.338,
+    "empty_rate_percent": 3.17,
+    "sample_count": 252
+  },
+  "BikePoints_770": {
+    "avg_bikes": 7.2,
+    "avg_empty_docks": 22.2,
+    "avg_capacity": 29.4,
+    "avg_ratio": 0.245,
+    "empty_rate_percent": 7.14,
+    "sample_count": 252
+  },
+  "BikePoints_338": {
+    "avg_bikes": 13.3,
+    "avg_empty_docks": 9.6,
+    "avg_capacity": 22.9,
+    "avg_ratio": 0.579,
+    "empty_rate_percent": 10.71,
+    "sample_count": 252
+  },
+  "BikePoints_574": {
+    "avg_bikes": 14.3,
+    "avg_empty_docks": 30.7,
+    "avg_capacity": 45.0,
+    "avg_ratio": 0.317,
+    "empty_rate_percent": 3.57,
+    "sample_count": 252
+  },
+  "BikePoints_621": {
+    "avg_bikes": 25.2,
+    "avg_empty_docks": 6.5,
+    "avg_capacity": 31.7,
+    "avg_ratio": 0.793,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_656": {
+    "avg_bikes": 14.7,
+    "avg_empty_docks": 14.3,
+    "avg_capacity": 29.0,
+    "avg_ratio": 0.507,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_688": {
+    "avg_bikes": 24.5,
+    "avg_empty_docks": 3.5,
+    "avg_capacity": 28.0,
+    "avg_ratio": 0.874,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_752": {
+    "avg_bikes": 6.3,
+    "avg_empty_docks": 11.1,
+    "avg_capacity": 17.4,
+    "avg_ratio": 0.363,
+    "empty_rate_percent": 11.11,
+    "sample_count": 252
+  },
+  "BikePoints_801": {
+    "avg_bikes": 22.7,
+    "avg_empty_docks": 5.8,
+    "avg_capacity": 28.5,
+    "avg_ratio": 0.796,
+    "empty_rate_percent": 0.79,
+    "sample_count": 252
+  },
+  "BikePoints_122": {
+    "avg_bikes": 7.9,
+    "avg_empty_docks": 14.9,
+    "avg_capacity": 22.8,
+    "avg_ratio": 0.345,
+    "empty_rate_percent": 10.32,
+    "sample_count": 252
+  },
+  "BikePoints_225": {
+    "avg_bikes": 9.5,
+    "avg_empty_docks": 20.4,
+    "avg_capacity": 29.9,
+    "avg_ratio": 0.317,
+    "empty_rate_percent": 10.32,
+    "sample_count": 252
+  },
+  "BikePoints_271": {
+    "avg_bikes": 9.5,
+    "avg_empty_docks": 22.0,
+    "avg_capacity": 31.5,
+    "avg_ratio": 0.303,
+    "empty_rate_percent": 11.51,
+    "sample_count": 252
+  },
+  "BikePoints_302": {
+    "avg_bikes": 22.5,
+    "avg_empty_docks": 4.3,
+    "avg_capacity": 26.9,
+    "avg_ratio": 0.836,
+    "empty_rate_percent": 0.0,
+    "sample_count": 252
+  },
+  "BikePoints_50": {
+    "avg_bikes": 11.9,
+    "avg_empty_docks": 15.1,
+    "avg_capacity": 27.0,
+    "avg_ratio": 0.439,
+    "empty_rate_percent": 0.4,
+    "sample_count": 252
+  }
+}

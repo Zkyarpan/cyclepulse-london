@@ -1,0 +1,46 @@
+# Data attribution
+
+CyclePulse uses two open data sources. **Software licensing and dataset licensing are separate.** This file covers data only; the software licence is still to be decided (see README).
+
+> This document records what each source's own terms say. It is not legal advice. Items marked **open question** need the project owner's decision before any public release.
+
+## 1. Transport for London: BikePoint (live)
+
+- **Endpoint:** `https://api.tfl.gov.uk/BikePoint` (TfL Unified API)
+- **Terms:** TfL's transport data service licence, which is based on the Open Government Licence v2.0 with TfL-specific amendments: <https://tfl.gov.uk/corporate/terms-and-conditions/transport-data-service>. Checked 3 December 2026.
+- **Required attribution** (shown in the site footer and on the landing page Data section):
+
+  > Powered by TfL Open Data
+  >
+  > Contains OS data © Crown copyright and database rights 2016 and Geomni UK Map data © and database rights [2019]
+
+- **Non-endorsement:** the licence grants no right to imply official status or TfL endorsement. CyclePulse states that it is independent and not affiliated with or endorsed by TfL, and uses no TfL logos or roundels.
+- **Test fixture:** `tests/fixtures/bikepoint-sample.json` holds two trimmed BikePoint records captured from the live API for unit tests. They are covered by the same attribution.
+
+## 2. london-cycles dataset (historical)
+
+- **Dataset:** [`feregrino/london-cycles`](https://huggingface.co/datasets/feregrino/london-cycles) on Hugging Face, published by user `feregrino`. Collection code: [`fferegrino/london-cycles-db`](https://github.com/fferegrino/london-cycles-db).
+- **Licence declared on the dataset card:** `cc-by-sa-3.0` (Creative Commons Attribution-ShareAlike 3.0). Checked 3 December 2026.
+- **Upstream:** the dataset is itself derived from the TfL BikePoint API, so TfL's attribution applies to it as well.
+- **What CyclePulse redistributes:** only aggregated summaries in `data/historical/*.json` (network, hourly, weekday and per-station means and rates), produced by a PySpark job from revision `9c3fb2f6eea7db267780cbf2be51c81c44150c76`. No raw rows are committed.
+- **Attribution in the product:** the footer, the landing-page Data section, and the README.
+
+### Open questions for the project owner
+
+1. **ShareAlike.** CC BY-SA requires adaptations to be shared under the same or a compatible licence. The aggregated JSON summaries may count as an adaptation. Before a **public** release, decide whether to mark `data/historical/` as CC BY-SA 3.0 (for example, with a `data/historical/LICENSE` notice) or to confirm that it isn't required. This licence would apply to the data files only, not the source code.
+2. **TfL terms alignment.** Confirm that the dataset's CC BY-SA declaration is compatible with TfL's licence for the underlying data. The dataset publisher chose the licence; CyclePulse has not verified that choice independently.
+
+## 3. Fonts, icons and libraries
+
+| Asset | Source | Licence |
+|---|---|---|
+| Manrope | Google Fonts via `next/font` (self-hosted at build) | SIL Open Font License 1.1 |
+| Geist Mono | Google Fonts via `next/font` | SIL Open Font License 1.1 |
+| Hugeicons free set | `@hugeicons/core-free-icons` | MIT |
+| shadcn/ui, Magic UI components | Copied into `components/ui` | MIT |
+
+`@fontsource/manrope` is used only at development time, by `scripts/generate-brand-assets.mts`, to outline the wordmark. The outlined paths are part of the CyclePulse logo files.
+
+## 4. Original assets
+
+The CyclePulse name, logomark, wordmark lockups, icons and Open Graph image were created for this project. They are generated from `lib/brand/geometry.ts`. The Open Graph image plots real docking-station **locations** (not availability) fetched from the TfL BikePoint API when it is generated, and carries the line "Powered by TfL Open Data". The Thames line in the network views is a hand-placed, stylised approximation, not survey data.

@@ -1,0 +1,27 @@
+# Security
+
+## Reporting a vulnerability
+
+The repository is private and the app is not yet deployed. If you have access and find a security issue, report it privately to the repository owner through GitHub (a private message or a [private security advisory](https://docs.github.com/en/code-security/security-advisories/working-with-repository-security-advisories/creating-a-repository-security-advisory) once advisories are enabled). Don't open a public issue. Include steps to reproduce and the affected commit.
+
+## Threat model in brief
+
+CyclePulse has no accounts, payments, user-generated content or database. Its main risks are:
+
+| Risk | Mitigation |
+|---|---|
+| Leaking the TfL API key | `TFL_APP_KEY` is read only in `lib/tfl/client.ts`, which imports `server-only`. It never has a `NEXT_PUBLIC_` prefix and is never logged. |
+| Upstream outage or a malformed TfL payload | 10 s timeout. Every record is validated, and invalid records are dropped and counted. Failures render an explicit unavailable state and are not cached. |
+| Overloading TfL through our API route | `/api/stations` is served from the shared 60 s server cache with `s-maxage=30`, so client traffic doesn't increase upstream calls. |
+| Clickjacking, MIME sniffing, referrer leakage | Response headers in `next.config.ts`: `X-Frame-Options: DENY`, `X-Content-Type-Options: nosniff`, `Referrer-Policy: strict-origin-when-cross-origin`. `X-Powered-By` is disabled. |
+| Over-broad browser permissions | `Permissions-Policy` allows geolocation for this origin only, and disables camera and microphone. |
+| Location privacy | Geolocation (planned) runs only after a user action, stays in the browser, and is never sent to the server. See `/privacy`. |
+| Supply chain | Dependencies are pinned in `package-lock.json`, CI installs with `npm ci`, and the dependency set is kept small. |
+
+A Content Security Policy is planned for the deployment milestone. It will be tested against the map tiles and Next.js inline scripts before it is enabled.
+
+## Secrets handling
+
+- Copy `.env.example` to `.env.local` locally. `.gitignore` ignores every `.env*` file except the example.
+- In hosting, set secrets as environment variables in the provider's dashboard (for example, Vercel project settings). Never put them in source code.
+- If a key is ever committed, rotate it at the TfL API portal first. Then remove it from history.
